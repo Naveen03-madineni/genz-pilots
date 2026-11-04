@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 220" fill="none">
+  <defs>
+    <linearGradient id="fuse2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="0.7" stop-color="#c5d3e4"/>
+      <stop offset="1" stop-color="#8b9db3"/>
+    </linearGradient>
+    <linearGradient id="tail2" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0" stop-color="#071833"/>
+      <stop offset="1" stop-color="#2a5fbe"/>
+    </linearGradient>
+    <filter id="soft2" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="7" stdDeviation="5" flood-color="#04111f" flood-opacity="0.32"/>
+    </filter>
+  </defs>
+  <g filter="url(#soft2)">
+    <path d="M80 116 C100 84 150 76 210 80 L490 84 C545 86 580 96 604 114 C575 138 520 146 430 148 L210 150 C150 150 96 142 80 116 Z" fill="url(#fuse2)"/>
+    <ellipse cx="128" cy="104" rx="20" ry="11" fill="#a9d0ff"/>
+    <g fill="#24384f">
+      <circle cx="178" cy="104" r="3.2"/>
+      <circle cx="196" cy="104" r="3.2"/>
+      <circle cx="214" cy="104" r="3.2"/>
+      <circle cx="232" cy="104" r="3.2"/>
+      <circle cx="250" cy="104" r="3.2"/>
+      <circle cx="268" cy="104" r="3.2"/>
+      <circle cx="286" cy="104" r="3.2"/>
+      <circle cx="304" cy="104" r="3.2"/>
+      <circle cx="322" cy="104" r="3.2"/>
+      <circle cx="340" cy="104" r="3.2"/>
+      <circle cx="358" cy="104" r="3.2"/>
+      <circle cx="376" cy="104" r="3.2"/>
+      <circle cx="394" cy="104" r="3.2"/>
+      <circle cx="412" cy="104" r="3.2"/>
+    </g>
+    <path d="M270 122 L450 156 L410 174 L250 138 Z" fill="#d5e0ec"/>
+    <ellipse cx="328" cy="168" rx="20" ry="16" fill="#5d6c80"/>
+    <ellipse cx="316" cy="168" rx="6" ry="11" fill="#1c2632"/>
+    <path d="M525 90 L575 24 L598 28 L562 98 Z" fill="url(#tail2)"/>
+    <path d="M532 108 L612 94 L620 106 L540 118 Z" fill="#c9d4e2"/>
+    <path d="M150 124 H470" stroke="#0b2a5c" stroke-width="2"/>
+  </g>
+</svg>

@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.py[cod]
+*.sqlite3
+db.sqlite3
+.env
+.env.*
+genzpilots/tmp_*/
+genzpilots/tmp_bali_pages/
+genzpilots/tmp_nav_bali_pages/
+*.pyc
+.Python
+*.log
+.DS_Store
+Thumbs.db

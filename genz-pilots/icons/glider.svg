@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 90" fill="none">
+  <defs>
+    <linearGradient id="gfuse" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#b7c6d8"/>
+    </linearGradient>
+  </defs>
+  <path d="M40 48 C70 40 160 42 250 44 L310 46 C322 46 328 50 322 54 C310 60 250 58 160 58 C90 58 50 56 40 48 Z" fill="url(#gfuse)"/>
+  <ellipse cx="86" cy="46" rx="10" ry="6" fill="#8ec8ff"/>
+  <path d="M20 52 L340 40 L338 48 L22 58 Z" fill="#dce6f2"/>
+  <path d="M20 52 L340 40" stroke="#ffffff" stroke-width="1.5" opacity="0.5"/>
+  <path d="M292 30 L318 8 L328 12 L304 44 Z" fill="#0b2a5c"/>
+  <path d="M300 48 L338 42 L340 48 L304 54 Z" fill="#c5d0de"/>
+  <circle cx="118" cy="47" r="2.2" fill="#1a334d"/>
+  <circle cx="132" cy="47" r="2.2" fill="#1a334d"/>
+</svg>

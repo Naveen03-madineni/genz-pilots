@@ -1,0 +1,7 @@
+.venv
+__pycache__
+*.pyc
+genzpilots/tmp_*
+genzpilots/tmp_bali_pages
+genzpilots/tmp_nav_bali_pages
+.git

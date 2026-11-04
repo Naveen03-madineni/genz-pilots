@@ -1,0 +1,17 @@
+services:
+  - type: web
+    name: genz-pilots
+    runtime: docker
+    plan: free
+    healthCheckPath: /
+    envVars:
+      - key: DEBUG
+        value: false
+      - key: ALLOWED_HOSTS
+        value: "*"
+      - key: SECRET_KEY
+        generateValue: true
+      - key: PYTHONPATH
+        value: /app/genzpilots
+      - key: FRONTEND_DIR
+        value: /app/genz-pilots
