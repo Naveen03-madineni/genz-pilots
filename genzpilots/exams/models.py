@@ -68,3 +68,79 @@ class Attempt(models.Model):
 
     def __str__(self):
         return f"{self.user} {self.title} {self.percent}%"
+
+
+class AuditRun(models.Model):
+    STATUS_RUNNING = "running"
+    STATUS_DONE = "done"
+    STATUS_FAILED = "failed"
+    STATUS_CHOICES = (
+        (STATUS_RUNNING, "Running"),
+        (STATUS_DONE, "Done"),
+        (STATUS_FAILED, "Failed"),
+    )
+
+    started_at = models.DateTimeField(auto_now_add=True)
+    finished_at = models.DateTimeField(null=True, blank=True)
+    started_by = models.ForeignKey(
+        settings.AUTH_USER_MODEL, null=True, blank=True, on_delete=models.SET_NULL
+    )
+    batch_size = models.PositiveIntegerField(default=100)
+    provider = models.CharField(max_length=40, blank=True, default="")
+    model_name = models.CharField(max_length=80, blank=True, default="")
+    status = models.CharField(max_length=20, choices=STATUS_CHOICES, default=STATUS_RUNNING)
+    note = models.TextField(blank=True, default="")
+    processed = models.PositiveIntegerField(default=0)
+    counts = models.JSONField(default=dict, blank=True)
+
+    class Meta:
+        ordering = ["-started_at"]
+
+    def __str__(self):
+        return f"Audit {self.id} {self.status}"
+
+
+class AuditResult(models.Model):
+    STATUS_VERIFIED = "verified"
+    STATUS_EXPERT = "needs_expert_review"
+    STATUS_INCORRECT = "incorrect"
+    STATUS_OUTDATED = "outdated"
+    STATUS_DUPLICATE = "duplicate"
+    STATUS_CHOICES = (
+        (STATUS_VERIFIED, "Verified"),
+        (STATUS_EXPERT, "Needs Expert Review"),
+        (STATUS_INCORRECT, "Incorrect"),
+        (STATUS_OUTDATED, "Outdated"),
+        (STATUS_DUPLICATE, "Duplicate"),
+    )
+
+    run = models.ForeignKey(AuditRun, on_delete=models.CASCADE, related_name="results")
+    question = models.ForeignKey(
+        Question, null=True, blank=True, on_delete=models.SET_NULL, related_name="audit_results"
+    )
+    subject_slug = models.SlugField(blank=True, default="")
+    chapter_slug = models.SlugField(blank=True, default="")
+    frozen_text = models.TextField()
+    frozen_options = models.JSONField(default=list)
+    frozen_answer = models.PositiveSmallIntegerField()
+    frozen_explain = models.TextField(blank=True, default="")
+    independent_answer = models.SmallIntegerField(null=True, blank=True)
+    status = models.CharField(max_length=32, choices=STATUS_CHOICES)
+    confidence = models.FloatField(default=0)
+    evidence_ok = models.BooleanField(default=False)
+    reasoning = models.TextField(blank=True, default="")
+    references = models.JSONField(default=list, blank=True)
+    issues = models.JSONField(default=list, blank=True)
+    duplicate_of_id = models.PositiveIntegerField(null=True, blank=True)
+    founder_note = models.TextField(blank=True, default="")
+    created_at = models.DateTimeField(auto_now_add=True)
+
+    class Meta:
+        ordering = ["-created_at"]
+        indexes = [
+            models.Index(fields=["status"]),
+            models.Index(fields=["subject_slug"]),
+        ]
+
+    def __str__(self):
+        return f"{self.status} #{self.id}"

@@ -1,0 +1,191 @@
+CHAPTER 11 OLD 29
+1. The distress phase (DETRESFA) means:
+   OLD ANSWER: There is reasonable certainty the aircraft is in grave and imminent danger
+2. If you see another aircraft in distress and you can help without throwing away your own safety:
+   OLD ANSWER: Assist as practicable, notify ATS, and follow intercept/SAR instructions
+3. Closing or cancelling a flight plan on arrival matters because:
+   OLD ANSWER: SAR will not start an unnecessary search
+4. The international radio distress frequency 121.5 MHz is used for:
+   OLD ANSWER: Emergency; also ELT and some intercept/guard listening
+5. The three SAR emergency phases in order of increasing seriousness are:
+   OLD ANSWER: Uncertainty, Alert, Distress
+6. A Rescue Coordination Centre (RCC) is:
+   OLD ANSWER: The unit that coordinates search and rescue in a region
+7. A rescue coordination centre (RCC) is the unit that:
+   OLD ANSWER: Promotes efficient organisation of search and rescue and coordinates SAR operations within a search and rescue region
+8. A rescue sub-centre (RSC):
+   OLD ANSWER: Is subordinate to an RCC and handles SAR in a specified part of the region
+9. A search and rescue region (SRR) is:
+   OLD ANSWER: An area of defined dimensions associated with an RCC, inside which SAR services are provided
+10. The primary VHF distress frequency is:
+   OLD ANSWER: 121.5 MHz
+11. 243 MHz is:
+   OLD ANSWER: The UHF distress frequency, commonly guarded by military facilities
+12. Satellites stopped processing 121.5 MHz distress beacons, so:
+   OLD ANSWER: A 121.5-only beacon is not a reliable alerting system; 406 MHz is the system that alerts the RCC
+13. The uncertainty phase is declared when:
+   OLD ANSWER: Doubt exists about the safety of an aircraft and its occupants, typically after 30 minutes without an expected communication or 30 minutes after it should have arrived
+14. The alert phase means:
+   OLD ANSWER: There is apprehension about safety, but not yet the certainty of grave and imminent danger
+15. The distress phase means:
+   OLD ANSWER: There is reasonable certainty that the aircraft or its occupants are threatened by grave and imminent danger and need immediate assistance
+16. Registering the 406 MHz beacon's identity against the aircraft matters because:
+   OLD ANSWER: The RCC then knows which aircraft it is, whom to call, and what survival equipment is carried
+17. When ditching is unavoidable, a useful aim is to:
+   OLD ANSWER: Land along the swell if the wind allows, transmit the distress and position, and inflate life jackets only after you are outside the aircraft
+18. An alerting post is:
+   OLD ANSWER: Any unit that receives information about an aircraft in emergency and passes it to the RCC
+19. A SITREP is:
+   OLD ANSWER: A situation report to the RCC on the progress of the search, the weather, the results and what is needed next
+20. Who declares what, in an emergency, is best stated as:
+   OLD ANSWER: The PIC declares MAYDAY or PAN PAN; ATS may declare INCERFA, ALERFA or DETRESFA even if the pilot has not spoken, and then notifies the RCC
+21. An ELT is designed to:
+   OLD ANSWER: Activate automatically on impact and also to be switched on manually
+22. The on-scene coordinator (OSC) is:
+   OLD ANSWER: The person designated to coordinate the SAR units at the scene, under the RCC
+23. If you hear a distress call and you can help without endangering your own aircraft, you:
+   OLD ANSWER: Acknowledge, note the position, and comply with any instruction from the unit coordinating the distress
+24. The most useful information you can pass at the start of a MAYDAY is:
+   OLD ANSWER: Your callsign, position, the nature of the emergency, and your intentions
+25. An overdue aircraft whose communications have been silent for the required time is initially:
+   OLD ANSWER: An uncertainty-phase case, unless something already indicates distress
+26. A GNSS-encoded 406 MHz beacon helps SAR because:
+   OLD ANSWER: It sends a position with the alert, so the RCC does not have to wait for a Doppler solution alone
+27. You do not test an ELT by activating it in flight because:
+   OLD ANSWER: The satellite system and the RCC may treat it as a real alert
+28. When a search is in progress, other aircraft near the area should:
+   OLD ANSWER: Keep clear unless they have been asked to assist, and not fly through the search pattern
+29. The last known position used to start a search comes from:
+   OLD ANSWER: The last radar, ADS-B or ADS-C fix, or the last position report, together with the track and the endurance
+
+CHAPTER 12 OLD 19
+1. Navigation lights on an aeroplane are arranged so that:
+   OLD ANSWER: Red is on the port (left) wing, green on starboard (right), white at the rear
+2. An anti-collision light (beacon/strobe) is used to:
+   OLD ANSWER: Make the aircraft conspicuous, on the ground and in flight as required
+3. A serviceable ELT is carried so that:
+   OLD ANSWER: Search and rescue can get a distress beacon after a crash or ditching
+4. GPWS / TAWS exists to warn of:
+   OLD ANSWER: Controlled flight into terrain and some unstable approaches
+5. TCAS / ACAS gives:
+   OLD ANSWER: Traffic alerts and, in higher versions, resolution advisories to avoid collision
+6. Runway edge lights are normally:
+   OLD ANSWER: White (with yellow on the last part on some runways), and red on the end
+7. An illuminated red stop bar across a taxiway means:
+   OLD ANSWER: Do not cross it
+8. Flashing yellow runway-guard lights, often called wig-wags, warn that:
+   OLD ANSWER: A runway holding position is ahead
+9. Category II and III approach lighting adds, in the inner 300 m:
+   OLD ANSWER: Red side-row barrettes
+10. REIL are:
+   OLD ANSWER: Flashing white lights, one each side of the threshold
+11. A windsock streams with the wind. For take-off you use it to:
+   OLD ANSWER: Take off into wind, toward the direction the wind is coming from
+12. On an unpaved runway, the edges and threshold are often shown by:
+   OLD ANSWER: Markers or boards, because there is no painted white line
+13. Obstacle lighting at night is commonly:
+   OLD ANSWER: Red, steady or flashing, to mark the obstacle
+14. The aiming-point marking on a precision runway is:
+   OLD ANSWER: A pair of conspicuous white rectangles, one each side of the centreline
+15. Touchdown-zone markings are:
+   OLD ANSWER: Pairs of white bars whose number decreases with distance down the runway
+16. White arrows on the pavement before a displaced threshold mean that portion is:
+   OLD ANSWER: Not available for landing, though it may be used for take-off or for rollout from the other direction
+17. At a runway holding-position marking of two solid and two dashed yellow lines, you hold:
+   OLD ANSWER: On the solid-line side, so the whole aircraft stays short of the runway
+18. You may report runway vacated when:
+   OLD ANSWER: The entire aircraft is beyond the runway-holding position
+19. If aerodrome ground lights are glaring in mist, or too dim, you should:
+   OLD ANSWER: Ask ATC to raise or lower the intensity
+
+CHAPTER 13 OLD 20
+1. RVSM airspace lets suitably equipped aircraft use:
+   OLD ANSWER: 1000 ft vertical separation between FL290 and FL410 (as published)
+2. If you cannot fly a SID climb gradient, you should:
+   OLD ANSWER: Tell ATC you are unable, before departure, and get another clearance
+3. ‘Hold as published’ means:
+   OLD ANSWER: Fly the published holding pattern over that fix, inbound course and direction as charted
+4. An RNAV overlay of a conventional procedure is best understood as:
+   OLD ANSWER: A way to fly the ground track with area navigation, subject to whatever monitoring the chart still requires
+5. The instruction to hold as published means:
+   OLD ANSWER: Fly the charted inbound track, turn direction, and timing or distance
+6. RVSM airspace provides 1 000 ft vertical separation:
+   OLD ANSWER: Between FL290 and FL410 inclusive, for approved aircraft
+7. Above FL290, where RVSM is not in use, the vertical separation normally applied is:
+   OLD ANSWER: 2 000 ft
+8. If RVSM height-keeping equipment fails, the first action is to:
+   OLD ANSWER: Tell ATC that you are unable RVSM, and obtain a revised clearance
+9. In an RVSM contingency where you cannot get a revised clearance before you must deviate, you should:
+   OLD ANSWER: Leave the cleared route in a way that reduces conflict, broadcast, watch for traffic, and get a clearance as soon as you can
+10. Climbing through the transition altitude, you set:
+   OLD ANSWER: Standard pressure, 1013.25 hPa, and fly flight levels
+11. Cruising in the transition layer is:
+   OLD ANSWER: Avoided, because one aircraft may be on QNH and another on standard pressure
+12. The usual order of instrument-approach fixes is:
+   OLD ANSWER: IAF, then IF, then FAF or FAP, then missed approach
+13. At an MDA or MDH on a non-precision approach you may:
+   OLD ANSWER: Level and continue to the missed-approach point, then go around if you are still not visual
+14. If you lose sight of the runway while circling, you should:
+   OLD ANSWER: Climb, turn toward the landing runway and the overhead, then join the published missed approach
+15. Obstacle clearance in the visual circling area is of the order of:
+   OLD ANSWER: 300 ft above the obstacles in the area for that category
+16. A continuous-descent final approach on a non-precision procedure is used so that you:
+   OLD ANSWER: Descend on a stable path and go around at the derived point if you are not visual
+17. Where a State or ATC publishes a speed limit below 10 000 ft, the figure commonly used is:
+   OLD ANSWER: 250 kt IAS
+18. The intermediate approach segment is mainly there to:
+   OLD ANSWER: Configure and slow down on a gentle descent before the final approach
+19. Procedure altitudes on a STAR or approach are:
+   OLD ANSWER: Minimum altitudes unless ATC clears you lower
+20. If severe turbulence makes you unable to hold the RVSM level, you tell ATC:
+   OLD ANSWER: Unable RVSM due turbulence
+
+CHAPTER 14 OLD 24
+1. DGCA in India functions under which ministry?
+   OLD ANSWER: Ministry of Civil Aviation
+2. The international distress radio call is:
+   OLD ANSWER: MAYDAY
+3. Who is ultimately responsible for the safe operation of an aircraft in flight?
+   OLD ANSWER: Pilot-in-Command
+4. Airport Authority of India (AAI) mainly provides:
+   OLD ANSWER: Air navigation services and many civil airports
+5. BCAS is concerned with:
+   OLD ANSWER: Aviation security
+6. Which light is shown by an aircraft moving on the ground at night (typical nav lights)?
+   OLD ANSWER: Red on left, green on right, white at the rear
+7. Night in aviation flying-hour rules is generally the period:
+   OLD ANSWER: From the end of evening civil twilight to the beginning of morning civil twilight (as defined in the Rules)
+8. If an Indian rule is more restrictive than an ICAO Standard, a pilot flying in India should:
+   OLD ANSWER: Follow the Indian rule (and the AIP) while in Indian airspace
+9. The DGCA functions under:
+   OLD ANSWER: The Ministry of Civil Aviation
+10. An Aeronautical Information Circular is used for:
+   OLD ANSWER: Information that does not qualify for the AIP or a NOTAM, but which crews still need
+11. The AIP India is:
+   OLD ANSWER: The lasting aeronautical information publication for the State
+12. BCAS, as distinct from the DGCA, is responsible for:
+   OLD ANSWER: Civil aviation security
+13. The AAIB in India is:
+   OLD ANSWER: The Aircraft Accident Investigation Bureau
+14. The Airports Authority of India is mainly concerned with:
+   OLD ANSWER: Aerodromes and air navigation services that it provides
+15. A scheduled air transport service in India requires:
+   OLD ANSWER: Permission of the Central Government under the scheduled-service rule
+16. An Indian operator of non-scheduled air transport needs:
+   OLD ANSWER: A Non-Scheduled Operator Permit
+17. Documents an Indian aircraft must be able to produce for a flight include:
+   OLD ANSWER: Certificate of registration, certificate of airworthiness, crew licences, and the journey log
+18. Low flying that causes unnecessary danger to people or property is:
+   OLD ANSWER: Dangerous flying under the Rules
+19. An authority empowered to detain an aircraft may do so by:
+   OLD ANSWER: A written direction to the person in charge, and by other steps needed to make the detention effective
+20. A penalty for breaking the Aircraft Rules is:
+   OLD ANSWER: Whatever the Aircraft Act and the Rules provide, adjudicated by the proper authority
+21. For an aircraft registered in India, the Rules require keeping:
+   OLD ANSWER: A journey log, an aircraft log, and an engine log, among others
+22. Interfering with an aeronautical ground light, or showing a false light that can be mistaken for one, is:
+   OLD ANSWER: A matter the Rules specifically control
+23. Nationality and registration marks on an Indian aircraft are:
+   OLD ANSWER: VT followed by the registration, displayed as the Rules require
+24. A direction in a CAR, once issued, is:
+   OLD ANSWER: Binding on the persons to whom it is issued

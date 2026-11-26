@@ -1,0 +1,832 @@
+
+---470---
+9ERATIONAL PROCEDURES
+(ICAO ANNEX 6,
+WR SECTION 2, AIRWORTHINESS SERIES 'X', PART VII,
+SECTION 8 - AIRCRAFT OPERATIONS SERIES ‘C’ PART |
+AIRCRAFT OPERATIONS, SERIES ‘O'", PART Il
+_ AIRCRAFT OPERATIONS SERIES '0' PART lil,
+CTION 7 - FLIGHT CREW STANDARDS, TRAINING AND
+LICENSING SERIES 'J', PART lll, ISSUE Il,
+FDTL, DATED 23 MAR 2021, ETC.)
+
+CAO ANNEX 6, PARTS I, II AND III (AS APPLICABLE)
+alicah Hlity. The Standards and Recommended Practices contained in Annex
+2 shs be applicable to the operation of aeroplanes by operators authorized to
+Hternational commercial air transport operations. A second part to Annex
+
+) *xclusively with international general aviation, became applicable in
+Sr i969. A third part, dealing with all international helicopter operations,
+picable in November 1986.
+GENERAL REQUIREMENTS
+System: An operator shall establish one quality system and designate one
+aNager to monitor compliance with, and adequacy of, procedures required to
+
+Me operational practices and airworthy aeroplanes. Compliance monitoring
+ude a feed-back system to the accountable manager to ensure corrective
+
+perato: Shall take all reasonable measures to ensure that no Person is in any
+e#eroplane in flight which is not a part designed for the accommodation of
+mess temporary access has been granted by the commander to any part of
+
+455
+
+---471---
+> ATR REGULATIONS
++ For the purpose of taking action necessary for the safety of the ae oplan
+any person, animal or goods therein; or a
+» In which cargo or stores are carried, being a part which is designed we
+person to have access thereto while the aeroplane is in fight. a
+Admission to Flight Deck
+An operator must ensure that no person, other thana flight crew memberg
+to a flight, is admitted to, or carried in, the flight deck unless that person ist 4
++ An operating crew member,
++  A-representative of the Authority responsible for certification, liger
+inspection if this is required for the performance of his official duteg
++ Permitted by, and carried in accordance with instructions contained
+Operations Manual.
+The final decision regarding the admission to the flight deck shal
+responsibility of the commander. .
+Unauthorized carriage. An operator shall take all reasonable meas
+ensure that no person secretes himself or secretes cargo on board an aero plan
+Portable electronic devices. An operator shall not permit any person
+and take all reasonable measures to ensure that no person does use, on |
+aeroplane, a portable electronic device that can adversely affect the perio mat é
+aeroplane’s systems and equipment. 3
+Documents to be carried
+No person in charge of any aircraft shall allow such aircraft to be flowm
+following valid documents, as applicable (in original or attested copies), are &
+board the aircraft:
+» Certificate of Registration;
+» Certificate of Airworthiness;
+» Airworthiness Review Certificate (ARC),
+- A document attesting Noise Certification of the aeroplane! helicop
+» Air Operator's Permit;
+» Appropriate Licences for each member of the flight crew;
+»  Aeromobile Radio operation Licence for Radio Communication api
+* Journey Log Book or equivalent documents approved by the 2 BC.
+* (Operations Manual,
+* Minimum Equipment List; :
+* Cabin Crew Manual;
+406
+
+---472---
+OPERATIONAL PROCEDURES
+» Cockpit and Emergency Check List unless these form part of Fhght Manual,
+carried on board: Checklists for take off, cruise and landing phases shall be
+displayed in the cockpit unless the lists form a part of the Flight Manual,
+carried on board.
++ eroplane/ Helicopter search procedure checkhst;
++ Maintenance Release/Certificate to release to gervice:
+
+- LOPA (Layout of Passenger Arrangement);
+
++ Emergency and Safety Equipment Layout,
+
+* Route guides;
+
+» (Current and suitable navigation charts/maps for the planned fhght route
+and all other routes along which it is reasonable to expect that the flight
+may be diverted;
+
+Weight Schedule;
+| (Load and Trim Sheet;
+‘Tfearrying passengers, a list of their names and places of embarkation and
+Tfearrying cargo, a manifest and detailed declarations of the cargo, and
+Ifcarrying dangerous goods, a list of such goods. This hist must be specifically
+brought to the notice of Pilot-in-Command, before the flight.
+c ent comprehensive insurance policy covering passengers and their
+baggage, crew, third party risks, hull loss.
+Chee lists for take off, cruise and landing phases shall be displayed in the
+nless the lists form a part of the Flight Manual, carried on board.
+operators of passenger aircraft shall provide passenger safety information
+ard at every passenger seat location, Such card shall make use of symbology
+fhe instructions in a clear and concise manner.
+on Retained on Ground
+rehall ensure that:
+ast for the duration of each flight or series of flights;
+Information relevant to the flight and appropriate for the type of operation
+‘Preserved on the ground; and
+he information is retained until it has been duplicated at the place at
+mich it will be stored in accordance with rules or, if this is impracticable,
+hé same information is carried in a fireproof container in the aeroplane.
+ART
+
+---473---
+AIR REGULATIONS
+Power to Inspect }
+An operator shall ensure that any person authorized by the Authority in :
+at any time to board and fly in any aeroplane operated in accordance with ;
+issued by that Authority and to enter and remain on the flight deck provided 4
+commander may refuse access to the flight deck if, in his opinion, the safet
+aeroplane would thereby be endangered. -*
+OPERATOR CERTIFICATION
+Air operator Permit/ certificate (AOC): _
+A Permit /Certificate authorizing an operator to carry out specified com
+air transport operations, “a
+State of the Operator: ;
+The State in which the operator's principal place of business is located ar,
+is no such place of business, the operator's permanent residence. r
+Contracting States shall recognize as valid an air operator certifies be ise
+another Contracting State, provided that the requirements under which he cer
+Was issued are at least equal to the applicable Standards specified in Annex 6,
+Issue j
+The issuance of an air operator certificate (AOC) is “dependent upon nec
+demonstrating” to the State that its organization, training policy and progra
+flight operations, ground handling and maintenance arrangements are Bi
+considering the nature and extent of the operations to be conducted. The part:
+process involves the State's evaluation of each operator and a determination
+operator is capable of conducting safe operations before initial issuance of an A
+the addition of any subsequent authorizations to an AOC.
+Validity of an AOC
+The validity of an AOC shall depend upon the operator maintaining thee
+certification standards under the supervision of the State of the C rato
+Supervision requires that a system of continued surveillance be established ty
+the required standards of operations are maintained.
+458
+
+---474---
+AIR REGULATIONS
+
+Restricted Aerodrome Operating Minima shall be based on additives «
+to the Normal AOM as below; a
+
+Restricted AOM = Normal AOM DA(H)/MDA (H) + 100 ft and normal AQ
+
+Visibility/RVR + 400 m y
+Commencement and Continuation of Approach (Approach Ban Poliey),
+
+The PIC shall not commence an instrument approach if the reported RV Vis
+is below the applicable minimum. If, after commencing an instrument approach
+reported RVR/Visibility falls below the applicable minimum, the approach shal)
+continued: a
+
+(a) below 1 000 ft above the aerodrome; or
+
+(b) into the final approach segment.
+
+Where the RVR is not available, RVR values may be derived by convert
+reported visibility.
+
+If, after entering the final approach segment or descending below 1000 ft abs
+aerodrome elevation, the reported RVR/visibility falls below the applicable mink
+the approach may be continued to DA/H or MDA/H.
+
+The approach may be continued below DA/H or MDA/H and the lance ing mh
+completed provided that the required visual reference is established at the Dé
+MD.A/H and is maintained, '
+
+The touch-down zone RVR is always controlling. If reported and relevan
+mid-point and stop-end RVR are also controlling. The minimum RVR value fo
+mid-point is 125 m or the RVR required for the touch-down zone if less, and ol
+the stop-end, For aeroplanes equipped with a stop-end (roll-out) guidance or 60
+system, the minimum RVR value for the mid-point is 50 m. Note: “Relevant;
+context, means that part of the runway used during the high speed phase of the la
+down to a speed of approximately 60 knots.
+
+VFR Operating Minima q
+
+An operator is to ensure that VFR flights are conducted in accordance Wil
+visual flight rules and in VMC. Special VFR flights are not permitted for comm
+air transport aeroplanes. *
+
+INSTRUMENT AND SAFETY EQUIPMENT REQUIREMENTS |
+Circuit Protection Devices y
+
+An operator shall not operate an aeroplane in which fuses are used unless ©
+are spare fuses available for use in flight equal to at least 10% of the numberal
+of each rating or three of each rating whichever is the greater.
+
+464
+
+---475---
+OPERATIONAL PROCEDURES
+4dshield Wipers
+_An operator shall not operate an aeroplane with a maximum certificated take-
+Pmass of more than 5,700 kg unless it is equipped at each pilot station with a
+nde hield wiper or equivalent means to maintain a clear portion of the windshield
+rborne Weather Radar Equipment
+_ Pressurised aeroplanes when carrying passengers, should be equipped with
+srative weather radar whenever such aeroplane are operated in areas where
+tanderstorms or other potentially hazardous weather conditions regarded as
+jectable with airborne weather radar may be expected to exist along the route either
+fight or under Instrument Meteorological Conditions.
+ght recorders.
+¥ “rash protected flight recorders comprise one or more of the following systems: a
+At data recorder (FDR), a cockpit voice recorder (CVR), an airborne image recorder
+R) and/or a data link recorder (DLR). Image and data link information may be
+orded on either the CVR or the FDR. Lightweight flight recorders comprise one or
+fe 0 the following systems: an aircraft data recording system (ADRS), a cockpit
+dio recording system (CARS), an airborne image recording system (AIRS) and/or a
+ta link recording system (DLES). Image and data link information may be recorded
+tither the CARS or the ADRS.
+All aeroplanes of a maximum certificated take-off mass of over 15 000 kp which
+prequired to be equipped with both a CVR and an FDR, shall be equipped with two
+mination recorders (FDR/CVR). One recorder shall be located as close to the cockpit
+facticable and the other recorder located aa far aft as practicable.
+‘All FDRs shall be capable of retaining the information recorded during at least
+LB st 25 hours of their operation.CVRs and Data link recorders shall be capable of
+ling the information recorded during at least the last two hours of their operation.
+All CVRs/CARS will retain information recorded for atleast last two hours of
+ll aeroplanes of a maximum certificated take-off mags of over 27000 kg for which
+Ndividual certificate of airworthiness is first issued on or after 1 January 2022
+be equipped with a CVR which shall retain the information recorded during at
+the last 25 hours of its operation.
+he CVR or a Cockpit Audio Recording System (CARS) shall start recording
+faircraft moves under it's own power and continuously record till aircraft is no
+A a bable of moving under it's own power. CVR/CARS shall not use magnetic tape
+e1or recording,
+465
+
+---476---
+AIR REGULATIONS
+Pressure Altitude: if
+All aeroplanes shall be equipped with a data source that provides p
+altitude information with a resolution of 7.62 m (25 ft), or better. —
+Microphones: d
+All flight crew members required to be on flight deck duty shall commy
+through boom or throat microphones below the transition level/altitude,
+Turbo-jet aeroplanes — forward-looking wind shear warning syste
+GPWS: =
+All turbo-jet aeroplanes of a maximum certificated take-off mass in exq
+700 kg or authorized to carry more than nine passengers should be equipper
+forward-looking wind shear warning system and a ground proximity warning #
+which has a forward looking terrain avoidance function. _
+ACAS II: ‘
+All turbine-engined aeroplanes of a maximum certificated take-off mass in é
+5,700 kg or authorized to carry more than 19 passengers shall be equipped
+airborne collision avoidance system (ACAS II).
+Security of the flight crew compartment: iq
+All passenger-carrying aeroplanes of a maximum certificated take-of f m
+excess of 45,500 kg or with a passenger seating capacity greater than 60)
+equipped with an approved flight crew compartment door that is designed
+penetration by small arms fire and grenade shrapnel, and to resist forciblem
+by unauthorized persons, This door shall be capable of being locked and unloe
+either pilot's station. fi
+First Aid Kits 7
+One or more first-aid kits as per the following table is carried for the use
+crew in managing incidents of ill health.
+Ee ee
+466
+
+---477---
+OPERATIONAL PROCEDURES
+
+Em argency Medical Kit
+
+Mec ieal supplies should comprise:
+
+a For aeroplanes required to carry cabin crew as part of the operating crew,
+one universal precaution kit (two for aeroplanes authorized to carry more
+than 290 passengers) for the use of cabin crew members in managing incidents
+of ill health associated with a case of suspected communicable disease, or in
+the case of illness involving contact with body fluids; and
+
++ For aeroplanes authorized to carry more than 100 passengers, on a sector
+
+length of more than two hours, a medical kit, for the use of medical doctors
+or other qualified persons in treating in-flight medical emergencies.
+Dxygen Supply
+Note:— Approximate altitudes in the Standard Atmosphere corresponding to the values
+Of absolute pressure used in the text are as follows:
+Absolute Pressure | Metres | Feet
+_monPa | 8000 10 000
+376 hPa
+A flight to be operated at flight altitude at which the atmospheric pressure in
+personnel compartments will be less than 700hPa shall not be commenced unless
+suffi lent stored breathing oxygen is carried to supply:
+) all crew members and 10% passengers for any period in excess of $0 minutes that
+the pressure in the compartment occupied by them will he between 700 hPa and
+620 hPa; and
+_ the crew and passengers for any period that the atmospheric pressure in
+compartments occupied by them will be less than 620 hPa.
+_ Aflight to be operated with a pressurised aeroplane shall not be commenced
+aless a sufficient quantity of stored breathing oxygen is carried to sup ply all the crew
+embers and passengers as is appropriate to the circumstances of the flight being
+nder aken, in the event of loss of presaurisation, for any period that the atmospheric
+Mesure in any compartment occupied by them would be less than 700 hPa. In addition,
+Hen an aeroplane is operated at flight altitudes at which the atmospheric pressure is
+ee: ‘han 376 hPa, or which, if operated at flight altitudes at the atmospheric pressure
+= Hore than 376 hPa and cannot descend safely within four minutes to a flight altitude
+“which the atmospheric pressure is equal to 620 hPa, there shall be no less than a
+eminute supply for the occupants of the passenger compartment.
+467
+
+---478---
+ATR REGULATIONS
+
+Pressurised aeroplanes which are intended to be operated at flight altin:
+which the atmospheric pressure would be less than 376 hPa., shall be equipped
+the device to provide positive warning to the flight crew of any dangerous |p
+pressurisation, “=
+Crew Protective Breathing Equipment ‘
+
+An operator shall not operate a preasurized aeroplane or, an unpregs
+aeroplane with a maximum certificated take-off mass exceedin £ 5 700 ke or ha
+maximum approved seating configuration of more than 19 seats unlesa:
+
+(1) It has equipment to protect the eyes, nose and mouth of each Hight crew me
+while on flight deck duty and to provide oxygen for a period of not ess th
+minutes. The supply for Protective Breathing Equipment (PBE) may be pro
+by the supplemental oxygen required . In addition, when the flight crew is:
+than one anda cabin crew member is not carried, portable PBE must be carri
+protect the eyes, nose and mouth of one member of the flight crew and to pre
+breathing gas for a period of not less than 15 minutes; and
+
+(2) It has sufficient portable PBE to protect the eyes, nose and mouth of all reg
+cabin crew members and to provide breathing gas for a period of not less the
+minutes. a
+
+MINIMUM FUEL REQUIREMENTS
+All Aeroplanes (except Helicopters)
+
+The amount of usable fuel to be carried shall, as a minimum, be based on
+
+following data: A
+Current aeroplane-specific data derived from a fuel consumption mont
+
+system, if available; or, if current aeroplane-specific data are not avails ale,
+
+provided by the aeroplane manufacturer: and the operating conditions for the pla
+flight including anticipated aeroplane mass; Notices to Airmen; current meteo rolog
+reports or a combination of current reports and forecasts: air traffic services pre red
+restrictions and anticipated delays; and the effects of deferred maintenance i ems.
+or configuration deviations.
+
+The pre-flight calculation of usable fuel required shall include:
+
+a) taxi fuel, which shall be the amount of fuel expected to be cons med b
+take-off taking into account local conditions at the departure aerodrome
+auxiliary power unit (APU) fuel consumption;
+
+b) trip fuel, which shall be the amount of fuel required to enable the aeroplh
+to fly from take-off or the point of in-flight re-planning, until landi ng at
+destination aerodrome taking into account the operating conditions.
+
+468
+
+---479---
+OPERATIONAL PROCEDURES
+‘¢) contingency fuel, which shall be the amount of fuel required to compensate
+for unforeseen factors. It shall be 5 per cent of the planned trip fuel or of
+the fuel required from the point of in-flight re-planning based on the
+consumption rate used to plan the trip fuel but, in any case, shall not be
+lower than the amount required to fly for five minutes at holding speed at
+450 m (1 600 ft) above the destination aerodrome in standard conditions;
+ie, -- Unjoreseen factors are those which could have aninfluence on the fuel consumption
+the destination aerodrome, such as deviations of an individual aeroplane from the
+pected fuel consumption data, deviations from forecast meteorological conditions,
+er ded delays and deviations from planned routings and/or cruising levels.
+d) destination alternate fuel, which shall be:
+1) where a destination alternate aerodrome is required, the amount
+of fuel required te enable the aeroplane to:
+i) perform a missed approach at the destination aerodrome:
+ii) climb to the expected cruising altitude;
+. iii) fly the expected routing;
+iv) descend to the point where the expected approach is initiated; and
+
+v) conduct the approach and landing at the destination alternate
+
+aerodrome; or
+1 2) where two destination alternate aerodromes are required, the
+amount of fuel, as calculated, required to enable the aeroplane to
+proceed to the destination alternate aerodrome which requires the
+greater amount of alternate fuel: or
+3) where a flight is operated without a destination alternate
+aerodrome, the amount of fuel required to enable the aeroplane to fly
+, for 15 minutes at holding speed at 450 m (1 500 ft) above destination
+aerodrome elevation in standard conditions: or
+4) where the aerodrome of intended landing is an isolated aerodrome:
+‘ vl) for a reciprocating engine aeroplane, the amount of fuel required
+to fly for 45 minutes plus 14 per cent of the flight time planned
+to be spent at cruising level, including final reserve fuel, or two
+hours, whichever is less; or .
+
+vii) for a turbine-engine aeroplane, the amount of fuel required to fly
+for two hours at normal cruise consumption above the destination
+aerodrome, including final reserve fuel;
+
+469
+
+---480---
+AIR REGULATIONS ]
+e) final reserve fuel, which shall be the amount of fuel calculated ygj
+estimated mass on arrival at the destination alternate aerodrome,
+destination aerodrome when no destination alternate aerodrome is reg
+5) fora reciprocating engine aeroplane, the amount of fuel pey
+to fly for 45 minutes, under speed and altitude conditions « necifi
+the State of the Operator; or _
+6) for a turbine-engine aeroplane, the amount of fuel reg aire
+for 30 minutes at holding speed at 450 m (1 500 ft) above aerge
+elevation in standard conditions; ;
+f) additional fuel, which shall be the supplementary amount of fuel re
+if the minimum fuel calculated is not sufficient to: .
+T) allow the aeroplane to descend as necessary and proceed to an al ’
+aerodrome in the event of engine failure or loss of pressury
+whichever requires the greater amount of fuel based on the assy
+that such a failure occurs at the most critical point along the rm
+viii) fly for 15 minutes at holding speed at 450 m (1 500 ft)
+aerodrome elevation in standard conditions: and
+ix) make an approach and landing;
+8) allow an aeroplane engaged in EDTO to comply with the ED ker
+fuel scenario as established by the State of the Operator;
+Extended diversion time operations (EDTO).
+
+Any operation by an aeroplane with two or more turbine engines” rhe
+diversion time to an en-route alternate aerodrome is greater than the thresho
+established by the State of the Operator.
+
+9) meet additional requirements not covered above;
+g) discretionary fuel, which shall be the extra amount of fuel to be cat
+the discretion of the pilot-in-command.
+Hand Fire Extinguishers
+Portable fire extinguishers provided shall be of a type which, when disel
+will not cause dangerous contamination of the air within the aeroplane. At Ie
+shall be located in:
+* the pilot's compartment; and
+. each passenger compartment that is separate from the pilot's compartms
+that is not readily accessible to the flight crew.
+Any portable fire extinguisher so fitted in accordance with the Certiie
+Airworthiness of the aeroplane may count as one prescribed.
+470
+
+---481---
+OPERATIONAL PROCEDURES
+yes and Crowhbars
+Sop ator shall not operate an aeroplane with a maximum certificated take-
+exceeding 5 700 kg or having a maximum approved passenger seating
+Hon of more than 9 seats unless it is equipped with at least one crash axe
+sar located on the flight deck. If the maximum approved passenger seating
+ation is more than 200 an additional crash axe or crowbar must be carried and
+nor near the most rearward galley area,
+yof break-in points
+sas of the fuselage suitable for break-in by rescue crews in emergency are
+on an aeroplane. The colour of the markings shall be red or yellow, and if
+¥ they shall be outlined in white to contrast with the background.
+for - Eme gency Evacuation
+ator shall, for each type of aeroplane, assign to all flight crew members the
+functions they are to perform in an emergency or in a situation requiring
+y evacuation, Annual training in accomplishing these functions shall be
+din the operator's training programme and shall include instruction in the
+| eme' gency and hfesaving equipment required to be carried, and drills in the
+¥ evacuation of the aeroplane.
+36 : tor shall not operate an aeroplane with a maximum approved passenger
+nfig ation of more than 60 and carrying one or more passengers unless it is
+ith portable battery-powered megaphones readily accessible for use by crew
+during an emergency evacuation, to the following seales:
+‘Passenger Seating Number of Megaphones
+_ Configuration Required
+a
+cy Li f htings
+petator shall not operate a passenger carrying aeroplane which has a
+SPproved passenger seating configuration of more than 9 unless it is
+oe ah emergency lighting system having an independent power supply to
+e evacuation of the aeroplane.
+471
+
+---482---
+AIR REGULATIONS
+Automatic Emergency Locator Transmitter
+All aeroplanes shall carry an automatic ELT. :
+All aeroplanes authorized to carry more than 19 passengers shall be ;
+with at least two ELTs, one of which shall be automatic. i?
+Life Jackets
+An operator shall ensure that passengers are made familiar with the location,
+of a
+. seat belts;
+. emergency exits;
+: life jackets, if the carriage of life jackets is prescribed;
+* oxygen dispensing equipment, if the provision of oxygen for the use of pag
+is prescribed; and -
+* other emergency equipment provided for individual use including p
+emergency briefing card. ‘a
+Life rafts and survival ELTs for extended over-water flights
+On overwater flights, an operator shall not operate an aeroplane at a
+away from land, which is suitable for making an emergency landi ne,
+life-rafts to carry all persons on board. Unless excess rafts of enough cap
+provided, the buoyancy and seating capacity beyond the rated capacity of
+must accommodate all occupants of the aeroplane in the event of a loss of a7
+the largest rated capacity. The life-rafts shall be equipped with:
+* A survivor locator light; and
+* Life saving equipment including means of sustaining life as appre pri
+flight to be undertaken and at least two survival Emergency Locator Tram
+(ELT(S)) capable of transmitting on the distress frequencies,
+Survival Equipment
+Operators shall at all times have available for immediate communi
+rescue coordination centers, lists containing information on the emergency a :
+equipment carried on board any of their aeroplanes engaged in internat
+navigation. The information shall include, as applicable, the number, colour
+of life rafts and pyrotechnics, details of emergency medical supplies, water
+and the type and frequencies of the emergency portable radio equipment. —
+|
+472
+
+---483---
+OPERATIONAL PROCEDURES
+UNICATION AND NAVIGATION EQUIPMENT REQUIREMENTS
+ane shall be provided with radio communication equipment capable of:
+fed » two-way communication for aerodrome control purposes,
+‘ane meteorological information at any time during flight; and
+jucting two-way communication at any time during flight with at least one
+RS cntics station and with such other aeronautical stations and on such
+mencies as may be prescribed by the appropriate authority.
+2 adio communication equipment shall provide for communications on the
+flights in defined portions of airspace or on routes where an RCP type has
+povided with communication equipment which will enable it to operate in
+dance with the prescribed RCP type(s); and
+athorized by the State of the Operator for operations in such airspace.
+jon Equipment
+ane shall be provided with navigation equipment which will enable it to
+cordance with its operational flight plan; and
+cordance with the requirements of air traffic services, except when navigation
+ghts under the visual flight rules is accomplished by visual reference to
+ions where a navigation specification for PBN has been prescribed, an
+c vided with navigation equipment which will enable it to operate in
+@ance with the prescribed navigation specification(s), and
+thorized by DGCA for operations in such operations.
+itépace formerly known as the “North Atlantic Minimum Navigational
+| cation s Airspace” (MNPSA), (FL285-420 inclusive), is re-designated as
+orth Atlantic High Level Airspace” (NAT HLA), The re-designation from
+8 to HLA is in keeping with the transition from capability based (MNP§) to
+Mrmance Based Navigation (PBN) in this segment of the NAT airspace.
+473
+
+---484---
+AIR REGULATIONS
+
+Radio Equipment 7
+
+Aeroplane when operated across land areas which may be designated by
+areas in which search and rescues would be especially difficult, shall be agu a.
+at least one survival radio equipment, stowed so as to facilitate its ready yg
+emergency which operates on VHF. The equipment shall be portable, not de
+for operation upon the aircraft power supply and capable of being operate d LW ;
+the aircraft by unskilled persons. Aeroplane shall also be equipped with such gig
+devices and life-saving equipment (including means of sustaining life), ag 4
+appropriate to the area over flown.
+Audio Selector Panel
+
+An operator shall not operate an aeroplane under IFR unless it is equippe
+an audio selector panel accessible to each required flight crew member,
+
+FLIGHT CREW
+Flight and Duty Time Limitations and Rest Requirements
+
+CIVIL AVIATION REQUIREMENT SECTION 7— FLIGHT CREW STANI
+TRAINING AND LICENSING SERIES J in three parts prescribes the Mas
+Limits of Flight Time, Flight Duty Period, Duty Period and Minimum Rest
+applicable to all fight crew and cabin crew of Scheduled, Non Scheduled,
+aviation and Scheduled Commuter Air Transport Services. 7
+Cabin Crew Member.
+
+Cabin Crew member are crew who perform duties in the interest. of 8
+passengers, duties assigned by the operator and the pilot-in-command of the
+but who shall not act as flight crew member. :
+Flight Crew Member. a
+
+A licensed crew member charged with duties essential to the op sratio
+aircraft during a flight duty period. ,
+Scheduled Commuter Operators. :
+
+Are operators permitted to operate aircraft weighing upto 40,000 kg. T
+permitted to operate commercial flights between two or more local destination
+Category I cities which include Mumbai Int'l, Kolkata Int'l, Delhi Int'l, Bangalo
+Hyderabad Int'l, Thiruvananthapuram, and Chennai. a
+
+4T4
+
+---485---
+: OPERATIONAL PROCEDURES
+DU’ PERIOD, FLIGHT DUTY PERIOD, FLIGHT TIME
+hIMITATIONS AND PRESCRIBED REST PERIODS FOR
+FLIGHT CREW ENGAGED IN SCHEDULED
+. AIR TRANSPORT PERATIONS.
+or" frHE AIRCRAFT RULES, 1937. Fatigue Management of Flight Crew
+Ti king into account the lkely impact of fatigue on the level of alertness of flight
+crew members and cabin crew members, the maximum limits of flight time,
+flight duty period and duty period of flight crew members as well as cabin crew
+members, and also the minimum rest periods required to be observed by such
+erew members, may be specified by the Director-General.
+No flight crew member or cabin crew member of a flying machine registered
+in India, or wet leased by an Indian operator, shall contravene the limitations
+stipulated by the Director-General,
+Every Indian operator shall establish a scheme of flight and duty time limitations
+and minimum rest periods for its fight crew members as well as cabin crew
+Members in accordance with the stipulations made by the Director-General and
+submit the same to the Director-General for approval and after approval by the
+Director-General, such scheme shall form part of the Operations Manual of the
+concerned operator.
+fibsequent paras, only high lights of CAR SERIES J PART Il] ISSUE III, Rev 2
+126 Mar 2024 for Flight Crew engaged in Scheduled Air Transport Operations are
+red. For other Operations please refer SERIES J PARTS I, [ and IV. For detailed
+mation please refer the relevant CARs.
+Acclimatized, It means a state in which a crew member's circadian biological
+is syn hronised to the time zone where the crew member is. A crew member is
+dered to be acclimatized to a 3 hour wide time zone surrounding the local time at
+out of departure. When the local time at the place where a flight duty commences
+rture time zone) differs by more than 3 hours from the local time at the place
+e the next duty starts, the crew member, for the calculation of the maximum daily
+ony period, is considered to be acclimatized to the departure time zone for the
+=o Hour, After 48 hours, the crew member shall be considered acclimatized to the
+Gime where the crew member starts his/her next duty.
+Acc ammodation. Means, for the purpose of standby and split duty, a quiet
+: cana te ble place not open to the public, with the ability to control light and
+Fature, equipped with adequate furniture that provides a crew member with the
+475
+
+---486---
+AIR REGULATIONS
+possibility to sleep, with enough capacity to accommodate all crew membe 3 pre
+the same time and with access to food and drink. ee
+Suitable Accommodation. Means, for the purpose of standby, split dy
+rest, a separate room for each for crew member located in a quiet environm
+equipped with a bed, which is sufficiently ventilated, has a device for regys
+temperature and light intensity, and access to food and drink. ak
+Augmented Flight Crew. Means, a flight crew, which comprises rm ore t
+minimum number required to operate the aircraft, allowing each flight crew mem
+leave the assigned post, for the purpose of in-flight rest, and to be replaced by ane
+flight crew member with equal or higher qualification. :
+Duty. Any task that flight crew members are required by the operator to pe
+including, for example, flight duty, administrative work, training, positioning
+standby when it is likely to induce fatigue. s
+Duty Period, A period which starts when a flight crew member is ree sired
+operator to report for, or to commence a duty and ends when that person is fre
+all duties. i”
+Flight Duty Period. A period which is intended to cover continuous:
+of duty that always includes a flight or series of flight for a flight crew memb
+commences when a flight crew member is required to report for duty and Finis
+engine(s) off at the end of the last flight on which he/she is a flight crew m ember
+Flight Time. The total time from the moment an aeroplane first moves]
+purpose of taking off until the moment it finally comes to rest at the end of the
+Note: “Flight time” as defined here is synonymous with the term “block-ti
+time or “chocks-to-chocks” time in general usage, which is measured from t ue th
+aeroplane first moves for the Purpose of takeojf until it finally stops at the end
+flight.
+
+Mixed Duty, When a crew member is required to report for a duty in ad
+of the stipulated reporting time, for a scheduled flight or series of flight, to cal
+a duty at the behest of Operator, the time spent on that duty shall be part 6
+subsequent FDP. a
+
+Fatigue. A physiological state of reduced mental or physical perfor!
+capability resulting from sleep loss or extended wakefulness, circadian aha
+workload (mental and/or physical activity) that can impair a crew member's aler
+and ability to safely operate an aircraft or perform safety related duties.
+
+Home Base, The location nominated by the Operator, having high degre
+permanence from which the crew member normally starts and ends a flight duty
+series of flight duty periods. cr
+
+476
+
+---487---
+OPERATIONAL PROCEDURES
+Temporary Home Base. The place of posting by the operator where the crew
+eates and starts a series of Duty Cycles, and which is not the same as Home Base.
+‘Local Day. Means a 24-hour period, commencing at 00:00 local time.
+Local Night. A period of 8 hours falling between 2200 hours and 0800 hours
+eal tim ey
+Wight Duty. Any Duty Period encroaching upon any portion of the time period
+i eet 9000 hrs and 0600 hrs in the time zone to which the crew is acclimatized.
+Operating Crew Member. Is acrew member, carrying out duties in an aircraft,
+Pc sitioning. The transferring of a non-operating flight crew member from place
+slace at the behest of the operator.
+: Note: ‘Pogitioning” as here defined is synonymous with the term “Deadheading".
+Reporting Time. The time at which flight crew member is required by an
+ator to report for duty.
+Rest Period. A continuous, uninterrupted and defined period of time, subsequent
+prior to duty, during which a flight crew member is free from all duties, standby
+Re: ¢ Facility. Means a bunk or seat with leg and foot support suitable for crew
+bere sleeping on board an aircraft.
+‘ster. A list provided by an operator of the times when a flight crew member is
+sd to undertake duties.
+Hote: “Roster” as here defined is synonymous with “Schedule”, “Line of Time",
+mand “Rotation”.
+andby. [t is a defined period of time during which a flight crew member is
+by the operator to be available to receive an assignment for a specific duty
+an intervening rest period.
+lector. Means the segment of a Flight Duty Period (FDP) between an aircraft
+wing for the purpose of taking off until it comes to rest after landing on the
+me Zi pne. Means a defined region of the earth with a umform local time which
+y one hour, or by part of one hour from the uniform local time of an adjoining
+mM the earth, irrespective of season.
+ain’ ng Flights. Flights for the purpose of Base Training, Familiarization,
+ing Aircraft Training and Checks (Skill Test/IR/PPC).
+I
+ATT
+
+---488---
+i
+AIR REGULATIONS
+
+Unforeseen Operational Circumstance. An unplanned ayant
+unforeseen weather, natural calamity, medical emergency, national pes
+for relief and rescue operations (mission oriented), equipment malfunctins
+closure, passenger, aircraft security, etc,, that is beyond the control of the om
+
+Ultra Long Range (ULR) Operations, Continuous non-stop lights §
+specific city pair involving any sector having a flight time of over 14 hrs and f
+periods up to 22 hrs at any time during a calendar year taking into account
+and seasonal wind changes. The ULR operations apply to both sectors of a city
+
+In-flight Rest Period. Means a period of time with in a flight dun in
+is to give a crew member an opportunity to rest before recommencing duty.
+
+Window Of Circadian Low (WOCL). WOCL meang A period b aa '
+and 0600h in the time zone to which a crew member is acclimatized. This
+of the window is calculated from scientific data on the circadian low of perf
+alertness, subject report (i.e. peak fatigue) and body temperature.
+OPERATOR'S RESPONSIBILITY
+
+Every operator shall establish a scheme for complying with the imitat
+Flight Time, Flight Duty Periods, Duty Periods and Rest Periods specifie d ini
+in respect of flight crew members. _
+
+Each Operator shall prepare the Flight Crew Roster sufficiently in |
+Roster should be published at least for a 7 day period and the weekly rest 4
+printed on the published roster, =
+
+Every operator shall assign a Home Base/Temporary Home Base | (nm
+duration shall be 7 days and the maximum recommended is 28 days) to ea
+crew member. :
+RESPONSIBILITY OF FLIGHT CREW MEMBER b
+
+No flight erew member may accept an assignment, which shall exe
+prescribed limitation.
+
+Flight crew members shall make best use of facilities and opportun ities t
+available or provided for rest and for the consumption of meals, and shall plan
+rest periods to ensure that they are fully rested.
+
+A flight crew member shall not perform flight crew duties ona flight if i
+or suspected that the flight crew member is fatigued to the extent that the &
+flight may be adversely affected,
+
+478
+
+---489---
+OPERATIONAL PROCEDURES
+FLIGHT TIME AND FLIGHT DUTY PERIOD LIMITS:
+{wo PILOT OPERATION
+j _ The maximum flight time and maximum flight duty period during any 24 hrs are
+jndicated in the following Table.
+é
+a aa a ewe
+al a a
+|
+: _ |
+For Operational enchroaching upon night
+|
+FLIGHT TIME AND FLIGHT DUTY PERIOD LIMITS :
+AUGMENTED CREW
+yy
+The maximum flight time and maximum flight duty period during any 24 hrs are ,
+indicated in the following Table,
+i
+|
+| @cre )
+K syn 12 Hrs. 16 Hrs. 15 Hrs. 14 Hrs. | a | ;
+|
+| Above 14 |
+| a hpoaise 17 Hrs, 21 Hrs. NA NA 1
+479
+
+---490---
+AIR REGULATIONS
+MAXIMUM CUMULATIVE FLIGHT TIME AND DUTY PERIOD :
+LIMITATIONS '
+In7consecutivedays | 35 |
+a
+In 365 consecutivedays | 1000 | 1800
+UNFORSEEN OPERATIONAL CIRUMSTANCES
+"Fhght Time", "Flight Duty Period,” "Landing" and "Consecutive Ni sht" mi
+extended due to unforeseen operational circumstances as follows: “i
+a) Flight Time by maximum of 01 hour.
+b) FDP by maximum of 02 hours.
+c) Only one extra landing may be carried out in the event of a diversion to comy
+the flight, including a consecutive night for completion of the flight.
+d) The above is subject to a cumulative limit of maximum of 04 hours (Flight T
+and maximum of 08 hours (FDP) during any period of 28 consecutive days.
+e) Inevent of Flight Duty Period extension up to 01 hour or Flight Time exten
+up to 30 minutes, the rest shall increase by 02 hours.
+fy Inevent of Flight Duty Period extension beyond 01 hour or Flight Time exter
+beyond 30 minutes, the rest shall increase by 04 hours, |
+#) Extension of the maximum basic FDP shall not be combined with split duty in
+game duty period. :
+h) In case of not utilizing any flight time after commencement of FDP teportil
+the crew can be utilized after a minimum of twice the time period spent 4
+reporting subject toa minimum limit of 12 hours of rest. '
+PIC in consultation with other Flight Crew members will convey their wi lings
+or consent to the Head of Operations for operating the flight.
+Cumulative Flight Time and Duty Time Limitations can be increased a5
+a) and b) above for 7, 14, 28 and 90 consecutive days maximums specified.
+Head of Operations will submit a quarterly report to the DGCA on all t
+extensions granted.
+480
+
+---491---
+OPERATIONAL PROCEDURES
+Sao shall be kept for 18 months of the duties performed and the rest periods
+‘ovided so a6 to facilitate inspection by the operator's authorized personnel and
+ery sillance/audit by DGCA officers, The records may he made available to fight crew
+481

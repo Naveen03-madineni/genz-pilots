@@ -31,15 +31,8 @@ SUBJECTS = [
         "slug": "radio-aids",
         "name": "Radio Aids & Instruments",
         "code": "RAI",
-        "duration": 20,
-        "blurb": "VOR, NDB, ILS, GPS and cockpit instruments.",
-    },
-    {
-        "slug": "human-perf",
-        "name": "Human Performance",
-        "code": "HPL",
-        "duration": 15,
-        "blurb": "Physiology, hypoxia, fatigue and CRM for DGCA.",
+        "duration": 40,
+        "blurb": "Original Radio Navigation practice on public ATPL/DGCA headings. Not copied from Oxford.",
     },
 ]
 
@@ -75,6 +68,33 @@ HF_CHAPTERS = [
     {"id": "crm", "name": "Ch 24 · CRM, TEM and LOFT"},
     {"id": "psychology", "name": "Ch 25 · Aviation psychology"},
     {"id": "physiology", "name": "Ch 26 · Aviation physiology"},
+]
+AR_CHAPTERS.extend(HF_CHAPTERS)
+
+TG_CHAPTERS = [
+    {"id": "_all", "name": "All Technical General"},
+]
+
+RAI_CHAPTERS = [
+    {"id": "_all", "name": "All Radio Aids & Instruments"},
+    {"id": "radio-waves", "name": "Ch 1 · Properties of radio waves"},
+    {"id": "propagation", "name": "Ch 2 · Radio propagation"},
+    {"id": "modulation", "name": "Ch 3 · Modulation"},
+    {"id": "antennae", "name": "Ch 4 · Antennae"},
+    {"id": "doppler", "name": "Ch 5 · Doppler radar systems"},
+    {"id": "vdf", "name": "Ch 6 · VHF direction finder (VDF)"},
+    {"id": "adf", "name": "Ch 7 · ADF / NDB"},
+    {"id": "vor", "name": "Ch 8 · VOR"},
+    {"id": "ils", "name": "Ch 9 · ILS"},
+    {"id": "mls", "name": "Ch 10 · Microwave landing system"},
+    {"id": "radar-principles", "name": "Ch 11 · Radar principles"},
+    {"id": "ground-radar", "name": "Ch 12 · Ground radar"},
+    {"id": "weather-radar", "name": "Ch 13 · Airborne weather radar"},
+    {"id": "ssr", "name": "Ch 14 · SSR"},
+    {"id": "dme", "name": "Ch 15 · DME"},
+    {"id": "rnav", "name": "Ch 16 · Area navigation (RNAV)"},
+    {"id": "efis", "name": "Ch 17 · EFIS"},
+    {"id": "gnss", "name": "Ch 18 · GNSS"},
 ]
 
 NAV_CHAPTERS = [
@@ -373,15 +393,15 @@ QUESTIONS = {
             "explain": "Airline Transport Pilot Licence issue age is generally 21 years under the Aircraft Rules.",
         },
         {
-            "q": "Documents usually required to be carried on a flight include:",
+            "q": "Passenger safety cards are documents provided:",
             "options": [
-                "The certificate of registration only, with no C of A",
-                "C of A, C of R, licences, journey log / documents as required by rules",
-                "Passport of every passenger always",
-                "Crew passports only, with no aircraft certificates",
+                "Only at the over-wing exits",
+                "At every passenger seat, using symbols so the instructions are clear",
+                "Only when a passenger asks for one",
+                "In the cockpit, for the pilots to read out in full",
             ],
             "answer": 1,
-            "explain": "Aircraft Rules require specified documents on board such as certificates of airworthiness and registration, crew licences and other prescribed papers.",
+            "explain": "The card sits at each passenger seat and uses symbols to keep the instructions short and clear.",
         },
         {
             "q": "Certificate of Airworthiness is issued by:",
@@ -536,26 +556,21 @@ QUESTIONS = {
             "explain": "ICAO requires operational English at a minimum level for international radiotelephony. DGCA endorses ELP on licences.",
         },
         {
-            "q": "CAR in Indian aviation means:",
-            "options": [
-                "Civil Aviation Requirements issued under DGCA",
-                "Cabin attendant roster",
-                "Chicago Air Route",
-                "Certificate of Annual Review only",
-            ],
-            "answer": 0,
-            "explain": "Civil Aviation Requirements (CARs) are DGCA’s detailed standards under the Aircraft Rules.",
+            "q": "Cabin crew first-aid kits carried for 150 passengers number:",
+            "options": ["1", "2", "3", "4"],
+            "answer": 1,
+            "explain": "Up to 100 passengers: one kit. From 101 to 199: two. From 200 to 299: three. From 300: four.",
         },
         {
-            "q": "The Pilot-in-Command may deviate from the rules in an emergency:",
+            "q": "In an unforeseen operational emergency, flight time and flight duty period may be extended by not more than:",
             "options": [
-                "Never, under any condition",
-                "To the extent required for safety, and must report as required",
-                "Only with a written DGCA letter before take-off",
-                "Only in Class G airspace",
+                "Three hours of flight time and six hours of duty",
+                "One hour of flight time and two hours of flight duty period",
+                "Thirty minutes in total for both",
+                "As long as the roster still looks tidy",
             ],
             "answer": 1,
-            "explain": "In an emergency the PIC may depart from rules as necessary for safety, then follow reporting requirements.",
+            "explain": "Only one extra landing is allowed, so a diversion can finish the flight. Across any 28 days the extras stay within 4 hours of flight time and 8 hours of duty.",
         },
         {
             "q": "Night in aviation flying-hour rules is generally the period:",
@@ -580,15 +595,15 @@ QUESTIONS = {
             "explain": "DG carriage follows ICAO Technical Instructions / IATA and DGCA rules: identification, packing, marking, documentation and acceptance checks.",
         },
         {
-            "q": "If ditching is likely, the PIC’s first operational priority is:",
+            "q": "Markings that show where the fuselage can be broken into in an emergency are:",
             "options": [
-                "Completing the company delay report",
-                "Protecting lives: alert ATC/rescue, brief cabin, prepare the aircraft and occupants",
-                "Completing only the company delay report before any distress call",
-                "Switching off transponder to save battery",
+                "Red or yellow, and outlined in white when the background needs the contrast",
+                "Always green",
+                "Blue, with no outline",
+                "Left unmarked so they do not confuse the passengers",
             ],
-            "answer": 1,
-            "explain": "Ditching is an emergency. The PIC manages the aircraft and people first: mayday, position, cabin preparation, then survival after impact.",
+            "answer": 0,
+            "explain": "The colour is red or yellow. White is the outline, used when the colour would not stand out on its own.",
         },
         {
             "q": "A Minimum Equipment List (MEL) allows dispatch:",
@@ -602,26 +617,26 @@ QUESTIONS = {
             "explain": "The MEL (from the MMEL, approved for the operator) lists defects that may be deferred, with procedures and time limits.",
         },
         {
-            "q": "If fuel remaining will not safely complete the flight as planned, the PIC should:",
+            "q": "If the fuel remaining is the turbine final reserve, that reserve is planned as:",
             "options": [
-                "Continue to destination without declaring if the flight plan is still open",
-                "Treat it as an emergency: divert, declare as required, and land with a safe reserve",
-                "Switch off one engine to save fuel in all cases",
-                "Reduce thrust only and continue without a fuel check",
+                "15 minutes at cruise thrust",
+                "30 minutes at holding speed, 1 500 ft above the destination, in standard conditions",
+                "45 minutes at cruise",
+                "Whatever is left after landing",
             ],
             "answer": 1,
-            "explain": "Low fuel is an emergency situation. Declare, divert, and protect a landing with required reserve — do not gamble on the original destination.",
+            "explain": "For a piston aeroplane the final reserve is 45 minutes, at the speed and altitude the State of the Operator specifies.",
         },
         {
-            "q": "Cabin crew number and emergency duties are set so that:",
+            "q": "Life rafts on an extended over-water flight must still carry everyone in an emergency if:",
             "options": [
-                "Cabin crew may be fewer than the certified minimum on all flights",
-                "Occupants can be evacuated and assisted within the required emergency standard",
-                "The PIC never needs a briefing",
-                "Only first-class passengers are helped",
+                "The weather is below minima",
+                "One raft, the one with the largest rated capacity, is lost",
+                "The flight is by day",
+                "Only half the seats are filled",
             ],
             "answer": 1,
-            "explain": "Cabin crew complement and training exist for safety: briefing, in-flight emergencies and rapid evacuation, not for sales only.",
+            "explain": "The rafts need a survivor locator light and survival equipment for the route, plus at least two survival locator beacons on the distress frequencies.",
         },
         {
             "chapter": "rules-air",
@@ -884,15 +899,15 @@ QUESTIONS = {
         {
             "chapter": "rules-air",
             "chapter_title": "Ch 4 · Rules of the air & signals",
-            "q": "Formation flight is allowed when:",
+            "q": "Civil formation flying in India, as stated in this chapter, is:",
             "options": [
-                "Any two aircraft meet by chance",
-                "Pre-arrangement is made and the flight is conducted as prescribed",
-                "Only above FL410",
-                "Never under any rule",
+                "Allowed when two aircraft meet by chance",
+                "Not permitted",
+                "Allowed only above FL410",
+                "Required on every IFR flight",
             ],
             "answer": 1,
-            "explain": "Formation requires prior arrangement between the pilots (and ATS as required). Casual joining on another aircraft is not formation flying.",
+            "explain": "The chapter states that no civil aircraft shall be flown in formation in India.",
         },
         {
             "chapter": "rules-air",
@@ -1062,10 +1077,10 @@ QUESTIONS = {
         {
             "chapter": "rules-air",
             "chapter_title": "Ch 4 · Rules of the air & signals",
-            "q": "A flight plan shall be amended or a new delay sent if departure is delayed by more than about:",
-            "options": ["30 seconds", "30 minutes from the estimated off-block time (typical ATS rule)", "12 hours", "One week"],
+            "q": "A flight plan shall be amended or a new delay sent if departure is delayed by:",
+            "options": ["30 seconds", "15 minutes or more from the previously filed departure time", "12 hours", "One week"],
             "answer": 1,
-            "explain": "If you are delayed more than 30 minutes after EOBT (check AIP), tell ATS so the plan stays valid.",
+            "explain": "The chapter says a proposed delay of 15 minutes or more is notified to ATC. The pilot-in-command amends the flight plan or files a new one and cancels the old one.",
         },
         {
             "chapter": "rules-air",
@@ -1274,12 +1289,12 @@ QUESTIONS = {
             "q": "Unless authorised by ATS, a VFR flight shall not be flown:",
             "options": [
                 "In Class G below 500 ft ever",
-                "Above FL 200, or at transonic / supersonic speed",
+                "Above FL 150, at transonic or supersonic speed, or more than 100 NM seaward from the shoreline in controlled airspace",
                 "With a functioning radio",
                 "In sight of the surface in Class G",
             ],
             "answer": 1,
-            "explain": "Annex 2 VFR limits: no VFR above FL 200 unless the ATS authority permits it, and not at transonic or supersonic speed. Class A is IFR only.",
+            "explain": "Unless the ATS authority authorises it, VFR is not flown above FL150, at transonic or supersonic speed, or more than 100 NM seaward from the shoreline inside controlled airspace.",
         },
         {
             "chapter": "rules-air",
@@ -1404,23 +1419,23 @@ QUESTIONS = {
         {
             "chapter": "rules-air",
             "chapter_title": "Ch 4 · Rules of the air & signals",
-            "q": "A flight plan for a flight to be given ATC service is normally submitted:",
+            "q": "A flight plan for an intended flight is submitted:",
             "options": [
                 "After landing only",
-                "At least 60 minutes before departure, or as soon as possible if that cannot be done",
+                "At least 3 hours before EOBT, and not earlier than 120 hours before EOBT",
                 "Only if the visibility is below 1000 m",
                 "Never for IFR",
             ],
             "answer": 1,
-            "explain": "Annex 2: file at least 60 minutes before departure when ATC (or advisory) service is required, unless the ATS authority sets another time.",
+            "explain": "The chapter requires the flight plan at least 180 minutes before estimated off-block time, and not earlier than 120 hours. A remotely piloted aircraft plan is filed at least 24 hours before departure.",
         },
         {
             "chapter": "rules-air",
             "chapter_title": "Ch 4 · Rules of the air & signals",
-            "q": "For an uncontrolled flight, a flight plan is typically delayed-out if departure slips by more than:",
-            "options": ["30 seconds", "One hour after EOBT (typical)", "12 hours", "One week"],
+            "q": "When a flight plan has already been filed, a proposed departure delay must be notified if it is:",
+            "options": ["30 seconds", "15 minutes or more", "12 hours", "One week"],
             "answer": 1,
-            "explain": "Controlled flights: about 30 minutes late. Uncontrolled: about one hour. Then amend the plan or file a new one (check AIP).",
+            "explain": "The chapter uses 15 minutes or more for a filed flight plan. It does not give a separate one-hour rule for an uncontrolled flight.",
         },
         {
             "chapter": "rules-air",
@@ -1733,15 +1748,15 @@ QUESTIONS = {
         {
             "chapter": "rules-air",
             "chapter_title": "Ch 4 · Rules of the air & signals",
-            "q": "The intercepted aircraft acknowledges ‘follow me’ by day by:",
+            "q": "The intercepted aircraft acknowledges ‘follow me’ by:",
             "options": [
                 "Switching the transponder off",
-                "Rocking its wings",
+                "Flashing its navigation lights at irregular intervals, by day or night",
                 "Firing a red flare only",
                 "Descending in a spiral",
             ],
             "answer": 1,
-            "explain": "Day: rock wings to say you understand. Night: irregular flashing of nav lights.",
+            "explain": "The interceptor rocks its wings, from slightly ahead and normally to the left, to say follow me. The intercepted aircraft answers by flashing its navigation lights at irregular intervals. Rocking wings is not the intercepted aircraft’s reply.",
         },
         {
             "chapter": "rules-air",
@@ -1854,9 +1869,9 @@ QUESTIONS = {
             "chapter": "rules-air",
             "chapter_title": "Ch 4 · Rules of the air & signals",
             "q": "In RVSM airspace the normal vertical separation between IFR aircraft is:",
-            "options": ["2000 ft from FL290 to FL410", "1000 ft between the published RVSM levels", "500 ft always", "10 000 ft"],
-            "answer": 1,
-            "explain": "RVSM reduced the old 2000 ft gap to 1000 ft in the designated band (typically FL290–FL410) for approved aircraft.",
+            "options": ["2000 ft in the same direction and 1000 ft in the reciprocal direction, from FL290 to FL410", "500 ft always", "10 000 ft", "No vertical separation"],
+            "answer": 0,
+            "explain": "The cruising-level table in this chapter states that RVSM separation from FL290 to FL410 is 2000 ft in the same direction and 1000 ft in the reciprocal direction. Above that band it doubles. VFR levels are not available in RVSM airspace.",
         },
         {
             "chapter": "rules-air",
@@ -1958,15 +1973,15 @@ QUESTIONS = {
         {
             "chapter": "rules-air",
             "chapter_title": "Ch 4 · Rules of the air & signals",
-            "q": "Aircraft shall not be flown in formation except by pre-arrangement, and the formation is:",
+            "q": "Civil aircraft flown in formation in India are:",
             "options": [
                 "Exempt from all ATC",
-                "Treated as a single aircraft as regards navigation and reporting, under the leader",
-                "Always illegal in India",
+                "Treated as a normal flight with no extra rule",
+                "Not permitted",
                 "Allowed only above FL600",
             ],
-            "answer": 1,
-            "explain": "One leader, one plan, one clearance where ATC is involved. Separation inside the formation is the leader’s job.",
+            "answer": 2,
+            "explain": "The chapter states that no civil aircraft shall be flown in formation in India.",
         },
         {
             "chapter": "rules-air",
@@ -2445,12 +2460,14 @@ QUESTIONS = {
     ],
     "radio-aids": [
         {
+            "chapter": "vor",
             "q": "A VOR provides:",
             "options": ["Distance only", "Bearing (radial) information", "Glide path only", "Weather radar"],
             "answer": 1,
             "explain": "VOR is a VHF omni-directional range giving magnetic radials from the station.",
         },
         {
+            "chapter": "dme",
             "q": "DME measures distance by:",
             "options": [
                 "Sound delay",
@@ -2462,24 +2479,28 @@ QUESTIONS = {
             "explain": "DME slant range is derived from the time delay of transponder replies.",
         },
         {
+            "chapter": "ils",
             "q": "ILS localizer provides:",
             "options": ["Glide path", "Lateral guidance to the runway", "DME only", "TCAS"],
             "answer": 1,
             "explain": "Localizer gives left/right guidance. Glide slope gives vertical guidance.",
         },
         {
+            "chapter": "ils",
             "q": "A typical ILS glide path angle is about:",
             "options": ["1°", "3°", "8°", "15°"],
             "answer": 1,
             "explain": "Standard ILS glide path is approximately 3 degrees.",
         },
         {
+            "chapter": "adf",
             "q": "NDB information is displayed on:",
             "options": ["HSI only", "ADF indicator", "Altimeter", "Tachometer"],
             "answer": 1,
             "explain": "Non-Directional Beacon bearings are shown on the ADF (RMI/relative bearing indicator).",
         },
         {
+            "chapter": "gnss",
             "q": "GPS accuracy depends on:",
             "options": [
                 "Number and geometry of satellites in view",
@@ -2491,12 +2512,14 @@ QUESTIONS = {
             "explain": "Satellite geometry (DOP) and number of satellites strongly affect GNSS accuracy.",
         },
         {
+            "chapter": "efis",
             "q": "The attitude indicator is gyroscopic and shows:",
             "options": ["Heading only", "Pitch and bank", "Turn rate only", "Airspeed"],
             "answer": 1,
             "explain": "The AI / artificial horizon displays aircraft pitch and roll attitude.",
         },
         {
+            "chapter": "efis",
             "q": "Pitot blockage with open static source typically causes the ASI to:",
             "options": [
                 "Read like an altimeter with altitude change",
@@ -2510,18 +2533,21 @@ QUESTIONS = {
     ],
     "human-perf": [
         {
+            "chapter": "physiology",
             "q": "Hypoxia is a deficiency of:",
             "options": ["Carbon dioxide", "Oxygen in the body", "Nitrogen", "Cabin heat"],
             "answer": 1,
             "explain": "Hypoxia is inadequate oxygen for body tissues, a major high-altitude risk.",
         },
         {
+            "chapter": "physiology",
             "q": "Time of useful consciousness at 25,000 ft without oxygen is roughly:",
             "options": ["Several hours", "A few minutes", "One day", "Unaffected"],
             "answer": 1,
             "explain": "TUC at FL250 is on the order of 3–5 minutes, and much less at higher levels.",
         },
         {
+            "chapter": "physiology",
             "q": "The most effective way to reduce spatial disorientation is to:",
             "options": [
                 "Trust body sensations",
@@ -2533,6 +2559,7 @@ QUESTIONS = {
             "explain": "Vestibular illusions are common in IMC; trained instrument scan is the defence.",
         },
         {
+            "chapter": "physiology",
             "q": "Alcohol can remain a flight-safety factor because it:",
             "options": [
                 "Never affects the inner ear",
@@ -2544,6 +2571,7 @@ QUESTIONS = {
             "explain": "Alcohol impairs judgement, coordination and vestibular function. Observe bottle-to-throttle rules.",
         },
         {
+            "chapter": "crm",
             "q": "The “sterile cockpit” concept means:",
             "options": [
                 "No passengers ever",
@@ -2565,13 +2593,171 @@ QUESTIONS = {
 
 from exams.ar_extra_questions import AR_EXTRA_QUESTIONS
 from exams.bali_ar_chapters import BALI_AR_QUESTIONS, BALI_HF_QUESTIONS
+from exams.bali_hf_studied import BALI_HF_STUDIED
 from exams.bali_ar_expand_a import BALI_AR_EXPAND_A
 from exams.bali_ar_expand_b import BALI_AR_EXPAND_B
+from exams.bali_ar_ch1_studied import BALI_AR_CH1_STUDIED
+from exams.bali_ar_ch2_studied import BALI_AR_CH2_STUDIED
+from exams.bali_ar_ch3_studied import BALI_AR_CH3_STUDIED
+from exams.bali_ar_ch4_studied import BALI_AR_CH4_STUDIED
 from exams.bali_nav_chapters import BALI_NAV_QUESTIONS
+from exams.nav_extra_questions import NAV_EXTRA_QUESTIONS
+from exams.rai_extra_questions import RAI_EXTRA_QUESTIONS
 
 QUESTIONS["air-regulations"].extend(AR_EXTRA_QUESTIONS)
 QUESTIONS["air-regulations"].extend(BALI_AR_QUESTIONS)
 QUESTIONS["air-regulations"].extend(BALI_AR_EXPAND_A)
 QUESTIONS["air-regulations"].extend(BALI_AR_EXPAND_B)
+QUESTIONS["air-regulations"].extend(BALI_AR_CH1_STUDIED)
+QUESTIONS["air-regulations"].extend(BALI_AR_CH2_STUDIED)
+QUESTIONS["air-regulations"].extend(BALI_AR_CH3_STUDIED)
+QUESTIONS["air-regulations"].extend(BALI_AR_CH4_STUDIED)
+
+# Ch 1: ten items that could not be verified in the Bali text were replaced (see bali_ar_ch1_replacements.py).
+from exams.bali_ar_ch1_replacements import BALI_AR_CH1_REPLACEMENTS, CH1_REMOVED_QUESTIONS
+QUESTIONS["air-regulations"] = [
+    _q for _q in QUESTIONS["air-regulations"]
+    if not (_q.get("chapter") == "definitions" and _q["q"] in CH1_REMOVED_QUESTIONS)
+]
+QUESTIONS["air-regulations"].extend(BALI_AR_CH1_REPLACEMENTS)
+
+from exams.bali_ar_ch567_replacements import CH5_REMOVED, CH6_REMOVED, CH7_REMOVED, CH5_NEW, CH6_NEW, CH7_NEW
+_removed_567 = {
+    "ats": set(CH5_REMOVED),
+    "separation": set(CH6_REMOVED),
+    "sep-aerodrome": set(CH7_REMOVED),
+}
+QUESTIONS["air-regulations"] = [
+    _q for _q in QUESTIONS["air-regulations"]
+    if _q.get("q") not in _removed_567.get(_q.get("chapter"), ())
+]
+QUESTIONS["air-regulations"].extend(CH5_NEW)
+QUESTIONS["air-regulations"].extend(CH6_NEW)
+QUESTIONS["air-regulations"].extend(CH7_NEW)
+
+from exams.bali_ar_ch8910_replacements import (
+    CH8_REMOVED, CH9_REMOVED, CH10_REMOVED, CH8_NEW, CH9_NEW, CH10_NEW,
+)
+_removed_8910 = {
+    "adc": set(CH8_REMOVED),
+    "surveillance": set(CH9_REMOVED),
+    "ais": set(CH10_REMOVED),
+}
+QUESTIONS["air-regulations"] = [
+    _q for _q in QUESTIONS["air-regulations"]
+    if _q.get("q") not in _removed_8910.get(_q.get("chapter"), ())
+]
+QUESTIONS["air-regulations"].extend(CH8_NEW)
+QUESTIONS["air-regulations"].extend(CH9_NEW)
+QUESTIONS["air-regulations"].extend(CH10_NEW)
+
+from exams.bali_ar_ch4_replacements import CH4_REMOVED, CH4_NEW
+QUESTIONS["air-regulations"] = [
+    _q for _q in QUESTIONS["air-regulations"]
+    if not (_q.get("chapter") == "rules-air" and _q.get("q") in set(CH4_REMOVED))
+]
+QUESTIONS["air-regulations"].extend(CH4_NEW)
+
+from exams.bali_ar_ch11_replacements import CH11_REMOVED, CH11_NEW
+QUESTIONS["air-regulations"] = [
+    _q for _q in QUESTIONS["air-regulations"]
+    if not (_q.get("chapter") == "search-rescue" and _q.get("q") in set(CH11_REMOVED))
+]
+QUESTIONS["air-regulations"].extend(CH11_NEW)
+
+from exams.bali_ar_ch12_replacements import CH12_REMOVED, CH12_NEW
+QUESTIONS["air-regulations"] = [
+    _q for _q in QUESTIONS["air-regulations"]
+    if not (_q.get("chapter") == "visual-aids" and _q.get("q") in set(CH12_REMOVED))
+]
+QUESTIONS["air-regulations"].extend(CH12_NEW)
+
+from exams.bali_ar_ch13_replacements import CH13_REMOVED, CH13_NEW
+QUESTIONS["air-regulations"] = [
+    _q for _q in QUESTIONS["air-regulations"]
+    if not (_q.get("chapter") == "ans-ops" and _q.get("q") in set(CH13_REMOVED))
+]
+QUESTIONS["air-regulations"].extend(CH13_NEW)
+
+from exams.bali_ar_ch14_replacements import CH14_REMOVED, CH14_NEW
+QUESTIONS["air-regulations"] = [
+    _q for _q in QUESTIONS["air-regulations"]
+    if not (_q.get("chapter") == "national-law" and _q.get("q") in set(CH14_REMOVED))
+]
+QUESTIONS["air-regulations"].extend(CH14_NEW)
+
+from exams.bali_ar_ch15_replacements import CH15_REMOVED, CH15_NEW
+QUESTIONS["air-regulations"] = [
+    _q for _q in QUESTIONS["air-regulations"]
+    if not (_q.get("chapter") == "licensing" and _q.get("q") in set(CH15_REMOVED))
+]
+QUESTIONS["air-regulations"].extend(CH15_NEW)
+
+from exams.bali_ar_ch16_replacements import CH16_REMOVED, CH16_NEW
+QUESTIONS["air-regulations"] = [
+    _q for _q in QUESTIONS["air-regulations"]
+    if not (_q.get("chapter") == "airworthiness" and _q.get("q") in set(CH16_REMOVED))
+]
+QUESTIONS["air-regulations"].extend(CH16_NEW)
+
+from exams.bali_ar_ch18_replacements import CH18_REMOVED, CH18_NEW
+QUESTIONS["air-regulations"] = [
+    _q for _q in QUESTIONS["air-regulations"]
+    if not (_q.get("chapter") == "special-ops" and _q.get("q") in set(CH18_REMOVED))
+]
+QUESTIONS["air-regulations"].extend(CH18_NEW)
+
+from exams.bali_ar_ch19_replacements import CH19_REMOVED, CH19_NEW
+QUESTIONS["air-regulations"] = [
+    _q for _q in QUESTIONS["air-regulations"]
+    if not (_q.get("chapter") == "communications" and _q.get("q") in set(CH19_REMOVED))
+]
+QUESTIONS["air-regulations"].extend(CH19_NEW)
+
+from exams.bali_ar_ch20_replacements import CH20_REMOVED, CH20_NEW
+QUESTIONS["air-regulations"] = [
+    _q for _q in QUESTIONS["air-regulations"]
+    if not (_q.get("chapter") == "accident" and _q.get("q") in set(CH20_REMOVED))
+]
+QUESTIONS["air-regulations"].extend(CH20_NEW)
+
+from exams.bali_ar_ch21_replacements import CH21_REMOVED, CH21_NEW
+QUESTIONS["air-regulations"] = [
+    _q for _q in QUESTIONS["air-regulations"]
+    if not (_q.get("chapter") == "facilitation" and _q.get("q") in set(CH21_REMOVED))
+]
+QUESTIONS["air-regulations"].extend(CH21_NEW)
+
+from exams.bali_ar_ch22_replacements import CH22_REMOVED, CH22_NEW
+QUESTIONS["air-regulations"] = [
+    _q for _q in QUESTIONS["air-regulations"]
+    if not (_q.get("chapter") == "security" and _q.get("q") in set(CH22_REMOVED))
+]
+QUESTIONS["air-regulations"].extend(CH22_NEW)
+
 QUESTIONS["human-perf"].extend(BALI_HF_QUESTIONS)
+QUESTIONS["human-perf"].extend(BALI_HF_STUDIED)
+for _hf_q in QUESTIONS["human-perf"]:
+    if not _hf_q.get("chapter"):
+        _hf_q["chapter"], _hf_q["chapter_title"] = hf_chapter(_hf_q["q"])
+
+from exams.bali_hf_ch23_replacements import (
+    CH23_REMOVED, CH23_NEW, CH24_REMOVED, CH24_NEW,
+    CH25_REMOVED, CH25_NEW, CH26_REMOVED, CH26_NEW,
+)
+for _slug, _removed in (
+    ("hpl-limits", CH23_REMOVED),
+    ("crm", CH24_REMOVED),
+    ("psychology", CH25_REMOVED),
+    ("physiology", CH26_REMOVED),
+):
+    _drop = set(_removed)
+    QUESTIONS["human-perf"] = [
+        _q for _q in QUESTIONS["human-perf"]
+        if not (_q.get("chapter") == _slug and _q.get("q") in _drop)
+    ]
+QUESTIONS["human-perf"].extend(CH23_NEW + CH24_NEW + CH25_NEW + CH26_NEW)
+QUESTIONS["air-regulations"].extend(QUESTIONS.pop("human-perf"))
 QUESTIONS["air-navigation"].extend(BALI_NAV_QUESTIONS)
+QUESTIONS["air-navigation"].extend(NAV_EXTRA_QUESTIONS)
+QUESTIONS["radio-aids"].extend(RAI_EXTRA_QUESTIONS)

@@ -20,265 +20,44 @@ let subjects = [];
 let quiz = null;
 let timerId = null;
 let answersReturn = "result";
+let answersAttempt = null;
 let finishing = false;
+let auditFilter = { status: "", subject: "" };
 let chapterSetsParent = "air-regulations";
-let voiceOn = localStorage.getItem("genzVoice") !== "off";
-let speechLang = localStorage.getItem("genzSpeechLang") || "en";
-const SPEECH_LANGS = {
-  en: "en-US",
-  hi: "hi-IN",
-  te: "te-IN",
-  ta: "ta-IN",
-  kn: "kn-IN",
-  ml: "ml-IN",
-};
-const sfx = {
-  landing: new Audio("./sounds/landing.wav"),
-  crash: new Audio("./sounds/crash.wav"),
-};
-Object.values(sfx).forEach((a) => {
-  a.preload = "auto";
-});
+let lessonTimer = null;
+let lessonPlaying = false;
 
-function playResultSound(ok) {
-  const clip = ok ? sfx.landing : sfx.crash;
-  clip.pause();
-  clip.currentTime = 0;
-  clip.play().catch(() => {});
+function stopLessonVideo() {
+  lessonPlaying = false;
+  if (lessonTimer) {
+    window.clearInterval(lessonTimer);
+    lessonTimer = null;
+  }
+  if (window.ConceptVideos) window.ConceptVideos.stop();
+  const playBtn = document.getElementById("lessonPlay");
+  if (playBtn) playBtn.textContent = "Play explanation video";
+  const overlay = document.getElementById("lessonOverlay");
+  if (overlay) overlay.classList.remove("playing");
+  const video = document.getElementById("lessonVideoEl");
+  if (video) {
+    video.pause();
+  }
 }
-
-let langAudio = null;
-let speakSeq = 0;
 
 function stopSpeak() {
-  speakSeq += 1;
-  if (window.speechSynthesis) window.speechSynthesis.cancel();
-  if (langAudio) {
-    langAudio.pause();
-    langAudio.removeAttribute("src");
-    langAudio.load();
-  }
+  stopLessonVideo();
 }
 
-function pickVoice() {
-  const voices = window.speechSynthesis ? window.speechSynthesis.getVoices() : [];
-  const wanted = (SPEECH_LANGS[speechLang] || "en-US").toLowerCase();
-  const prefix = wanted.slice(0, 2);
-  const matchLang = voices.find((v) => v.lang.toLowerCase().replace("_", "-") === wanted)
-    || voices.find((v) => v.lang.toLowerCase().startsWith(prefix));
-  if (speechLang !== "en") return matchLang || null;
-  const score = (v) => {
-    const label = `${v.name} ${v.lang}`.toLowerCase();
-    if (/en-in|india|hindi|bengali|tamil|telugu|kannada|malayalam/.test(label)) return -20;
-    if (/zira|david|samantha|alex|google us|en-us/.test(label)) return 8;
-    if (/hazel|george|daniel|google uk|en-gb|british/.test(label)) return 7;
-    if (/^en[-_]/.test(v.lang.toLowerCase())) return 3;
-    return 0;
-  };
-  return voices.slice().sort((a, b) => score(b) - score(a))[0] || null;
-}
-
-function forSpeech(raw) {
-  let text = String(raw);
-  const swaps = [
-    [/\bDGCA\b/g, "D G C A"],
-    [/\bICAO\b/g, "I C A O"],
-    [/\bVFR\b/g, "V F R"],
-    [/\bIFR\b/g, "I F R"],
-    [/\bVMC\b/g, "V M C"],
-    [/\bIMC\b/g, "I M C"],
-    [/\bATC\b/g, "A T C"],
-    [/\bATS\b/g, "A T S"],
-    [/\bPIC\b/g, "pilot in command"],
-    [/\bQNH\b/g, "Q N H"],
-    [/\bQFE\b/g, "Q F E"],
-    [/\bCTR\b/g, "control zone"],
-    [/\bATZ\b/g, "A T Z"],
-    [/\bAIP\b/g, "A I P"],
-    [/\bNOTAM\b/g, "notice to airmen"],
-    [/\bMEL\b/g, "M E L"],
-    [/\bSSR\b/g, "S S R"],
-    [/\bUTC\b/g, "U T C"],
-    [/\bAMSL\b/g, "above mean sea level"],
-    [/\bAGL\b/g, "above ground level"],
-    [/\bRVSM\b/g, "R V S M"],
-    [/\bRPAS\b/g, "R P A S"],
-    [/\bCAR\b/g, "C A R"],
-    [/\bCPL\b/g, "C P L"],
-    [/\bATPL\b/g, "A T P L"],
-    [/\bhPa\b/g, "hectopascals"],
-    [/\bMHz\b/g, "megahertz"],
-    [/\bkts?\b/gi, "knots"],
-    [/\bNM\b/g, "nautical miles"],
-    [/FL\s?(\d+)/g, "flight level $1"],
-    [/\b(\d+)\s*ft\b/gi, "$1 feet"],
-    [/\bft\b/gi, "feet"],
-    [/°/g, " degrees "],
-    [/·/g, ". "],
-  ];
-  swaps.forEach(([pattern, replacement]) => {
-    text = text.replace(pattern, replacement);
-  });
-  return text.replace(/\s+/g, " ").trim();
-}
-
-async function speak(text) {
-  if (!text) return;
-  const seq = ++speakSeq;
-  if (window.speechSynthesis) window.speechSynthesis.cancel();
-  if (langAudio) {
-    langAudio.pause();
-    langAudio.removeAttribute("src");
-    langAudio.load();
-  }
-  if (speechLang === "en") {
-    if (!window.speechSynthesis) return;
-    const utter = new SpeechSynthesisUtterance(forSpeech(text));
-    utter.rate = 0.82;
-    utter.pitch = 1;
-    utter.volume = 1;
-    const voice = pickVoice();
-    if (voice) {
-      utter.voice = voice;
-      utter.lang = voice.lang || "en-US";
-    } else {
-      utter.lang = "en-US";
-    }
-    window.speechSynthesis.speak(utter);
-    return;
-  }
-  try {
-    const res = await fetch("/api/speak/", {
-      method: "POST",
-      credentials: "same-origin",
-      headers: {
-        Accept: "audio/mpeg",
-        "Content-Type": "application/json",
-        "X-CSRFToken": csrfToken(),
-      },
-      body: JSON.stringify({ text, lang: speechLang }),
-    });
-    if (seq !== speakSeq) return;
-    if (!res.ok) {
-      const data = await res.json().catch(() => ({}));
-      throw new Error(data.error || "Could not speak that language.");
-    }
-    const blob = await res.blob();
-    if (seq !== speakSeq) return;
-    const url = URL.createObjectURL(blob);
-    langAudio = new Audio(url);
-    langAudio.onended = () => URL.revokeObjectURL(url);
-    await langAudio.play();
-  } catch (err) {
-    if (seq !== speakSeq) return;
-    window.alert(err.message || "Could not speak that language. Check internet.");
-  }
-}
-
-async function playRemoteSpeech(path, body) {
-  const seq = ++speakSeq;
-  if (window.speechSynthesis) window.speechSynthesis.cancel();
-  if (langAudio) {
-    langAudio.pause();
-    langAudio.removeAttribute("src");
-    langAudio.load();
-  }
-  const res = await fetch(path, {
-    method: "POST",
-    credentials: "same-origin",
-    headers: {
-      Accept: "audio/mpeg",
-      "Content-Type": "application/json",
-      "X-CSRFToken": csrfToken(),
-    },
-    body: JSON.stringify(body),
-  });
-  if (seq !== speakSeq) return;
-  if (!res.ok) {
-    const data = await res.json().catch(() => ({}));
-    throw new Error(data.error || "Could not speak.");
-  }
-  const blob = await res.blob();
-  if (seq !== speakSeq) return;
-  const url = URL.createObjectURL(blob);
-  langAudio = new Audio(url);
-  langAudio.onended = () => URL.revokeObjectURL(url);
-  await langAudio.play();
-}
-
-function speakQuizLesson(kind) {
-  if (!quiz) return;
-  if (speechLang === "en") {
-    speak(kind === "result" ? resultSpeech() : questionSpeech());
-    return;
-  }
-  const q = quiz.questions[quiz.index];
-  const letters = ["A", "B", "C", "D"];
-  const payload =
-    kind === "result"
-      ? {
-          lang: speechLang,
-          mode: "result",
-          correct: quiz.answers[quiz.index] === q.answer,
-          explain: q.explain || "",
-          correctLetter: letters[q.answer] || "",
-          correctText: q.options[q.answer] || "",
-        }
-      : {
-          lang: speechLang,
-          mode: "question",
-          number: quiz.index + 1,
-          question: q.q,
-          options: q.options,
-        };
-  playRemoteSpeech("/api/tutor-speak/", payload).catch((err) => {
-    window.alert(err.message || "Could not speak that language. Check internet.");
-  });
-}
-
-function questionSpeech() {
-  if (!quiz) return "";
-  const q = quiz.questions[quiz.index];
-  const letters = ["A", "B", "C", "D"];
-  let text = `Question ${quiz.index + 1}. ${q.q}. Now the options. `;
-  q.options.forEach((opt, i) => {
-    text += `Option ${letters[i] || i + 1}. ${opt}. `;
-  });
-  return text;
-}
-
-function resultSpeech() {
-  if (!quiz) return "";
-  const q = quiz.questions[quiz.index];
-  const letters = ["A", "B", "C", "D"];
-  const chosen = quiz.answers[quiz.index];
-  const ok = chosen === q.answer;
-  if (ok) {
-    let text = "Your answer is correct. ";
-    if (q.explain) text += q.explain;
-    return text;
-  }
-  let text = "Your answer is wrong. ";
-  if (q.explain) text += `${q.explain} `;
-  text += `The correct option is ${letters[q.answer]}. ${q.options[q.answer]}.`;
-  return text;
-}
-
-function updateVoiceButtons() {
-  const toggle = document.getElementById("quizVoiceToggle");
-  const listen = document.getElementById("quizListen");
-  const supported = Boolean(window.speechSynthesis);
-  toggle.hidden = !supported;
-  listen.hidden = !supported;
-  toggle.textContent = voiceOn ? "Voice on" : "Voice off";
-  toggle.classList.toggle("on", voiceOn);
-  const langSel = document.getElementById("quizVoiceLang");
-  if (langSel && langSel.value !== speechLang) langSel.value = speechLang;
-}
-
-if (window.speechSynthesis) {
-  window.speechSynthesis.addEventListener("voiceschanged", () => pickVoice());
-}
+// Explanation videos are switched off: hide every video element in the lesson card.
+(function hideLessonVideoStyles() {
+  const style = document.createElement("style");
+  style.textContent =
+    "#lessonStage, #lessonPlay, #lessonYoutubeWrap, #lessonImageCap, #lessonVideoCaption, #lessonBar, #lessonOverlay { display: none !important; }";
+  document.head.appendChild(style);
+  const bar = document.getElementById("lessonBar");
+  const wrap = bar && bar.parentElement;
+  if (wrap && wrap.id !== "quizLesson" && wrap.children.length === 1) wrap.style.display = "none";
+})();
 
 function csrfToken() {
   const match = document.cookie.match(/(?:^|; )csrftoken=([^;]+)/);
@@ -419,10 +198,10 @@ async function renderHome() {
     .map(
       (s) => `
     <button class="subject" data-subject="${s.id}" type="button">
-      <span class="badge">${s.code}</span>
+      <span class="badge">${s.questionCount ?? 0}</span>
       <span>
         <strong>${s.name}</strong>
-        <p>${s.blurb}</p>
+        <p>${s.questionCount ?? 0} questions · ${s.verifiedCount ?? 0} verified · ${escapeHtml(s.blurb)}</p>
       </span>
       <span class="chev">›</span>
     </button>`
@@ -458,6 +237,12 @@ async function renderStudio() {
       </div>`
     )
     .join("");
+  try {
+    await renderAuditPanel();
+  } catch (err) {
+    const meta = document.getElementById("auditMeta");
+    if (meta) meta.textContent = err.message || "Audit panel unavailable.";
+  }
   const students = data.students || [];
   document.getElementById("studioStudents").innerHTML = students.length
     ? students
@@ -471,6 +256,146 @@ async function renderStudio() {
         .join("")
     : `<p class="empty">No student accounts yet. People who Create account will show here.</p>`;
 }
+
+async function renderAuditPanel() {
+  const summary = await api("studio/audit/");
+  const by = summary.byStatus || {};
+  const remaining = summary.remaining ?? "—";
+  document.getElementById("auditStats").innerHTML = `
+    <div class="stat"><b>${summary.auditedCount || 0}</b><span>Audited</span></div>
+    <div class="stat"><b>${remaining}</b><span>Left</span></div>
+    <div class="stat"><b>${by.incorrect || 0}</b><span>Incorrect</span></div>
+    <div class="stat"><b>${by.needs_expert_review || 0}</b><span>Expert</span></div>
+  `;
+  const subjectEl = document.getElementById("auditSubject");
+  const current = auditFilter.subject;
+  subjectEl.innerHTML = `<option value="">All subjects</option>${(summary.subjects || [])
+    .map(
+      (s) =>
+        `<option value="${escapeHtml(s.id)}" ${s.id === current ? "selected" : ""}>${escapeHtml(s.name)} · ${s.remaining} left / ${s.total}</option>`
+    )
+    .join("")}`;
+  document.querySelectorAll("[data-audit-status]").forEach((btn) => {
+    btn.classList.toggle("on", btn.dataset.auditStatus === auditFilter.status);
+  });
+  const last = summary.lastRun;
+  let meta = summary.llmReady
+    ? "AI key is set. Verified only when the independent solve matches and citations are strong."
+    : "No AI key yet. Find duplicates now, or set OPENAI_API_KEY / ANTHROPIC_API_KEY on the server.";
+  if (last) {
+    meta += ` Last run #${last.id}: ${last.status}, ${last.processed} items.`;
+  }
+  document.getElementById("auditMeta").textContent = meta;
+  const params = new URLSearchParams();
+  if (auditFilter.status) params.set("status", auditFilter.status);
+  if (auditFilter.subject) params.set("subject", auditFilter.subject);
+  const qs = params.toString();
+  const list = await api(`studio/audit/results/${qs ? `?${qs}` : ""}`);
+  const rows = list.results || [];
+  document.getElementById("auditList").innerHTML = rows.length
+    ? rows
+        .map(
+          (r) => `
+      <button class="history-item" type="button" data-audit="${r.id}">
+        <strong>${escapeHtml(r.status)}</strong>
+        <p class="explain">${escapeHtml(r.subject || "")} · ${escapeHtml((r.text || "").slice(0, 140))}</p>
+      </button>`
+        )
+        .join("")
+    : `<p class="empty">No rows in this filter. Run AI verify or duplicates.</p>`;
+}
+
+function letterOf(index) {
+  return ["A", "B", "C", "D"][index] || "—";
+}
+
+async function openAuditDetail(id) {
+  const data = await api(`studio/audit/results/${id}/`);
+  const box = document.getElementById("auditDetail");
+  box.classList.remove("hidden");
+  const opts = (data.options || [])
+    .map((o, i) => `${letterOf(i)}. ${escapeHtml(o)}${i === data.storedAnswer ? " (stored)" : ""}`)
+    .join("<br>");
+  const refs = (data.references || [])
+    .map((r) => escapeHtml(r.title || r.cite || JSON.stringify(r)))
+    .join("<br>");
+  const issues = (data.issues || []).map((x) => escapeHtml(String(x))).join(" · ");
+  box.innerHTML = `
+    <p class="kicker">${escapeHtml(data.status)} · ${escapeHtml(data.subject || "")} / ${escapeHtml(data.chapter || "")}</p>
+    <h3>${escapeHtml(data.text || "")}</h3>
+    <p>${opts}</p>
+    <p>Stored: <strong>${letterOf(data.storedAnswer)}</strong> · AI chose: <strong>${letterOf(data.independentAnswer)}</strong> · confidence ${Number(data.confidence || 0).toFixed(2)}</p>
+    <p>${escapeHtml(data.storedExplain || "")}</p>
+    <p class="explain">${escapeHtml(data.reasoning || "")}</p>
+    <p class="explain">${issues || "No extra issues."}</p>
+    ${refs ? `<p class="explain">${refs}</p>` : ""}
+    <label class="audit-label" for="auditNote">Founder note</label>
+    <textarea id="auditNote">${escapeHtml(data.founderNote || "")}</textarea>
+    <button class="btn btn-primary" type="button" data-audit-action="verified" data-id="${data.id}">Confirm verified</button>
+    <button class="btn btn-ghost" type="button" data-audit-action="needs_expert_review" data-id="${data.id}">Keep for expert</button>
+    <button class="btn btn-ghost" type="button" data-audit-action="incorrect" data-id="${data.id}">Mark incorrect</button>
+  `;
+}
+
+async function runAuditBatch(duplicatesOnly) {
+  const btn = document.getElementById("auditRunBtn");
+  const dupBtn = document.getElementById("auditDupBtn");
+  btn.disabled = true;
+  dupBtn.disabled = true;
+  document.getElementById("auditMeta").textContent = duplicatesOnly
+    ? "Scanning duplicates…"
+    : "AI is solving a small batch. Questions are not overwritten.";
+  try {
+    const result = await api("studio/audit/runs/", {
+      method: "POST",
+      body: JSON.stringify({
+        batchSize: 3,
+        duplicatesOnly: Boolean(duplicatesOnly),
+        subject: auditFilter.subject || "",
+      }),
+    });
+    document.getElementById("auditMeta").textContent = `Run ${result.runId}: ${result.status}, ${result.processed} checked.`;
+    await renderStudio();
+  } catch (err) {
+    document.getElementById("auditMeta").textContent = err.message;
+  } finally {
+    btn.disabled = false;
+    dupBtn.disabled = false;
+  }
+}
+
+document.getElementById("auditRunBtn").addEventListener("click", () => runAuditBatch(false));
+document.getElementById("auditDupBtn").addEventListener("click", () => runAuditBatch(true));
+document.getElementById("auditSubject").addEventListener("change", async (e) => {
+  auditFilter.subject = e.target.value;
+  await renderAuditPanel();
+});
+document.getElementById("auditFilters").addEventListener("click", async (e) => {
+  const btn = e.target.closest("[data-audit-status]");
+  if (!btn) return;
+  auditFilter.status = btn.dataset.auditStatus || "";
+  await renderAuditPanel();
+});
+document.getElementById("auditList").addEventListener("click", async (e) => {
+  const item = e.target.closest("[data-audit]");
+  if (!item) return;
+  await openAuditDetail(item.dataset.audit);
+});
+document.getElementById("auditDetail").addEventListener("click", async (e) => {
+  const btn = e.target.closest("[data-audit-action]");
+  if (!btn) return;
+  const note = document.getElementById("auditNote");
+  try {
+    await api(`studio/audit/results/${btn.dataset.id}/status/`, {
+      method: "POST",
+      body: JSON.stringify({ status: btn.dataset.auditAction, note: note ? note.value : "" }),
+    });
+    await renderAuditPanel();
+    await openAuditDetail(btn.dataset.id);
+  } catch (err) {
+    document.getElementById("auditMeta").textContent = err.message;
+  }
+});
 
 async function renderHistory() {
   const list = document.getElementById("historyList");
@@ -548,16 +473,18 @@ async function openSubject(slug) {
   document.getElementById("chaptersKicker").textContent = data.subject;
   document.getElementById("chaptersAvatar").textContent = initials(currentUser.name);
   document.getElementById("chaptersHint").textContent =
-    data.hint || "One paper per chapter. Combined paper is every chapter together.";
+    data.hint ||
+    "Practice every chapter here. Each card shows question count and verified count.";
   const rows = [];
-  (data.chapters || []).forEach((ch) => {
+  const catalog = data.chapters || [];
+  catalog.forEach((ch) => {
     if (ch.sets) {
       rows.push(`
-      <button class="subject" data-open-sets="${ch.id}" data-set-name="${escapeHtml(ch.name)}" data-set-size="${ch.setSize}" type="button">
-        <span class="badge">${ch.sets}</span>
+      <button class="subject" data-open-sets="${ch.id}" data-set-name="${escapeHtml(ch.name)}" data-set-size="${ch.setSize}" data-sets="${ch.sets}" data-checked-size="${ch.checkedSetSize || 0}" data-total="${ch.count}" type="button">
+        <span class="badge">${ch.count}</span>
         <span>
           <strong>${escapeHtml(ch.name)}</strong>
-          <p>${ch.sets} sets · ${ch.setSize} questions each · ${ch.setDuration} min · ${ch.count} in the bank</p>
+          <p>${ch.checkedSetSize || 0} questions that match the chapter come first. The other ${Math.max(ch.count - (ch.checkedSetSize || 0), 0)} come last.</p>
         </span>
         <span class="chev">›</span>
       </button>`);
@@ -568,37 +495,52 @@ async function openSubject(slug) {
         <span class="badge">${ch.count}</span>
         <span>
           <strong>${escapeHtml(ch.name)}</strong>
-          <p>${ch.count} questions · ${ch.duration} min${ch.joshi ? ` · Joshi topic: ${escapeHtml(ch.joshi)}` : ""}</p>
+          <p>${ch.count} questions · ${ch.verifiedCount ?? 0} verified · ${ch.duration} min practice${ch.joshi ? ` · ${escapeHtml(ch.joshi)}` : ""}</p>
         </span>
         <span class="chev">›</span>
       </button>`);
   });
-  rows.push(`
+  const onlyAll = catalog.length === 1 && catalog[0].id === "_all";
+  if (!onlyAll) {
+    rows.push(`
     <button class="subject featured" data-paper="${slug}" type="button">
-      <span class="badge">ALL</span>
+      <span class="badge">${data.combinedCount ?? 0}</span>
       <span>
         <strong>Combined paper</strong>
-        <p>All chapters together · ${data.combinedCount} questions · ${data.combinedDuration} min</p>
+        <p>${data.combinedCount ?? 0} questions · ${data.combinedVerified ?? 0} verified · ${data.combinedDuration} min mix</p>
       </span>
       <span class="chev">›</span>
     </button>`);
+  }
   document.getElementById("chapterList").innerHTML = rows.join("");
   showScreen("chapters");
 }
 
-function openChapterSets(chapterId, chapterName, setSize) {
+function openChapterSets(chapterId, chapterName, setSize, checkedSize, setCount, totalCount) {
   chapterSetsParent = "air-regulations";
-  const size = Number(setSize) || 40;
+  const size = Number(setSize) || 30;
+  const checked = Number(checkedSize) || 0;
+  const total = Number(totalCount) || 0;
+  const sets = Number(setCount) || 5;
   document.getElementById("chapterSetsKicker").textContent = chapterName;
   document.getElementById("chapterSetsAvatar").textContent = initials(currentUser.name);
-  document.getElementById("chapterSetList").innerHTML = Array.from({ length: 5 }, (_, i) => {
+  document.getElementById("chapterSetsHint").textContent =
+    "Questions that match the chapter come first. Questions not found on those pages come last. No question is repeated in another set.";
+  document.getElementById("chapterSetList").innerHTML = Array.from({ length: sets }, (_, i) => {
     const n = i + 1;
+    const start = (n - 1) * size;
+    const count = Math.max(0, Math.min(size, total - start));
+    const end = start + count;
+    let note = `${count} questions · ${count} min`;
+    if (end <= checked) note = `${count} questions that match the chapter · ${count} min`;
+    else if (start >= checked) note = `${count} questions not found on the chapter pages · ${count} min`;
+    else note = `${count} questions · matching ones first, then the ones not on the chapter pages · ${count} min`;
     return `
       <button class="subject" data-paper="air-regulations:${chapterId}:set-${n}" type="button">
         <span class="badge">${String(n).padStart(2, "0")}</span>
         <span>
           <strong>Set ${n}</strong>
-          <p>${size} original questions · ${size} min · no repeats in the other sets</p>
+          <p>${note}</p>
         </span>
         <span class="chev">›</span>
       </button>`;
@@ -630,6 +572,7 @@ function updateClock() {
 }
 
 function renderQuiz(opts = {}) {
+  if (!opts.keepLesson) stopLessonVideo();
   const q = quiz.questions[quiz.index];
   const total = quiz.questions.length;
   const chosen = quiz.answers[quiz.index];
@@ -647,60 +590,151 @@ function renderQuiz(opts = {}) {
       return `<button class="${classes.join(" ")}" data-opt="${i}" type="button" ${revealed ? "disabled" : ""}>${escapeHtml(opt)}</button>`;
     })
     .join("");
-  const explainEl = document.getElementById("quizExplain");
-  const studyEl = document.getElementById("quizStudyRef");
-  if (revealed && q.explain != null) {
-    const ok = chosen === q.answer;
-    explainEl.classList.remove("hidden", "ok", "no");
-    explainEl.classList.add(ok ? "ok" : "no");
-    explainEl.textContent = `${ok ? "Correct. " : "Wrong. "}Correct: ${q.options[q.answer]}. ${q.explain}`;
-    if (q.studyRef) {
-      studyEl.classList.remove("hidden");
-      studyEl.textContent = q.studyRef;
-    } else {
-      studyEl.classList.add("hidden");
-      studyEl.textContent = "";
-    }
-  } else {
-    explainEl.classList.add("hidden");
-    explainEl.textContent = "";
-    studyEl.classList.add("hidden");
-    studyEl.textContent = "";
-  }
+  fillLessonCard(q, chosen, revealed);
   document.getElementById("quizPrev").disabled = quiz.index === 0;
   document.getElementById("quizNext").textContent = quiz.index === total - 1 ? "Submit" : "Next";
   const viewBtn = document.getElementById("quizViewAnswer");
+  const explainBtn = document.getElementById("quizExplainBtn");
   viewBtn.disabled = chosen == null;
   viewBtn.textContent = revealed ? "Answer shown" : "View answer";
-  updateVoiceButtons();
-  if (opts.speak && voiceOn) speakQuizLesson("question");
+  explainBtn.disabled = chosen == null;
+  explainBtn.textContent = "Explain";
 }
 
-async function showQuizAnswer() {
+function questionConcept(q) {
+  if (q && q.concept) return q.concept;
+  const t = `${(q && q.q) || ""} ${(q && q.explain) || ""} ${(q && q.whyCorrect) || ""} ${(q && q.chapter) || ""}`.toLowerCase();
+  if (/dry adiabatic|dalr/.test(t)) {
+    return { id: "dalr", rateC: 3, seaLevelC: 15, maxFt: 10000, durationMs: 12000, title: "Dry adiabatic lapse rate", hint: "Unsaturated air cools 3°C every 1,000 ft." };
+  }
+  if (/saturated adiabatic|salr/.test(t)) {
+    return { id: "salr", rateC: 1.5, seaLevelC: 15, maxFt: 10000, durationMs: 12000, title: "Saturated adiabatic lapse rate", hint: "In cloud, temperature falls more slowly — about 1.5°C / 1,000 ft." };
+  }
+  if (/lapse|falls with height|2°c per 1000|2 c per 1000/.test(t)) {
+    return { id: "isa-lapse", rateC: 2, seaLevelC: 15, maxFt: 10000, durationMs: 13000, title: "ISA lapse rate — temperature falling", hint: "Sea level +15°C. Every 1,000 ft the temperature falls 2°C." };
+  }
+  if (/lift/.test(t) && /wing|camber|pressure|aerofoil/.test(t)) {
+    return { id: "lift", durationMs: 9000, title: "How a wing makes lift", hint: "Faster flow over the top → lower pressure → net lift." };
+  }
+  if (/glide path|glide slope/.test(t)) {
+    return { id: "ils", durationMs: 9000, title: "ILS glide path about 3 degrees", hint: "The beam slopes down to the runway." };
+  }
+  if (/nationality|registration mark|vt-|indian civil aircraft/.test(t)) {
+    return { id: "nationality-mark", durationMs: 14000, title: "Nationality mark on the aeroplane", hint: "India’s nationality mark is VT. Painted as VT-ABC." };
+  }
+  if (/nautical mile|1° of latitude/.test(t)) {
+    return { id: "lat-nm", durationMs: 8000, title: "One degree of latitude is 60 NM", hint: "1 NM = 1 minute of latitude." };
+  }
+  if (/hypoxia|oxygen/.test(t) && /altitud|cabin|hypoxia/.test(t)) {
+    return { id: "hypoxia", durationMs: 11000, title: "Oxygen falls as you climb", hint: "Partial pressure of oxygen drops with altitude." };
+  }
+  if (/\bqnh\b|\bqfe\b|altimeter setting/.test(t)) {
+    return { id: "altimeter", durationMs: 11000, title: "Altimeter, QNH and QFE", hint: "QNH: AMSL. QFE: aerodrome." };
+  }
+  if (/\bvor\b|radial/.test(t)) {
+    return { id: "vor", durationMs: 11000, title: "VOR radials from the station", hint: "A radial is the magnetic bearing FROM the VOR." };
+  }
+  if (/thunderstorm|cumulonimbus|\bcb\b/.test(t)) {
+    return { id: "storm", durationMs: 11000, title: "Thunderstorm cell — stay clear", hint: "Avoid CB: turbulence, hail, icing, lightning." };
+  }
+  if (/warm front|cold front/.test(t)) {
+    return { id: "fronts", durationMs: 10000, title: "Warm front and cold front", hint: "Cold front steep/showers. Warm front slope/layered cloud." };
+  }
+  if (/icao|chicago convention|\bdgca\b/.test(t)) {
+    return { id: "icao", durationMs: 11000, title: "ICAO, DGCA and the Chicago Convention", hint: "ICAO writes SARPs. DGCA applies them in India." };
+  }
+  return {
+    id: "lesson-sky",
+    durationMs: 12000,
+    title: "Explanation video",
+    hint: "Watch the aeroplane. Your answer, then the correct answer.",
+  };
+}
+
+function visualFor(q, chosen) {
+  const concept = questionConcept(q);
+  const extra = {
+    options: q.options || [],
+    chosen,
+    answer: q.answer,
+    correctLetter: q.correctLetter,
+  };
+  return { ...concept, ...extra };
+}
+
+function fillLessonCard(q, chosen, revealed) {
+  const card = document.getElementById("quizLesson");
+  const studyEl = document.getElementById("quizStudyRef");
+  if (!revealed || q.explain == null) {
+    card.classList.add("hidden");
+    return;
+  }
+  const ok = chosen === q.answer;
+  const letters = ["A", "B", "C", "D"];
+  card.classList.remove("hidden", "ok", "no");
+  card.classList.add(ok ? "ok" : "no");
+  document.getElementById("lessonHeadline").textContent = "Explanation";
+  const yourText = chosen == null ? "Not answered" : `${letters[chosen] || ""}. ${q.options[chosen] || ""}`;
+  document.getElementById("lessonYourAns").textContent = yourText;
+  document.getElementById("lessonYourWrap").classList.toggle("yours", !ok);
+  const wrongEl = document.getElementById("lessonWhyWrong");
+  if (!ok && q.whyWrong) {
+    wrongEl.classList.remove("hidden");
+    wrongEl.textContent = q.whyWrong;
+    wrongEl.style.background = "";
+    wrongEl.style.color = "";
+    wrongEl.style.borderColor = "";
+  } else if (ok) {
+    wrongEl.classList.remove("hidden");
+    wrongEl.textContent = "You picked the right option.";
+    wrongEl.style.background = "rgba(46, 204, 113, 0.18)";
+    wrongEl.style.color = "#c8f7da";
+    wrongEl.style.borderColor = "rgba(46, 204, 113, 0.55)";
+  } else {
+    wrongEl.classList.add("hidden");
+    wrongEl.textContent = "";
+  }
+  const correctLine = q.whyCorrect || q.explain || "";
+  document.getElementById("lessonCorrectAns").textContent = `${q.correctLetter || letters[q.answer] || ""}. ${q.correctText || q.options[q.answer] || ""}`;
+  document.getElementById("lessonWhyCorrect").textContent = correctLine;
+  if (q.studyRef) {
+    studyEl.classList.remove("hidden");
+    studyEl.textContent = q.studyRef;
+  } else {
+    studyEl.classList.add("hidden");
+  }
+  // No explanation video: only the text explanation is shown.
+  const yt = document.getElementById("lessonYoutube");
+  if (yt) yt.removeAttribute("src");
+}
+
+function playExplanationVideo() {
+  // Explanation videos are removed.
+}
+
+async function showQuizAnswer(opts = {}) {
   if (!quiz || quiz.answers[quiz.index] == null) {
-    window.alert("Select an option first, then tap View answer.");
+    window.alert("Select an option first, then tap Explain.");
     return;
   }
-  if (quiz.revealed[quiz.index]) {
-    renderQuiz();
-    return;
-  }
-  try {
-    const data = await api(`questions/${quiz.questions[quiz.index].id}/reveal/`);
-    quiz.questions[quiz.index].answer = data.answer;
-    quiz.questions[quiz.index].explain = data.explain;
-    quiz.questions[quiz.index].studyRef = data.studyRef || "";
-    quiz.revealed[quiz.index] = true;
-    const ok = quiz.answers[quiz.index] === data.answer;
-    renderQuiz();
-    stopSpeak();
-    playResultSound(ok);
-    if (voiceOn) {
-      window.setTimeout(() => speakQuizLesson("result"), 500);
+  const q = quiz.questions[quiz.index];
+  if (!quiz.revealed[quiz.index]) {
+    try {
+      const chosen = quiz.answers[quiz.index];
+      const data = await api(`questions/${q.id}/reveal/?chosen=${encodeURIComponent(chosen)}`);
+      Object.assign(q, data);
+      quiz.revealed[quiz.index] = true;
+      renderQuiz({ keepLesson: true });
+    } catch (err) {
+      window.alert(err.message);
+      return;
     }
-  } catch (err) {
-    window.alert(err.message);
+  } else {
+    renderQuiz({ keepLesson: true });
   }
+  const box = document.getElementById("quizLesson");
+  box.classList.remove("hidden");
+  box.scrollIntoView({ behavior: "smooth", block: "start" });
 }
 
 async function finishQuiz() {
@@ -737,18 +771,30 @@ function showResult(attempt) {
 
 function showAnswers(attempt, back) {
   answersReturn = back;
+  answersAttempt = attempt;
   document.getElementById("answersMeta").textContent = `${attempt.title} · ${attempt.score}/${attempt.total} · ${attempt.when}`;
   document.getElementById("answersList").innerHTML = (attempt.review || [])
     .map((item, i) => {
       const ok = item.chosen === item.answer;
-      const chosenText = item.chosen == null ? "Not answered" : item.options[item.chosen];
+      const letters = ["A", "B", "C", "D"];
+      const chosenText = item.chosen == null ? "Not answered" : `${letters[item.chosen] || ""}. ${item.options[item.chosen]}`;
+      const correctText = `${item.correctLetter || letters[item.answer] || ""}. ${item.correctText || item.options[item.answer] || ""}`;
       return `
         <article class="card answer-item">
-          <span class="tag ${ok ? "ok" : "no"}">${ok ? "Correct" : "Review"}</span>
+          <span class="tag ${ok ? "ok" : "no"}">${ok ? "Correct" : "Wrong — see why"}</span>
           <h3>Q${i + 1}. ${escapeHtml(item.q)}</h3>
-          <p class="explain">Your answer: ${escapeHtml(chosenText)}</p>
-          <p class="explain">Correct: ${escapeHtml(item.options[item.answer])}</p>
-          <p class="explain">${escapeHtml(item.explain)}</p>
+          <div class="answer-explain">
+            <div class="ans-block ${ok ? "" : "yours"}">
+              <span class="ans-label">Your answer</span>
+              <p>${escapeHtml(chosenText)}</p>
+              ${!ok && item.whyWrong ? `<p class="why-wrong">${escapeHtml(item.whyWrong)}</p>` : ""}
+            </div>
+            <div class="ans-block right">
+              <span class="ans-label">Correct answer</span>
+              <p>${escapeHtml(correctText)}</p>
+              <p class="why-correct">${escapeHtml(item.whyCorrect || item.explain || "")}</p>
+            </div>
+          </div>
           ${item.studyRef ? `<p class="study-ref">${escapeHtml(item.studyRef)}</p>` : ""}
         </article>`;
     })
@@ -842,7 +888,14 @@ document.getElementById("mixedTest").addEventListener("click", () => {
 document.getElementById("chapterList").addEventListener("click", async (e) => {
   const setsBtn = e.target.closest("[data-open-sets]");
   if (setsBtn) {
-    openChapterSets(setsBtn.dataset.openSets, setsBtn.dataset.setName, setsBtn.dataset.setSize);
+    openChapterSets(
+      setsBtn.dataset.openSets,
+      setsBtn.dataset.setName,
+      setsBtn.dataset.setSize,
+      setsBtn.dataset.checkedSize,
+      setsBtn.dataset.sets,
+      setsBtn.dataset.total
+    );
     return;
   }
   const btn = e.target.closest("[data-paper]");
@@ -919,23 +972,6 @@ async function leaveQuizToHome() {
   showScreen("home");
 }
 
-document.getElementById("quizVoiceToggle").addEventListener("click", () => {
-  voiceOn = !voiceOn;
-  localStorage.setItem("genzVoice", voiceOn ? "on" : "off");
-  updateVoiceButtons();
-  if (voiceOn && quiz) speakQuizLesson("question");
-  else stopSpeak();
-});
-document.getElementById("quizListen").addEventListener("click", () => {
-  if (!quiz) return;
-  speakQuizLesson("question");
-});
-document.getElementById("quizVoiceLang").addEventListener("change", (e) => {
-  speechLang = e.target.value;
-  localStorage.setItem("genzSpeechLang", speechLang);
-  if (voiceOn && quiz) speakQuizLesson("question");
-});
-
 document.getElementById("quizPrev").addEventListener("click", () => {
   if (quiz.index > 0) {
     quiz.index -= 1;
@@ -951,7 +987,32 @@ document.getElementById("quizHomeTop").addEventListener("click", () => {
 });
 
 document.getElementById("quizViewAnswer").addEventListener("click", () => {
-  showQuizAnswer();
+  showQuizAnswer({ playVideo: true });
+});
+document.getElementById("quizExplainBtn").addEventListener("click", () => {
+  showQuizAnswer({ playVideo: true });
+});
+document.getElementById("lessonPlay").addEventListener("click", () => {
+  if (!quiz || !quiz.revealed[quiz.index]) {
+    showQuizAnswer({ playVideo: true });
+    return;
+  }
+  playExplanationVideo();
+});
+document.getElementById("answersList").addEventListener("click", (e) => {
+  const btn = e.target.closest("[data-toggle-explain]");
+  if (!btn) return;
+  const i = btn.dataset.toggleExplain;
+  const box = document.getElementById(`reviewLesson-${i}`);
+  if (!box) return;
+  box.classList.toggle("hidden");
+  const open = !box.classList.contains("hidden");
+  btn.textContent = open ? "Hide explanation" : "Explain";
+  const item = answersAttempt && answersAttempt.review && answersAttempt.review[Number(i)];
+  const canvas = document.getElementById(`reviewCanvas-${i}`);
+  if (open && item && item.concept && canvas && window.ConceptVideos) {
+    window.ConceptVideos.play(item.concept, canvas, {});
+  }
 });
 
 document.getElementById("quizNext").addEventListener("click", () => {

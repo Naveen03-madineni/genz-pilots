@@ -161,3 +161,9 @@ MAILERS = {
         'BACKEND': 'django.core.mail.backends.console.EmailBackend',
     },
 }
+
+OPENAI_API_KEY = os.environ.get("OPENAI_API_KEY", "")
+ANTHROPIC_API_KEY = os.environ.get("ANTHROPIC_API_KEY", "")
+AUDIT_PROVIDER = os.environ.get("AUDIT_PROVIDER", "").strip().lower()
+AUDIT_MODEL = os.environ.get("AUDIT_MODEL", "")
+AUDIT_VERIFY_MIN_CONFIDENCE = float(os.environ.get("AUDIT_VERIFY_MIN_CONFIDENCE", "0.85"))

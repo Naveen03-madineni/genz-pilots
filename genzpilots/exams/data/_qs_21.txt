@@ -1,0 +1,419 @@
+===== facilitation 36 =====
+Q: ICAO Annex 9 is mainly about:
+A: Facilitation of border, customs and related formalities for aviation
+
+Q: A general declaration (gen dec) on an international flight is typically:
+A: A customs/immigration document for the aircraft and crew/passengers as required
+
+Q: Disinsection of an aircraft, where a State requires it, is to:
+A: Control insects that can carry disease
+
+Q: Crew general declaration / gen dec typically lists:
+A: Crew (and often passengers) for customs and immigration as the State requires
+
+Q: Health documents (yellow fever, etc.) on an international flight are a:
+A: Facilitation / public-health requirement of the State of arrival when it says so
+
+Q: Inadmissible passengers are mainly a:
+A: Border / operator facilitation problem: the State will not let them in
+
+Q: Annex 9 deals with:
+A: Facilitation of border, customs, health, and related formalities
+
+Q: A general declaration is:
+A: The document that gives the State the aircraft, crew, and often the passenger details it requires
+
+Q: A passenger manifest lists:
+A: The passengers on that flight, as the authority requires
+
+Q: A cargo manifest lists:
+A: The consignments on board
+
+Q: Passports and visas are:
+A: Required as the State of departure and the State of arrival say, for passengers and for crew
+
+Q: A crew member certificate is used to:
+A: Ease crew entry and departure on duty, where the States concerned accept it
+
+Q: Disinsection of an aircraft is:
+A: Treatment against insects that can carry disease
+
+Q: Disinfection differs from disinsection because disinfection is aimed at:
+A: Germs and contamination, not insects
+
+Q: An inadmissible person is someone who:
+A: Is refused entry by the State
+
+Q: A deportee is:
+A: A person the State is sending out of the country
+
+Q: Customs control covers:
+A: Goods, baggage, and stores entering or leaving the State
+
+Q: Immigration control is about:
+A: The right of people to enter, leave, or transit
+
+Q: A yellow-fever certificate is required when:
+A: The State of arrival demands it because of the place you came from
+
+Q: During a public-health emergency of international concern, ICAO expects operators to:
+A: Follow the State health measures and the relevant Annex 9 procedures
+
+Q: Quarantine may be imposed on:
+A: People, animals, plants, or the aircraft, as the health authority orders
+
+Q: Embarkation and disembarkation cards, where a State still uses them, are:
+A: Completed as that State requires
+
+Q: Hold baggage is identified so that:
+A: It can be matched to a passenger or handled under the baggage rules of the operation
+
+Q: Mishandled baggage is:
+A: A facilitation problem to resolve without dispatching an unsafe aircraft
+
+Q: Advance passenger information is sent so that:
+A: Border authorities can process people before the aircraft arrives
+
+Q: Transit passengers who stay in the transit area:
+A: Are still subject to the State rules on what they may do and carry
+
+Q: A person with a disability is facilitated by:
+A: Assistance that does not compromise safety procedures or the exit-row rules
+
+Q: Aircraft stores such as bonded bar items are:
+A: Kept under the customs procedure the State applies
+
+Q: Agricultural quarantine is concerned with:
+A: Soil, plants, food, and animals that could carry pests
+
+Q: The gen dec is normally available:
+A: At arrival, for the authorities who meet the aircraft
+
+Q: Unaccompanied baggage may be carried only if:
+A: The security and customs rules for that bag are met
+
+Q: Health documents do not replace:
+A: The licence, the medical, or the airworthiness certificates
+
+Q: A State may refuse entry and still require the operator to:
+A: Carry the inadmissible person away on the same or another flight
+
+Q: Crew visas, where they are required, are:
+A: Obtained before the flight, not assumed because the crew are in uniform
+
+Q: Disinsection residue and procedures should be:
+A: Those the destination accepts, recorded if the State asks
+
+Q: Baggage that is offloaded because the passenger does not travel is a:
+A: Security and load-control action, done before departure
+
+subjects {'air-regulations': 36}
+
+===== security 37 =====
+Q: An intercepted civil aircraft should, if possible:
+A: Follow the intercepting aircraft’s instructions and attempt radio contact on 121.5 MHz
+
+Q: ICAO Annex 17 is mainly about:
+A: Aviation security (safeguarding against unlawful interference)
+
+Q: If you are intercepted by a military aircraft, you should:
+A: Follow the intercept signals, squawk as instructed, and keep talking to ATS on the given frequency
+
+Q: Unlawful interference (hijack) — a typical transponder code taught for that case is:
+A: 7500
+
+Q: The flight crew compartment door on a commercial airliner is kept secure to:
+A: Protect the flight deck from unlawful access
+
+Q: A bomb threat in flight is handled, in principle, by:
+A: Company/ATS procedures: assess, may land ASAP, consider where to put suspect cabin items as trained
+
+Q: Unlawful interference includes:
+A: Hijack, sabotage, and similar acts that compromise aviation security
+
+Q: Annex 17 is the SARP on:
+A: Aviation security and protection against unlawful interference
+
+Q: AVSEC means:
+A: Aviation security
+
+Q: BCAS, rather than DGCA, is the Indian authority for:
+A: Civil aviation security
+
+Q: Transponder code 7500 is used for:
+A: Unlawful interference, when setting it will not make the situation worse
+
+Q: The reinforced cockpit door is:
+A: Locked in flight under the operator procedure
+
+Q: The sterile area of an aerodrome is:
+A: The security-restricted area beyond screening
+
+Q: Airside differs from landside because airside is:
+A: The movement area and the adjacent terrain and buildings to which access is controlled
+
+Q: The common liquids rule at passenger screening limits containers to:
+A: 100 ml each, in one transparent bag of about a litre
+
+Q: Passenger and cabin-baggage screening is done to:
+A: Detect weapons and prohibited articles before they enter the aircraft
+
+Q: Hold baggage is screened so that:
+A: A bag loaded in the aircraft has been cleared under the security programme
+
+Q: An unruly passenger is managed by:
+A: The cabin crew using the operator levels of response, with the PIC told early
+
+Q: A bomb threat against an aircraft is handled by:
+A: The operator and State procedure, not by ignoring it
+
+Q: A least-risk bomb location is:
+A: The place the operator has already designated in the aircraft procedure
+
+Q: Access to the security-restricted area is by:
+A: Authorised badge or escort, not by following someone through a door
+
+Q: The PIC security responsibility includes:
+A: The safety and security of the aircraft and the people on it for the flight
+
+Q: Unlawful interference includes:
+A: Hijack, sabotage, and other acts aimed at seizing or damaging an aircraft or disrupting aviation
+
+Q: If your aircraft is intercepted you should:
+A: Follow the intercepting aircraft, contact 121.5, and use the published visual signals
+
+Q: Restricted articles and dangerous goods differ in that:
+A: Restricted articles are prohibited from the cabin or the aircraft for security, while dangerous goods are items regulated for safe carriage
+
+Q: A known consignor is:
+A: A shipper approved so that cargo can enter the system under that security status
+
+Q: Cargo that is not from a known consignor and has not been screened is:
+A: Not loaded
+
+Q: An aircraft security search is done to:
+A: Find prohibited items left on board before the next flight or after a threat
+
+Q: Crew identification in a restricted area should be:
+A: Worn as the security programme requires
+
+Q: If a passenger tries to enter the flight deck in flight, the crew should:
+A: Keep the door closed and tell the PIC so the security procedure starts
+
+Q: A suspicious bag with no owner at the gate is:
+A: Left alone and reported to the security staff
+
+Q: Screening of staff is required because:
+A: A badge is not proof that the person is not carrying a prohibited item
+
+Q: The national civil aviation security programme is:
+A: The State set of rules that airlines and airports implement
+
+Q: After unlawful interference on the ground, the aircraft is:
+A: Searched and released by the security authority before it flies again
+
+Q: A threat against an aerodrome that closes the sterile area means:
+A: You do not board or push until the authority says the area is restored
+
+Q: Intercepted aircraft that have understood the instruction to follow should:
+A: Rock the wings and stay where the interceptor can see them
+
+Q: A prohibited article found in the cabin after boarding is:
+A: Reported to the PIC and dealt with under the security procedure before the aircraft departs
+
+subjects {'air-regulations': 37}
+
+===== hpl-limits 11 =====
+Q: Hyperventilation is often caused by:
+A: Anxiety and rapid breathing
+
+Q: The most important limit on a pilot is often:
+A: The human body and mind (attention, fatigue, hypoxia, bias)
+
+Q: A practical way to stay inside human limits on a long day is:
+A: Manage sleep, food, fluids, and say you are unfit when you are
+
+Q: In this chapter the human element of the aviation system is described as:
+A: The most flexible part, and also the part most open to things that hurt performance MATCH
+
+Q: Human error, as this chapter treats it, is:
+A: Part of how people think, and generally not something we can escape MATCH
+
+Q: Anthropometry, among the disciplines used in human factors, is the study of:
+A: Human body size and muscle strength, used for reach, seats and access MATCH
+
+Q: The commercial accident rate given in this chapter, excluding sabotage and terrorism, is about:
+A: One accident per million airport movements MATCH
+
+Q: Human factors are cited as a major cause in:
+A: Over 73 percent of accidents, a share that has not really changed since the 1950s MATCH
+
+Q: The environmental changes of greatest physiological significance in flight are:
+A: Large changes in barometric pressure, large changes in temperature, and high-speed movement in three dimensions MATCH
+
+Q: A complete absence of oxygen will cause death in about:
+A: Five to eight minutes MATCH
+
+Q: Qualities this chapter lists for a professional pilot include:
+A: Situation awareness, threat and error management, communication and decision making MATCH
+
+subjects {'human-perf': 11}
+
+===== crm 13 =====
+Q: The “sterile cockpit” concept means:
+A: No non-essential talk during critical phases
+
+Q: CRM is mainly about:
+A: Using the whole crew and other resources to make safer decisions
+
+Q: TEM (threat and error management) starts by:
+A: Naming threats (weather, fatigue, MEL) early and trapping errors before they become undesired states
+
+Q: LOFT is:
+A: A line-oriented simulator scenario, not a series of unrelated manoeuvres
+
+Q: Crew resource management is:
+A: The effective use of all available resources so the flight is safe and efficient MATCH
+
+Q: The skills CRM is mainly about are:
+A: Cognitive skills, such as awareness and decisions, and interpersonal skills, such as communication and teamwork MATCH
+
+Q: In the SHEL model the letters stand for:
+A: Software, hardware, environment and liveware MATCH
+
+Q: In the SHEL model the central piece, which the other pieces must be matched to, is:
+A: The liveware, the human MATCH
+
+Q: Line-oriented flight training is:
+A: A full-mission simulator session that looks like a real line flight, and is not used to check a person MATCH
+
+Q: A threat, in threat and error management, is:
+A: Something outside the crew's influence that the crew still has to manage MATCH
+
+Q: Error-management countermeasures are there to:
+A: Avoid, trap and mitigate the effects of human error MATCH
+
+Q: CRM skills named for training include:
+A: Leadership, decision making, communication, situation awareness, team building and workload management MATCH
+
+Q: On the liveware-liveware interface, communication trouble includes:
+A: Noise, wrong phraseology, speaking too fast, a language barrier, and a bad readback or hearback MATCH
+
+subjects {'human-perf': 13}
+
+===== psychology 13 =====
+Q: A confirmation bias is when you:
+A: Look only for information that supports what you already believe
+
+Q: Startle on a GPWS or TCAS RA is best handled by:
+A: A trained, briefed response (fly the RA / pull up) then think
+
+Q: Aviation psychology, as this chapter opens it, aims to:
+A: Understand and predict how people behave in aviation, and improve safety, efficiency and comfort MATCH
+
+Q: A decision in the information-processing model needs:
+A: Input, processing and feedback MATCH
+
+Q: Sensory memory, in this chapter, has:
+A: A separate store for each sense, with sight and sound the important ones for this subject MATCH
+
+Q: An unconditioned reflex, as against a conditioned one, is:
+A: Instinctive, such as a blink MATCH
+
+Q: The main effect of a pure startle reflex on a pilot is:
+A: Interruption of the action in hand, and attention pulled toward the stimulus MATCH
+
+Q: Attitudes listed as barriers to communication and teamwork include:
+A: Aggressiveness, arrogance, impulsiveness, a feeling of being invulnerable, and resignation MATCH
+
+Q: When you are listening on the radio, this chapter says you should:
+A: Actively listen, and not assume the message was the one you expected MATCH
+
+Q: Murphy's law, as used for flight-deck design, means:
+A: If a control can be used the wrong way, sooner or later it will be MATCH
+
+Q: Anthropometry for cockpit design uses the central:
+A: 90 percent of body sizes, leaving out the shortest 5 percent and the tallest 5 percent MATCH
+
+Q: The design eye datum is:
+A: The defined position of the pilot's eye that the cockpit space is built around MATCH
+
+Q: Automation, as this chapter describes it, has moved the crew toward:
+A: Managing the hardware and software through which the aircraft is directed MATCH
+
+subjects {'human-perf': 13}
+
+===== physiology 23 =====
+Q: Hypoxia is a deficiency of:
+A: Oxygen in the body
+
+Q: Time of useful consciousness at 25,000 ft without oxygen is roughly:
+A: A few minutes
+
+Q: The most effective way to reduce spatial disorientation is to:
+A: Rely on flight instruments
+
+Q: Alcohol can remain a flight-safety factor because it:
+A: Impairs judgement and can worsen hangover hypoxia-like effects
+
+Q: Hypoxia at altitude is caused by:
+A: Too little oxygen reaching the brain, often from low cabin/ambient partial pressure
+
+Q: The most useful first action if you suspect carbon monoxide from the heater is:
+A: Open fresh air, shut down the heater as the checklist says, land if needed
+
+Q: Spatial disorientation is more likely when:
+A: You fly in IMC or a black-hole night and trust the ‘seat of the pants’ instead of the instruments
+
+Q: In this chapter the troposphere is taken as stretching, on average, to about:
+A: 13 km, about 43 000 ft, and it holds almost all the weather MATCH
+
+Q: The gas law used for trapped gas in the body says that, at a constant temperature:
+A: A given volume of gas is inversely proportional to the pressure around it, so the gas expands as you climb MATCH
+
+Q: The gas law used for decompression sickness says that:
+A: The amount of gas dissolved is proportional to the partial pressure of that gas over the liquid MATCH
+
+Q: External respiration is:
+A: The lungs taking oxygen into the blood and giving carbon dioxide back to the air MATCH
+
+Q: The normal adult breathing rate given here is:
+A: 14 to 18 breaths a minute, with the carbon dioxide in the blood setting the rate and depth MATCH
+
+Q: In the circulation described here:
+A: Arteries carry blood away from the heart at high pressure, and veins bring it back at low pressure MATCH
+
+Q: After donating blood, the chapter says a pilot should wait at least:
+A: 48 hours before flying MATCH
+
+Q: Time of useful consciousness is:
+A: How long a person can still perform duties after the oxygen supply becomes inadequate MATCH
+
+Q: Complete dark adaptation, and adaptation to a bright light, take about:
+A: 30 minutes for the dark, and 10 seconds for a high light level MATCH
+
+Q: To see a dim object at night, the chapter says to look:
+A: About 15 to 20 degrees to the side of it MATCH
+
+Q: The blind spot is:
+A: The place where the optic nerve enters the retina, so there are no light-detecting cells MATCH
+
+Q: Empty-field myopia means that, with nothing to focus on, the eye rests at about:
+A: 1 to 2 metres in front of the eye MATCH
+
+Q: If you suspect disorientation, the chapter says:
+A: In cloud, believe the instruments; in visual conditions, look at the horizon MATCH
+
+Q: The head-up illusion is a sudden forward acceleration in level flight that feels like:
+A: The nose pitching up, so the pilot may push the nose down MATCH
+
+Q: Vibrations that contribute to airsickness are those in the band of about:
+A: One-tenth of a hertz to 2 hertz, because they upset the balance organs MATCH
+
+Q: During increased-G manoeuvres the pilot can expect:
+A: A feeling of greater body weight, less freedom to move, tunnel vision, grey-out and possible blackout MATCH
+
+subjects {'human-perf': 23}
+
+human-perf chapters {'physiology': 23, 'crm': 13, 'hpl-limits': 11, 'psychology': 13}
+human-perf total 60

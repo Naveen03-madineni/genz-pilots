@@ -34,13 +34,6 @@ const SUBJECTS = [
     duration: 20,
     blurb: "VOR, NDB, ILS, GPS and cockpit instruments.",
   },
-  {
-    id: "human-perf",
-    name: "Human Performance",
-    code: "HPL",
-    duration: 15,
-    blurb: "Physiology, hypoxia, fatigue and CRM for DGCA.",
-  },
 ];
 
 const QUESTIONS = {
@@ -367,59 +360,6 @@ const QUESTIONS = {
       ],
       answer: 0,
       explain: "A blocked pitot with trapped pressure makes ASI vary with altitude like an altimeter.",
-    },
-  ],
-  "human-perf": [
-    {
-      q: "Hypoxia is a deficiency of:",
-      options: ["Carbon dioxide", "Oxygen in the body", "Nitrogen", "Cabin heat"],
-      answer: 1,
-      explain: "Hypoxia is inadequate oxygen for body tissues, a major high-altitude risk.",
-    },
-    {
-      q: "Time of useful consciousness at 25,000 ft without oxygen is roughly:",
-      options: ["Several hours", "A few minutes", "One day", "Unaffected"],
-      answer: 1,
-      explain: "TUC at FL250 is on the order of 3–5 minutes, and much less at higher levels.",
-    },
-    {
-      q: "The most effective way to reduce spatial disorientation is to:",
-      options: [
-        "Trust body sensations",
-        "Rely on flight instruments",
-        "Close both eyes",
-        "Turn off the AI",
-      ],
-      answer: 1,
-      explain: "Vestibular illusions are common in IMC; trained instrument scan is the defence.",
-    },
-    {
-      q: "Alcohol can remain a flight-safety factor because it:",
-      options: [
-        "Never affects the inner ear",
-        "Impairs judgement and can worsen hangover hypoxia-like effects",
-        "Improves night vision",
-        "Is required by DGCA before duty",
-      ],
-      answer: 1,
-      explain: "Alcohol impairs judgement, coordination and vestibular function. Observe bottle-to-throttle rules.",
-    },
-    {
-      q: "The “sterile cockpit” concept means:",
-      options: [
-        "No passengers ever",
-        "No non-essential talk during critical phases",
-        "Cockpit must be washed daily",
-        "Only captain may speak ever",
-      ],
-      answer: 1,
-      explain: "During taxi, take-off, approach and landing, conversation is limited to flight duties.",
-    },
-    {
-      q: "Hyperventilation is often caused by:",
-      options: ["Anxiety and rapid breathing", "Too much oxygen always", "Low RPM", "QNE setting"],
-      answer: 0,
-      explain: "Stress-induced over-breathing blows off CO2 and can mimic hypoxia symptoms.",
     },
   ],
 };

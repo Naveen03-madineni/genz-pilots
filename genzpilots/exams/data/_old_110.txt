@@ -1,0 +1,532 @@
+===== 1 Definitions (10) =====
+Q: A displaced landing threshold changes which declared distance?
+A: It shortens LDA, because touchdown is not allowed before the displaced threshold
+
+Q: A helicopter differs from a gyroplane because the helicopter:
+A: Is supported mainly by the reactions of the air on one or more power-driven rotors on substantially vertical axes
+
+Q: The operator of an aircraft is:
+A: The person, organisation or enterprise engaged in, or offering to engage in, an aircraft operation
+
+Q: An upper flight information region (UIR) is:
+A: A region established for the upper airspace, often overlying one or more FIRs
+
+Q: Distress and urgency are different because:
+A: Distress is grave and imminent danger requiring immediate assistance; urgency concerns safety but does not require immediate assistance
+
+Q: A runway incursion and a runway excursion are:
+A: An incursion: the incorrect presence of an aircraft, vehicle or person on the protected area of a landing or take-off surface; an excursion: an aircraft departing the runway surface to the side or beyond the end
+
+Q: A bird strike is:
+A: A collision between a bird and an aircraft, and it is reportable as an occurrence even when the damage is small
+
+Q: Which set correctly names types of flight plan?
+A: Filed plan, current plan (including later clearances), repetitive plan, and an abbreviated plan where the authority allows one
+
+Q: An ATC instruction differs from traffic information because the instruction:
+A: Is a directive to take a specific action, whereas traffic information does not by itself authorise a change of level or entry into airspace
+
+Q: An AIRPROX is a situation in which, in the opinion of a pilot or of ATS personnel:
+A: Distance, relative position and speed were such that the safety of the aircraft involved may have been compromised
+
+===== 4 Rules of the air (41) =====
+Q: Airspace where IFR and VFR both fly, a radio watch is required, IFR are separated from IFR only, and VFR get traffic information, is:
+A: Class D
+
+Q: Class A airspace is typically:
+A: IFR only; ATC separation between all flights
+
+Q: Class G airspace is:
+A: Uncontrolled; IFR and VFR possible, ATC does not provide separation as in controlled classes
+
+Q: A prohibited area is airspace where flight is:
+A: Not permitted except with specific permission of the authority
+
+Q: A danger area means:
+A: Activities dangerous to flight may exist; the pilot assesses and complies with AIP/NOTAM advice
+
+Q: QNH set on the altimeter makes it read:
+A: Altitude above mean sea level when on the ground at that aerodrome it reads elevation
+
+Q: When the altimeter is set to 1013.2 hPa (standard), it indicates:
+A: Flight level
+
+Q: A transponder code 7500 means:
+A: Unlawful interference (hijack)
+
+Q: Towing of aircraft or other objects is:
+A: Allowed only in accordance with the applicable regulations / authorisation
+
+Q: On water, when two aircraft are approaching head-on, each shall alter its course to:
+A: Starboard (right)
+
+Q: If the destination aerodrome has no ATS unit, the arrival report to close the flight plan is made:
+A: As soon as practicable to the nearest ATS unit, by the quickest means
+
+Q: If unlawful interference (hijack) is taking place or suspected, the crew should, if possible:
+A: Notify ATS, continue as practicable, and set transponder 7500 unless that worsens the situation
+
+Q: Except as authorised, parachute descents shall not be made:
+A: Over a congested area of a city or an open-air assembly of persons
+
+Q: A vehicle on the manoeuvring area shall give way to:
+A: Aircraft that are landing, taking off, taxiing or being towed
+
+Q: QFE set on the altimeter makes it read:
+A: Height above the aerodrome datum used for that setting
+
+Q: A restricted area is airspace where flight is:
+A: Allowed only under the conditions published for that area
+
+Q: Class C airspace provides ATC separation:
+A: Between IFR flights, and between IFR and VFR; VFR get traffic information on other VFR
+
+Q: An aircraft shall not be taxied on the manoeuvring area unless the person at the controls:
+A: Is competent, is familiar with the aerodrome layout and radio, and has been authorised as required
+
+Q: Lights displayed by an aircraft on the water at night include, in addition to the aircraft lights, lights required by:
+A: The International Regulations for Preventing Collisions at Sea, as applicable
+
+Q: A helicopter is treated for right-of-way as:
+A: A power-driven aircraft
+
+Q: On water, an aircraft being overtaken has right of way. The overtaking aircraft shall alter course to:
+A: Starboard
+
+Q: Class B airspace provides ATC separation:
+A: Between all flights (IFR and VFR)
+
+Q: Class E airspace typically:
+A: Separates IFR from IFR; VFR is permitted and is not fully controlled like Class C/D
+
+Q: Over the high seas, the Rules of the Air that apply are those of:
+A: ICAO Annex 2 (without exception as the international standard)
+
+Q: The intercepted aircraft acknowledges ‘follow me’ by:
+A: Flashing its navigation lights at irregular intervals, by day or night
+
+Q: IMC is meteorological conditions expressed in terms of visibility, distance from cloud and ceiling that are:
+A: Less than the minima specified for VMC
+
+Q: A controlled aerodrome is one at which:
+A: Air traffic control service is provided to aerodrome traffic
+
+Q: The manoeuvring area of an aerodrome is:
+A: Used for take-off, landing and taxiing, excluding aprons
+
+Q: A person shall not be carried on the wings or undercarriage except:
+A: As specifically permitted (e.g. certain approved operations)
+
+Q: Unmanned free balloons are classified as light, medium or heavy according to:
+A: Mass / payload as in Annex 2 Appendix 5
+
+Q: Essential parts of an ATC clearance (route, level, runway, SSR code) should be:
+A: Read back
+
+Q: Closing a flight plan on arrival at an aerodrome with ATS is normally:
+A: Done automatically by ATS; still confirm if you are not sure
+
+Q: A transponder conspicuity / VFR code, where published (not 7500/7600/7700), is used:
+A: When no other code has been assigned, as in the AIP
+
+Q: Mode C (or Mode S altitude) should be selected, when the transponder has it:
+A: Unless ATC tells you otherwise
+
+Q: If two aircraft are converging on the water at right angles, the one that has the other on its own starboard side shall:
+A: Give way
+
+Q: SECURITÉ on the radio is used for:
+A: Safety-of-navigation or meteorological warning (no PAN/MAYDAY)
+
+Q: A cruising level is a level maintained during:
+A: A significant portion of the flight (level flight segment)
+
+Q: If two aircraft are on approaching headings on the water, each shall alter to starboard so that the other passes on its:
+A: Port side
+
+Q: If ATC says ‘go around’ on a visual approach, you should:
+A: Go around, follow the missed-approach or circuit as instructed, and talk
+
+Q: If you find you have entered a published prohibited area without permission, you should:
+A: Leave by the shortest safe route and contact ATS as soon as you can
+
+Q: Two aircraft on the water approaching head-on, so that there is a risk of collision, should each:
+A: Alter course to the right
+
+===== 5 Air traffic services (8) =====
+Q: Transition altitude is where you:
+A: Change from QNH altitudes to standard 1013.25 hPa flight levels when climbing
+
+Q: Below the transition altitude, at and above the transition level, and in the layer between them, vertical position is expressed as:
+A: Altitude on QNH; flight level on 1013.2 hPa; and the layer is not used for cruising
+
+Q: In the cruising-level table, RVSM separation from FL290 to FL410 is:
+A: 2 000 ft in the same direction and 1 000 ft in the reciprocal direction
+
+Q: A QFE passed for the circuit, in a State that uses it, gives:
+A: Height above the aerodrome reference, so the altimeter reads about zero on the ground there
+
+Q: If you reach a clearance limit such as a holding fix and have no onward clearance, you:
+A: Hold as cleared, or as the procedure requires, and ask for a further clearance in good time
+
+Q: Transfer of control and transfer of communication:
+A: Can be at different points; you change frequency when told, and control passes at the point in the clearance or the unit agreement
+
+Q: Before an ATC unit transfers you, coordination normally means:
+A: The accepting unit has agreed, or a standing agreement already covers the transfer, including your estimate and level
+
+Q: Aerodrome flight information service (AFIS), where it is provided instead of a tower:
+A: Gives information to aerodrome traffic and does not provide air traffic control clearances
+
+===== 6 Separation (17) =====
+Q: Wake turbulence separation is greater when a light aircraft follows a:
+A: Heavy or super aircraft, especially on departure or arrival
+
+Q: Above the RVSM band, same-direction and opposite-direction cruising gaps become:
+A: 4 000 ft for the same direction and 2 000 ft for the opposite direction
+
+Q: Composite separation is:
+A: A published minimum that uses a reduced vertical element and a reduced horizontal element together, only where that procedure is authorised
+
+Q: Lateral separation based on RNAV or RNP:
+A: Uses the distance published for that airspace and that navigation specification, for example a 50 NM minimum where RNP 10 is the approved basis
+
+Q: ICAO wake-turbulence categories by maximum certificated take-off mass put HEAVY, MEDIUM and LIGHT at:
+A: HEAVY 136 000 kg or more; MEDIUM more than 7 000 kg and less than 136 000 kg; LIGHT less than 7 000 kg
+
+Q: On a surveillance approach, the usual ICAO distance wake minima behind a HEAVY are:
+A: 5 NM for another HEAVY, 5 NM for a MEDIUM and 6 NM for a LIGHT
+
+Q: Two aircraft on reciprocal tracks at the same level:
+A: Must be given vertical or lateral separation before they pass; time alone does not keep opposite-direction aircraft apart
+
+Q: A departure wake-turbulence minimum of 2 minutes is applied when a LIGHT or MEDIUM takes off behind a HEAVY, or a LIGHT behind a MEDIUM, from:
+A: The same runway, or parallel runways less than 760 m apart
+
+Q: When a MEDIUM or LIGHT departs from an intermediate point of the same runway behind a HEAVY, or a LIGHT behind a MEDIUM, the wake interval is:
+A: 3 minutes
+
+Q: A heading passed by radar is a:
+A: Magnetic heading
+
+Q: Loss of the surveillance picture means ATC will:
+A: Go back to time or distance separation
+
+Q: A LIGHT aircraft landing behind a MEDIUM or HEAVY, non-radar, should expect a time interval on the order of:
+A: 3 minutes behind a HEAVY or a MEDIUM, and 4 minutes behind an A380-800
+
+Q: Same-direction tracks differ from crossing tracks in the separation table because:
+A: Aircraft meeting head-on need the height gap from 10 minutes before they pass until 10 minutes after; aircraft going the same way at one level start 15 minutes apart
+
+Q: A pilot who considers a vector or a level unsafe:
+A: Says UNABLE, with the reason, when the instruction cannot be flown
+
+Q: Wake turbulence behind a departing HEAVY is worst for a following LIGHT aircraft when the HEAVY is:
+A: Slow, clean and heavy, with the follower below the HEAVY's flight path
+
+Q: A combined height-and-distance minimum may be smaller than each full minimum, but:
+A: Neither part may drop below half, and only where that region has agreed to use it
+
+Q: On the controller's screen, the level sent by the transponder is accepted when it is within:
+A: 200 ft in RVSM airspace and 300 ft elsewhere
+
+===== 7 Separation near aerodromes (32) =====
+Q: On final, a typical reason ATC increases spacing is:
+A: Wake turbulence of the aircraft ahead, or a runway occupancy / missed-approach need
+
+Q: Simultaneous operations on parallel runways need, among other things:
+A: Published procedures, spacing of the runways, and the ATS means in the AIP
+
+Q: In the circuit, a typical tower tool to keep aircraft apart is:
+A: Traffic information, sequence (‘number 2, follow…’), and go-around instructions
+
+Q: A go-around from short final is used, among other reasons, to:
+A: Restore spacing when the runway is occupied or the approach is unstable
+
+Q: Land and hold short (LAHSO), where a State uses it, means:
+A: You must be able to stop before a point so another runway/taxiway can be used
+
+Q: Reduced radar separation on final is only legal when:
+A: The unit’s procedures and surveillance quality allow that figure
+
+Q: In the visual circuit, tower separation of arrivals is normally achieved by:
+A: Sequence, spacing instructions and, if needed, a go-around, so that one aircraft occupies the runway at a time unless a published procedure says otherwise
+
+Q: "Number two, follow the Cherokee on base" means you:
+A: Are responsible for seeing that aircraft, following it, and telling ATC if you lose sight
+
+Q: Land and hold short (LAHSO) is available only if:
+A: You accept it, the published hold-short distance is enough for you to land and stop, and you actually hold short of the intersecting runway or point
+
+Q: Simultaneous operations on parallel runways require:
+A: The runway spacing, procedures and surveillance or visual means published for that aerodrome
+
+Q: SOIA (simultaneous offset instrument approaches) to close parallel runways depends on:
+A: One straight-in approach and one offset approach, a monitor, and briefed breakout instructions
+
+Q: On intersecting runways, a landing aircraft and traffic using the crossing runway are separated by:
+A: Ensuring one aircraft has passed the intersection, or can stop short of it, before the other reaches it
+
+Q: A MEDIUM aircraft departing from the same point behind a HEAVY can expect a wake interval of about:
+A: 2 minutes
+
+Q: A LIGHT aircraft departing from an intersection after a HEAVY has used the full runway should expect about:
+A: 3 minutes
+
+Q: When the aircraft ahead goes around, the aircraft following on final should expect:
+A: ATC to break it off, or should itself go around if the missed-approach path and the spacing are not safe
+
+Q: In a mixed VFR and IFR circuit in Class D:
+A: The IFR aircraft is separated from other IFR, and VFR aircraft receive traffic information and follow the sequence
+
+Q: "Continue approach" means:
+A: You do not yet have a landing clearance
+
+Q: A touch-and-go or a low approach:
+A: Needs its own clearance; a landing clearance is not automatically a touch-and-go clearance
+
+Q: After landing you are clear of the runway when:
+A: The entire aircraft has passed the holding-point side of the runway-holding position
+
+Q: Dependent parallel approaches differ from independent ones in that:
+A: Dependent approaches still need diagonal or radar separation between an aircraft on one approach and an aircraft on the other
+
+Q: A pilot told to orbit, or to extend downwind, in the circuit:
+A: Complies, and does not rejoin final inside the aircraft already there
+
+Q: Wake spacing on final behind a HEAVY is there because:
+A: The vortices can persist on and near the runway and upset a following LIGHT or MEDIUM aircraft
+
+Q: Opposite-direction operations on one runway:
+A: Are not flown at the same time unless a specific procedure keeps the aircraft apart
+
+Q: A helicopter using a parallel or opposite circuit:
+A: Still follows the clearance or the AIP circuit, and does not drift across the fixed-wing final
+
+Q: When two aircraft are on final and the first is a full-stop landing, the second needs enough spacing that:
+A: The first can land and vacate before the second reaches the threshold, unless a land-after or hold-short procedure is in force
+
+Q: A formation arriving in the circuit:
+A: Needs ATC's conditions if the airspace is controlled, and breaks as briefed so each aircraft is sequenced
+
+Q: "Land after" the preceding aircraft, where a State uses that procedure, requires you to:
+A: Keep the preceding aircraft in sight and be able to go around if it does not vacate
+
+Q: A go-around from a mixed parallel operation should follow:
+A: The published missed approach or the heading ATC gives, which is designed to diverge from the other runway
+
+Q: Spacing behind a SUPER departure is:
+A: At least as large as the published SUPER minimum, which is greater than the HEAVY minimum
+
+Q: An aircraft on a runway vacated report that was premature:
+A: Can cause the next aircraft to be cleared to land or to take off while the first is still inside the protected area
+
+Q: If tower tells you "go around", you:
+A: Acknowledge and fly the missed approach or the instruction, without debating on short final
+
+Q: Circuit direction is part of separation because:
+A: Everyone joining the published way meets traffic in expected places; an opposite join without clearance conflicts with the base and final legs
+
+===== 8 Aerodrome control (31) =====
+Q: ICAO Annex 14 is mainly about:
+A: Aerodromes
+
+Q: A runway declared distance TORA is:
+A: Take-off run available
+
+Q: A taxiway is:
+A: A defined path for taxiing to and from the runway and apron
+
+Q: Runway threshold markings show, among other things:
+A: The beginning of the runway available for landing (displaced if so marked)
+
+Q: Aerodrome Rescue and Fire Fighting (RFF) category is chosen from:
+A: Aeroplane length/width so the fire service matches the biggest aircraft using the field
+
+Q: A conditional clearance such as ‘behind the landing 737, line up’ is used only when:
+A: You have the landing aircraft in sight and the condition is possible
+
+Q: Stop-bar lights at a holding point, when lit red, mean:
+A: Do not cross; wait for ATC and the bars to go out as required
+
+Q: A conditional line-up, such as "behind the landing Airbus, line up and wait behind", may be accepted only if:
+A: You have that aircraft in sight, you can identify it, and the condition is workable
+
+Q: A lit red stop bar at a runway holding point means:
+A: Do not cross
+
+Q: The runway-holding position is marked so that you stop:
+A: On the solid-line side, short of the runway, until you are cleared past it
+
+Q: An intersection take-off:
+A: Uses a shorter TORA than a full-length departure, and you accept it only if the performance works
+
+Q: If you abandon the take-off you call:
+A: "Stopping", and you remain where ATC can use that information, vacating only when it is safe and you are cleared or it is obviously necessary
+
+Q: A missed-approach instruction from ATC is flown by:
+A: Following the published missed approach unless ATC gives you altitudes and headings to fly instead
+
+Q: With radio failure, a steady green light to an aircraft in flight means:
+A: Cleared to land
+
+Q: A steady green light to an aircraft on the ground means:
+A: Cleared for take-off
+
+Q: A series of green flashes means:
+A: Return for landing, if you are in flight; cleared to taxi, if you are on the ground
+
+Q: A steady red light means:
+A: Give way and continue circling, if you are in flight; stop, if you are on the ground
+
+Q: A series of red flashes means:
+A: Aerodrome unsafe, do not land, if you are in flight; taxi clear of the landing area in use, if you are on the ground
+
+Q: A series of white flashes to an aircraft on the ground means:
+A: Return to the starting point on the aerodrome
+
+Q: You acknowledge tower light signals by:
+A: Rocking the wings by day or flashing lights by night if you are airborne, and by moving the ailerons or rudder if you are on the ground
+
+Q: Before taxi, at an aerodrome that broadcasts ATIS, you:
+A: Obtain the current ATIS and quote the letter on first contact with delivery or ground
+
+Q: A pushback approval:
+A: Is not a taxi clearance; when the push is complete you call for taxi
+
+Q: A helicopter cleared to hover-taxi or air-taxi:
+A: Moves above the surface, normally in ground effect, and does not treat that clearance as a departure or as permission to overfly other aircraft
+
+Q: Preventing a runway incursion on your own aircraft includes:
+A: Reading back the runway and the hold-short instruction, stopping at the holding point, and querying any clearance you did not understand
+
+Q: If you are unsure whether your take-off clearance was for you, you:
+A: Hold position and query it
+
+Q: Runway-holding positions for Category II and III operations are:
+A: Further from the runway than the Category I holding point, and they are used when those low-visibility operations are active
+
+Q: A red pyrotechnic, or a red flare, from the aerodrome means:
+A: Notwithstanding any previous instruction, do not land for the time being
+
+Q: Helicopters air-taxiing among parked aeroplanes:
+A: Are expected to avoid overflying them, because rotor downwash can damage light aircraft and injure people
+
+Q: If the radio fails on the ground after you have been cleared to taxi, you:
+A: Stop, watch the tower for light signals, and acknowledge them by moving the controls
+
+Q: Sterile cockpit and a good lookout at the holding point matter because:
+A: Most runway incursions develop while the crew is heads-down or assumes the runway belongs to them
+
+Q: An instruction "hold position" on the manoeuvring area means:
+A: Stop and stay there until you are cleared to continue
+
+===== 9 Surveillance (22) =====
+Q: If ATC says ‘stop squawk ident’ you should:
+A: Release ident; keep the assigned code unless told otherwise
+
+Q: Squawk 7700 is used for:
+A: Emergency
+
+Q: ‘Radar contact lost’ means you should:
+A: Continue as cleared, go back to procedural reports if required, and expect a new identification later
+
+Q: Primary surveillance radar (PSR) works by:
+A: Detecting energy reflected from the aircraft, without needing a transponder
+
+Q: Mode A provides:
+A: A four-digit octal identity code, giving 4 096 codes
+
+Q: Mode C reports:
+A: Pressure altitude in 100 ft increments, referenced to 1013.2 hPa
+
+Q: Mode S improves on Mode A/C because it:
+A: Selectively interrogates one aircraft using a unique 24-bit address and supports data link
+
+Q: "Squawk ident" asks you to:
+A: Send the special position identification pulse, which highlights your return for a short time
+
+Q: Code 7000 is:
+A: The VFR conspicuity code in many European AIPs; other States, including India, publish their own codes and you use those
+
+Q: Squawk 7500 means:
+A: Unlawful interference
+
+Q: Squawk 7600 means:
+A: Radio communication failure
+
+Q: ADS-B In differs from ADS-B Out because In:
+A: Is the capability to receive other broadcasts and traffic or weather uplinks; the ATS mandate is usually for Out
+
+Q: A radar vector is an ATC heading. You comply:
+A: Unless it is unsafe, in which case you say unable and give the reason
+
+Q: If radar service is terminated or radar contact is lost, you:
+A: Resume the position reports the procedural service needs, keep the last clearance, and keep the assigned code unless told otherwise
+
+Q: A TCAS resolution advisory (RA):
+A: Is flown immediately, even if it conflicts with an ATC instruction, and you tell ATC "TCAS RA"
+
+Q: The special position identification (SPI) pulse is:
+A: The technical name for the ident highlight on the controller's display
+
+Q: Mode S extended squitter is:
+A: The 1090 MHz transmission that carries ADS-B Out
+
+Q: Enhanced Mode S surveillance (EHS) downlinks:
+A: Selected aircraft parameters such as indicated airspeed, heading and vertical rate, in response to interrogation
+
+Q: A discrete Mode A code assigned by ATC:
+A: Is retained until ATC changes it, tells you to squawk conspicuity, or you need an emergency code
+
+Q: Radar vectoring for a visual approach ends with the pilot responsible for:
+A: Terrain and traffic once the pilot is visual and has accepted the visual approach
+
+Q: A 24-bit Mode S address is:
+A: Allocated to the airframe and is not the same as the four-digit squawk ATC gives you today
+
+Q: Conspicuity codes do not authorise you to:
+A: Enter controlled airspace or skip a clearance
+
+===== 10 AIS (14) =====
+Q: Pre-flight information should include, as a minimum idea:
+A: Weather, NOTAM/AIS, fuel, aircraft status and ATS procedures for the route
+
+Q: The Q line of a NOTAM carries:
+A: Qualifiers: the FIR, a five-letter NOTAM code, traffic, purpose, scope, levels, and a coordinate with a radius
+
+Q: NOTAM series letters (A, B and so on):
+A: Have the meaning the State publishes in the AIP; many States use one series for international distribution and another for national
+
+Q: AIS and the meteorological service differ in that:
+A: AIS publishes aeronautical information; MET observes and forecasts the weather under its own Annex
+
+Q: A SIGMET is:
+A: A meteorological warning of en-route weather significant to aircraft
+
+Q: A proper NOTAM check before flight covers:
+A: Departure, destination, destination alternate, en-route alternates and the FIRs you will cross, from before off-block until after the planned arrival
+
+Q: A NOTAM whose end time is marked EST:
+A: Has an estimated end, so you check whether it has been extended or cancelled before you rely on the end time
+
+Q: If your departure is delayed for a long time, the PIB should be:
+A: Refreshed, because new NOTAMs and expired ones will have changed the picture
+
+Q: Volcanic ash can generate both:
+A: An ASHTAM from AIS and a SIGMET or ash advisory from MET
+
+Q: The scope in the NOTAM qualifiers tells a system:
+A: Whether the subject is an aerodrome, an en-route facility, or a warning of wider application, so the NOTAM can be selected for the right briefing
+
+Q: Who is responsible for obtaining the pre-flight aeronautical information?
+A: The pilot-in-command, even if someone else assembled the papers
+
+Q: A NOTAM that is not yet effective:
+A: Is not applied before its start time, but it is briefed so the crew knows when the change begins
+
+Q: An integrated pre-flight briefing is expected to include:
+A: Aeronautical information and the relevant meteorological information for the route
+
+Q: If a NOTAM and the AIP page disagree and the NOTAM is current, you:
+A: Follow the current NOTAM for the temporary or short-notice change, and check whether an amendment has simply not been inserted

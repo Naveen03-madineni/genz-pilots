@@ -1,0 +1,1613 @@
+
+===== search-rescue 38 =====
+
+ID 22989
+Q: Search and Rescue is covered mainly by ICAO:
+A: Annex 12
+
+ID 23187
+Q: ICAO Annex 12 covers:
+A: Search and rescue
+
+ID 23188
+Q: The distress phase (DETRESFA) means:
+A: There is reasonable certainty the aircraft is in grave and imminent danger
+
+ID 23189
+Q: If you see another aircraft in distress and you can help without throwing away your own safety:
+A: Assist as practicable, notify ATS, and follow intercept/SAR instructions
+
+ID 23190
+Q: Closing or cancelling a flight plan on arrival matters because:
+A: SAR will not start an unnecessary search
+
+ID 23191
+Q: The international radio distress frequency 121.5 MHz is used for:
+A: Emergency; also ELT and some intercept/guard listening
+
+ID 23264
+Q: The three SAR emergency phases in order of increasing seriousness are:
+A: Uncertainty, Alert, Distress
+
+ID 23265
+Q: A Rescue Coordination Centre (RCC) is:
+A: The unit that coordinates search and rescue in a region
+
+ID 23577
+Q: Annex 12 deals with:
+A: Search and rescue
+
+ID 23578
+Q: A rescue coordination centre (RCC) is the unit that:
+A: Promotes efficient organisation of search and rescue and coordinates SAR operations within a search and rescue region
+
+ID 23579
+Q: A rescue sub-centre (RSC):
+A: Is subordinate to an RCC and handles SAR in a specified part of the region
+
+ID 23580
+Q: A search and rescue region (SRR) is:
+A: An area of defined dimensions associated with an RCC, inside which SAR services are provided
+
+ID 23581
+Q: The primary VHF distress frequency is:
+A: 121.5 MHz
+
+ID 23582
+Q: 243 MHz is:
+A: The UHF distress frequency, commonly guarded by military facilities
+
+ID 23583
+Q: The frequency COSPAS-SARSAT uses to detect an ELT is:
+A: 406 MHz
+
+ID 23584
+Q: Satellites stopped processing 121.5 MHz distress beacons, so:
+A: A 121.5-only beacon is not a reliable alerting system; 406 MHz is the system that alerts the RCC
+
+ID 23585
+Q: The uncertainty phase is declared when:
+A: Doubt exists about the safety of an aircraft and its occupants, typically after 30 minutes without an expected communication or 30 minutes after it should have arrived
+
+ID 23586
+Q: The alert phase means:
+A: There is apprehension about safety, but not yet the certainty of grave and imminent danger
+
+ID 23587
+Q: The distress phase means:
+A: There is reasonable certainty that the aircraft or its occupants are threatened by grave and imminent danger and need immediate assistance
+
+ID 23588
+Q: COSPAS-SARSAT is:
+A: The international satellite system that detects 406 MHz distress beacons and passes the alert to a rescue coordination centre
+
+ID 23589
+Q: Registering the 406 MHz beacon's identity against the aircraft matters because:
+A: The RCC then knows which aircraft it is, whom to call, and what survival equipment is carried
+
+ID 23590
+Q: The ground-air visual signal V means:
+A: Require assistance
+
+ID 23591
+Q: The ground-air signal X means:
+A: Require medical assistance
+
+ID 23592
+Q: The ground-air signals Y and N mean:
+A: Yes and no
+
+ID 23593
+Q: An aircraft that has understood a ground signal shows it by:
+A: Rocking the wings by day, or flashing the landing lights twice by night
+
+ID 23594
+Q: When ditching is unavoidable, a useful aim is to:
+A: Land along the swell if the wind allows, transmit the distress and position, and inflate life jackets only after you are outside the aircraft
+
+ID 23595
+Q: An alerting post is:
+A: Any unit that receives information about an aircraft in emergency and passes it to the RCC
+
+ID 23596
+Q: A SITREP is:
+A: A situation report to the RCC on the progress of the search, the weather, the results and what is needed next
+
+ID 23597
+Q: Who declares what, in an emergency, is best stated as:
+A: The PIC declares MAYDAY or PAN PAN; ATS may declare INCERFA, ALERFA or DETRESFA even if the pilot has not spoken, and then notifies the RCC
+
+ID 23598
+Q: An ELT is designed to:
+A: Activate automatically on impact and also to be switched on manually
+
+ID 23599
+Q: The on-scene coordinator (OSC) is:
+A: The person designated to coordinate the SAR units at the scene, under the RCC
+
+ID 23600
+Q: If you hear a distress call and you can help without endangering your own aircraft, you:
+A: Acknowledge, note the position, and comply with any instruction from the unit coordinating the distress
+
+ID 23601
+Q: The most useful information you can pass at the start of a MAYDAY is:
+A: Your callsign, position, the nature of the emergency, and your intentions
+
+ID 23602
+Q: An overdue aircraft whose communications have been silent for the required time is initially:
+A: An uncertainty-phase case, unless something already indicates distress
+
+ID 23603
+Q: A GNSS-encoded 406 MHz beacon helps SAR because:
+A: It sends a position with the alert, so the RCC does not have to wait for a Doppler solution alone
+
+ID 23604
+Q: You do not test an ELT by activating it in flight because:
+A: The satellite system and the RCC may treat it as a real alert
+
+ID 23605
+Q: When a search is in progress, other aircraft near the area should:
+A: Keep clear unless they have been asked to assist, and not fly through the search pattern
+
+ID 23606
+Q: The last known position used to start a search comes from:
+A: The last radar, ADS-B or ADS-C fix, or the last position report, together with the track and the endurance
+
+
+===== visual-aids 38 =====
+
+ID 23182
+Q: Navigation lights on an aeroplane are arranged so that:
+A: Red is on the port (left) wing, green on starboard (right), white at the rear
+
+ID 23183
+Q: An anti-collision light (beacon/strobe) is used to:
+A: Make the aircraft conspicuous, on the ground and in flight as required
+
+ID 23184
+Q: A serviceable ELT is carried so that:
+A: Search and rescue can get a distress beacon after a crash or ditching
+
+ID 23185
+Q: GPWS / TAWS exists to warn of:
+A: Controlled flight into terrain and some unstable approaches
+
+ID 23186
+Q: TCAS / ACAS gives:
+A: Traffic alerts and, in higher versions, resolution advisories to avoid collision
+
+ID 23240
+Q: A PAPI showing two white and two red typically means you are:
+A: On the approximate glide path
+
+ID 23241
+Q: Runway edge lights are normally:
+A: White (with yellow on the last part on some runways), and red on the end
+
+ID 23242
+Q: A rotating aerodrome beacon is to help you:
+A: Find the field at night or in poor vis from the air
+
+ID 23607
+Q: A four-unit PAPI showing two white and two red means the aircraft is:
+A: About on the approach slope
+
+ID 23608
+Q: Four red lights on a PAPI mean you should treat the aircraft as:
+A: Well below the slope
+
+ID 23609
+Q: Three white and one red on a PAPI means you are:
+A: Slightly high
+
+ID 23610
+Q: On a two-unit approach-slope system, when you are on the slope you see:
+A: The unit nearer the runway red, and the unit farther away white
+
+ID 23611
+Q: Runway edge lights are normally white, and on an instrument runway the last portion often changes to:
+A: Yellow, as a caution zone near the end
+
+ID 23612
+Q: Seen by a pilot on approach, runway threshold lights are:
+A: Green
+
+ID 23613
+Q: Runway end lights, facing an aircraft that has used most of the runway, are:
+A: Red
+
+ID 23614
+Q: On a runway with coded centreline lights, the pattern toward the end is:
+A: White, then alternate red and white, then red
+
+ID 23615
+Q: Taxiway edge lights are:
+A: Blue
+
+ID 23616
+Q: Taxiway centreline lights are:
+A: Green
+
+ID 23617
+Q: An illuminated red stop bar across a taxiway means:
+A: Do not cross it
+
+ID 23618
+Q: Flashing yellow runway-guard lights, often called wig-wags, warn that:
+A: A runway holding position is ahead
+
+ID 23619
+Q: A civil land aerodrome beacon commonly alternates:
+A: White and green
+
+ID 23620
+Q: A typical precision Category I approach-light system is:
+A: A high-intensity white array, often with a crossbar, commonly out to 900 m
+
+ID 23621
+Q: Category II and III approach lighting adds, in the inner 300 m:
+A: Red side-row barrettes
+
+ID 23622
+Q: REIL are:
+A: Flashing white lights, one each side of the threshold
+
+ID 23623
+Q: A mandatory instruction sign, such as a runway holding-position sign, has:
+A: A red background with white inscription
+
+ID 23624
+Q: A taxiway direction or destination sign is an information sign and shows:
+A: Yellow background, black letters
+
+ID 23625
+Q: A windsock streams with the wind. For take-off you use it to:
+A: Take off into wind, toward the direction the wind is coming from
+
+ID 23626
+Q: On an unpaved runway, the edges and threshold are often shown by:
+A: Markers or boards, because there is no painted white line
+
+ID 23627
+Q: Obstacle lighting at night is commonly:
+A: Red, steady or flashing, to mark the obstacle
+
+ID 23628
+Q: Aerodrome surface markings use which colour rule?
+A: Runway markings white, taxiway markings yellow
+
+ID 23629
+Q: The aiming-point marking on a precision runway is:
+A: A pair of conspicuous white rectangles, one each side of the centreline
+
+ID 23630
+Q: Touchdown-zone markings are:
+A: Pairs of white bars whose number decreases with distance down the runway
+
+ID 23631
+Q: White arrows on the pavement before a displaced threshold mean that portion is:
+A: Not available for landing, though it may be used for take-off or for rollout from the other direction
+
+ID 23632
+Q: Yellow chevrons on pavement aligned with the runway mean that area is:
+A: Not available for landing, take-off, or taxi
+
+ID 23633
+Q: At a runway holding-position marking of two solid and two dashed yellow lines, you hold:
+A: On the solid-line side, so the whole aircraft stays short of the runway
+
+ID 23634
+Q: You may report runway vacated when:
+A: The entire aircraft is beyond the runway-holding position
+
+ID 23635
+Q: If aerodrome ground lights are glaring in mist, or too dim, you should:
+A: Ask ATC to raise or lower the intensity
+
+ID 23636
+Q: A taxiway location sign, which tells you which taxiway you are on, is:
+A: Black with yellow characters
+
+
+===== ans-ops 36 =====
+
+ID 23243
+Q: RVSM airspace lets suitably equipped aircraft use:
+A: 1000 ft vertical separation between FL290 and FL410 (as published)
+
+ID 23244
+Q: A published SID is:
+A: A standard instrument departure procedure you fly as cleared
+
+ID 23245
+Q: A STAR is used to:
+A: Arrive from the en-route structure toward the approach, as published and cleared
+
+ID 23273
+Q: If you cannot fly a SID climb gradient, you should:
+A: Tell ATC you are unable, before departure, and get another clearance
+
+ID 23274
+Q: ‘Hold as published’ means:
+A: Fly the published holding pattern over that fix, inbound course and direction as charted
+
+ID 23275
+Q: A circling approach is:
+A: A visual manoeuvre after an instrument approach to align with another runway
+
+ID 23637
+Q: A SID is:
+A: A published standard instrument departure flown as cleared
+
+ID 23638
+Q: A STAR is used to:
+A: Transition from the en-route structure toward the approach, as published and cleared
+
+ID 23639
+Q: An RNAV overlay of a conventional procedure is best understood as:
+A: A way to fly the ground track with area navigation, subject to whatever monitoring the chart still requires
+
+ID 23640
+Q: The instruction to hold as published means:
+A: Fly the charted inbound track, turn direction, and timing or distance
+
+ID 23641
+Q: Standard holding timing on the outbound leg is:
+A: One minute at or below 14 000 ft, and one and a half minutes above that
+
+ID 23642
+Q: A circling approach is:
+A: A visual manoeuvre, after an instrument approach, to land on a runway not aligned with the final track
+
+ID 23643
+Q: RVSM airspace provides 1 000 ft vertical separation:
+A: Between FL290 and FL410 inclusive, for approved aircraft
+
+ID 23644
+Q: Above FL290, where RVSM is not in use, the vertical separation normally applied is:
+A: 2 000 ft
+
+ID 23645
+Q: If RVSM height-keeping equipment fails, the first action is to:
+A: Tell ATC that you are unable RVSM, and obtain a revised clearance
+
+ID 23646
+Q: In an RVSM contingency where you cannot get a revised clearance before you must deviate, you should:
+A: Leave the cleared route in a way that reduces conflict, broadcast, watch for traffic, and get a clearance as soon as you can
+
+ID 23647
+Q: Climbing through the transition altitude, you set:
+A: Standard pressure, 1013.25 hPa, and fly flight levels
+
+ID 23648
+Q: Descending, you change from standard pressure to QNH when passing:
+A: The transition level
+
+ID 23649
+Q: Cruising in the transition layer is:
+A: Avoided, because one aircraft may be on QNH and another on standard pressure
+
+ID 23650
+Q: QFE set on the altimeter makes it read:
+A: Height above the aerodrome datum used for that setting
+
+ID 23651
+Q: A minimum sector altitude on an approach chart normally provides about:
+A: 1 000 ft obstacle clearance within 25 NM of the stated point
+
+ID 23652
+Q: The usual order of instrument-approach fixes is:
+A: IAF, then IF, then FAF or FAP, then missed approach
+
+ID 23653
+Q: A precision approach differs from a non-precision approach because it provides:
+A: Lateral and vertical guidance, and minima expressed as a DA or DH
+
+ID 23654
+Q: At a decision altitude or decision height you:
+A: Go around if the required visual references are not in sight
+
+ID 23655
+Q: At an MDA or MDH on a non-precision approach you may:
+A: Level and continue to the missed-approach point, then go around if you are still not visual
+
+ID 23656
+Q: Straight-in instrument minima are published when the final approach track is aligned with the runway, generally within:
+A: About 30 degrees
+
+ID 23657
+Q: If you lose sight of the runway while circling, you should:
+A: Climb, turn toward the landing runway and the overhead, then join the published missed approach
+
+ID 23658
+Q: Obstacle clearance in the visual circling area is of the order of:
+A: 300 ft above the obstacles in the area for that category
+
+ID 23659
+Q: A continuous-descent final approach on a non-precision procedure is used so that you:
+A: Descend on a stable path and go around at the derived point if you are not visual
+
+ID 23660
+Q: Where a State or ATC publishes a speed limit below 10 000 ft, the figure commonly used is:
+A: 250 kt IAS
+
+ID 23661
+Q: An obstacle clearance altitude is:
+A: The lowest altitude on a segment that still gives the required obstacle clearance
+
+ID 23662
+Q: The intermediate approach segment is mainly there to:
+A: Configure and slow down on a gentle descent before the final approach
+
+ID 23663
+Q: Aircraft approach category for circling is based on:
+A: Threshold speed, with published speed bands for categories A to E
+
+ID 23664
+Q: The missed-approach segment begins:
+A: At the missed-approach point, or at DA or DH if you go around there
+
+ID 23665
+Q: Procedure altitudes on a STAR or approach are:
+A: Minimum altitudes unless ATC clears you lower
+
+ID 23666
+Q: If severe turbulence makes you unable to hold the RVSM level, you tell ATC:
+A: Unable RVSM due turbulence
+
+
+===== national-law 45 =====
+
+ID 22958
+Q: DGCA in India functions under which ministry?
+A: Ministry of Civil Aviation
+
+ID 22962
+Q: The international distress radio call is:
+A: MAYDAY
+
+ID 22963
+Q: Who is ultimately responsible for the safe operation of an aircraft in flight?
+A: Pilot-in-Command
+
+ID 22966
+Q: The Aircraft Act of India was enacted in:
+A: 1934
+
+ID 22976
+Q: Airport Authority of India (AAI) mainly provides:
+A: Air navigation services and many civil airports
+
+ID 22977
+Q: BCAS is concerned with:
+A: Aviation security
+
+ID 22981
+Q: Which light is shown by an aircraft moving on the ground at night (typical nav lights)?
+A: Red on left, green on right, white at the rear
+
+ID 22994
+Q: Night in aviation flying-hour rules is generally the period:
+A: From the end of evening civil twilight to the beginning of morning civil twilight (as defined in the Rules)
+
+ID 23146
+Q: The Aircraft Rules that carry most day-to-day licensing and flying rules in India are the:
+A: Aircraft Rules, 1937
+
+ID 23147
+Q: A Civil Aviation Requirement (CAR) in India is issued by:
+A: DGCA, under Indian aviation law
+
+ID 23148
+Q: If an Indian rule is more restrictive than an ICAO Standard, a pilot flying in India should:
+A: Follow the Indian rule (and the AIP) while in Indian airspace
+
+ID 23149
+Q: Who may make regulations for civil aircraft in India under the Aircraft Act framework?
+A: The Central Government / DGCA as provided in the Act and Rules
+
+ID 23150
+Q: Flying an Indian-registered aircraft without the required documents and certificates is:
+A: A breach of the Aircraft Rules and can attract enforcement
+
+ID 23266
+Q: The primary Indian statute for civil aviation is:
+A: The Aircraft Act, with the Aircraft Rules, 1937 made under it
+
+ID 23267
+Q: A Civil Aviation Requirement (CAR) in India is:
+A: DGCA’s detailed requirement that operators and licence holders must follow
+
+ID 23667
+Q: The primary Indian statute on civil aviation is:
+A: The Aircraft Act, 1934
+
+ID 23668
+Q: Detailed flying, licensing, and airworthiness provisions for India are mainly in:
+A: The Aircraft Rules, 1937, together with directions issued under them
+
+ID 23669
+Q: The DGCA functions under:
+A: The Ministry of Civil Aviation
+
+ID 23670
+Q: Civil Aviation Requirements are issued by the Director General under the rule that allows directions by:
+A: NOTAM, AIP, AIC, and the publication called Civil Aviation Requirements
+
+ID 23671
+Q: An Aeronautical Information Circular is used for:
+A: Information that does not qualify for the AIP or a NOTAM, but which crews still need
+
+ID 23672
+Q: The AIP India is:
+A: The lasting aeronautical information publication for the State
+
+ID 23673
+Q: BCAS, as distinct from the DGCA, is responsible for:
+A: Civil aviation security
+
+ID 23674
+Q: The AAIB in India is:
+A: The Aircraft Accident Investigation Bureau
+
+ID 23675
+Q: The Airports Authority of India is mainly concerned with:
+A: Aerodromes and air navigation services that it provides
+
+ID 23676
+Q: A scheduled air transport service in India requires:
+A: Permission of the Central Government under the scheduled-service rule
+
+ID 23677
+Q: An Indian operator of non-scheduled air transport needs:
+A: A Non-Scheduled Operator Permit
+
+ID 23678
+Q: Under the Aircraft Rules, the provision that requires valid documents to be carried on board is:
+A: Rule 7
+
+ID 23679
+Q: Rule 15 of the Aircraft Rules requires, before an aircraft is flown, that:
+A: It has a valid certificate of airworthiness, or a special flight permit, and meets the conditions of that certificate
+
+ID 23680
+Q: Documents an Indian aircraft must be able to produce for a flight include:
+A: Certificate of registration, certificate of airworthiness, crew licences, and the journey log
+
+ID 23681
+Q: Rule 24 prohibits operating crew from taking alcohol:
+A: Within twelve hours before the flight, and at any time during the flight
+
+ID 23682
+Q: A crew member with any detectable blood alcohol:
+A: Must not act as crew
+
+ID 23683
+Q: On a domestic air transport service in India, the Rules:
+A: Prohibit the operator from serving alcohol and the passenger from drinking it on board
+
+ID 23684
+Q: Dropping articles from an aircraft is:
+A: Prohibited except in an emergency or in the cases the rule expressly permits
+
+ID 23685
+Q: Low flying that causes unnecessary danger to people or property is:
+A: Dangerous flying under the Rules
+
+ID 23686
+Q: Photography at a government aerodrome, or from an aircraft in flight, generally requires:
+A: Written permission, unless a notified exemption applies
+
+ID 23687
+Q: An authority empowered to detain an aircraft may do so by:
+A: A written direction to the person in charge, and by other steps needed to make the detention effective
+
+ID 23688
+Q: A penalty for breaking the Aircraft Rules is:
+A: Whatever the Aircraft Act and the Rules provide, adjudicated by the proper authority
+
+ID 23689
+Q: For an aircraft registered in India, the Rules require keeping:
+A: A journey log, an aircraft log, and an engine log, among others
+
+ID 23690
+Q: A licensed flight crew member must keep a personal log book, and the entries are made:
+A: In ink
+
+ID 23691
+Q: The Rules of the Air apply in India because:
+A: The Aircraft Rules adopt them
+
+ID 23692
+Q: Licences, certificates, and log books required by the Rules must be:
+A: Produced on demand to the authorised officers
+
+ID 23693
+Q: An aircraft that does not meet Rule 15 may fly only if:
+A: The Director General has issued a special flight permit and the stated conditions are kept
+
+ID 23694
+Q: Interfering with an aeronautical ground light, or showing a false light that can be mistaken for one, is:
+A: A matter the Rules specifically control
+
+ID 23695
+Q: Nationality and registration marks on an Indian aircraft are:
+A: VT followed by the registration, displayed as the Rules require
+
+ID 23696
+Q: A direction in a CAR, once issued, is:
+A: Binding on the persons to whom it is issued
+
+
+===== licensing 45 =====
+
+ID 22960
+Q: A student pilot licence in India is issued under:
+A: Aircraft Rules, 1937
+
+ID 22964
+Q: A CPL holder must hold a medical certificate of at least:
+A: Class 1
+
+ID 22971
+Q: Minimum age for a Student Pilot Licence in India is generally:
+A: 16 years
+
+ID 22972
+Q: Minimum age for issue of a CPL in India is:
+A: 18 years
+
+ID 22973
+Q: An ATPL holder must normally be at least:
+A: 21 years
+
+ID 22986
+Q: Log books of a professional pilot must be:
+A: Maintained as required by Aircraft Rules and produced when demanded by DGCA
+
+ID 22987
+Q: Flying under the influence of alcohol is:
+A: Prohibited; bottle-to-throttle rules and fitness for duty apply
+
+ID 22990
+Q: A type rating is required when:
+A: The aircraft is of a type for which the Rules require a type rating (typically complex / multi-crew types)
+
+ID 22991
+Q: English Language Proficiency (ELP) for pilots is related to:
+A: ICAO language standards for radiotelephony
+
+ID 23166
+Q: A type rating is required when:
+A: The aircraft needs a type rating under the Rules (typically more complex / certified types)
+
+ID 23167
+Q: English Language Proficiency (ELP) for radiotelephony must be:
+A: At the level required for the privileges you exercise, and current
+
+ID 23168
+Q: A personal flying log book is used to:
+A: Record flight time and experience as required for licences and recency
+
+ID 23169
+Q: Recency for carrying passengers typically requires, in principle:
+A: Recent take-offs and landings (and night recency at night) as in the Rules/CAR
+
+ID 23170
+Q: Consuming alcohol before acting as a crew member is:
+A: Restricted by a ‘bottle to throttle’ time and a blood-alcohol limit in the Rules
+
+ID 23268
+Q: A Class 1 medical is associated with:
+A: CPL / ATPL privileges as the DGCA medical rules require
+
+ID 23697
+Q: A student pilot licence allows the holder to:
+A: Fly solo only as authorised on that licence, without carrying passengers for hire
+
+ID 23698
+Q: The usual ICAO minimum age for a private pilot licence on aeroplanes is:
+A: 17
+
+ID 23699
+Q: The usual ICAO minimum age for a commercial pilot licence is:
+A: 18
+
+ID 23700
+Q: The usual ICAO minimum age for an airline transport pilot licence is:
+A: 21
+
+ID 23701
+Q: FATA is:
+A: A Foreign Aircrew Temporary Authorisation issued by DGCA
+
+ID 23702
+Q: Class 1 and Class 2 medical certificates line up, in ordinary use, as:
+A: Class 1 for CPL and ATPL privileges, Class 2 for PPL
+
+ID 23703
+Q: If the medical certificate expires on Tuesday, on Wednesday the pilot:
+A: Must not exercise the privileges
+
+ID 23704
+Q: ICAO English language proficiency Level 4 is:
+A: Operational, the minimum for international radiotelephony privileges
+
+ID 23705
+Q: Compared with Level 4, Level 6 English is:
+A: Expert, and many States do not require routine re-testing
+
+ID 23706
+Q: A type rating differs from a class rating because a type rating is:
+A: For one specified aircraft type
+
+ID 23707
+Q: An instrument rating authorises the holder to:
+A: Fly under IFR in IMC within the limits of the rating and the recent experience
+
+ID 23708
+Q: To carry passengers at night, a private pilot normally needs:
+A: Night training or a night rating as the State requires, plus recent night take-offs and landings
+
+ID 23709
+Q: A flight instructor may teach for a licence or rating only if:
+A: The instructor holds the instructor rating and is current for that instruction
+
+ID 23710
+Q: Pilot-in-command time in the log book is time when:
+A: You were designated and acting as PIC
+
+ID 23711
+Q: To carry passengers, the usual recency rule is:
+A: Three take-offs and three landings in the preceding 90 days
+
+ID 23712
+Q: Instrument privileges stay usable only if:
+A: The rating is valid and the recent-experience or proficiency-check requirement is met
+
+ID 23713
+Q: Flight time that counts toward a licence must be recorded in:
+A: The personal log book in the form DGCA prescribes
+
+ID 23714
+Q: A licence that is still inside its printed validity does not let you fly if:
+A: The medical, or a required rating, has expired
+
+ID 23715
+Q: Converting a foreign professional licence to an Indian licence normally requires:
+A: DGCA examination, a skill test, a medical, and verification, as the CAR states
+
+ID 23716
+Q: CRM training for commercial crew is:
+A: Initial and recurrent training in using the whole crew and other resources
+
+ID 23717
+Q: Dangerous-goods training for crew is required so that they can:
+A: Recognise and respond to dangerous goods, including items passengers try to carry
+
+ID 23718
+Q: The language of international aeronautical radiotelephony, and of ATS in India, is:
+A: English
+
+ID 23719
+Q: A difference between two variants of a type may be covered by:
+A: Differences training, if the authority accepts that in place of a new type rating
+
+ID 23720
+Q: Multi-crew cooperation is required before a pilot acts as:
+A: A flight-crew member of a multi-pilot aircraft in commercial air transport
+
+ID 23721
+Q: An examiner privilege is:
+A: A separate authority to conduct tests, not something every instructor holds
+
+ID 23722
+Q: Recent experience for a co-pilot carrying passengers counts when:
+A: The take-offs and landings were made as the pilot flying, in the seat and the aircraft category the rule requires
+
+ID 23723
+Q: A rating that is not entered on the licence:
+A: Cannot be used
+
+ID 23724
+Q: Flying for remuneration on a PPL is:
+A: Outside the privileges
+
+ID 23725
+Q: The holder of a CPL who has not kept the type or class rating current:
+A: May not exercise that rating until it is renewed or the check is done
+
+ID 23726
+Q: A pilot who does not meet the ELP requirement:
+A: Must not exercise privileges that require radiotelephony
+
+
+===== airworthiness 38 =====
+
+ID 22975
+Q: Certificate of Airworthiness is issued by:
+A: DGCA
+
+ID 22997
+Q: A Minimum Equipment List (MEL) allows dispatch:
+A: With certain inoperative items only if the MEL and any conditions are followed
+
+ID 23156
+Q: A Certificate of Airworthiness (C of A) means, in simple terms, that:
+A: The aircraft meets the applicable airworthiness requirements and is fit for the authorised flight, if maintained as required
+
+ID 23157
+Q: If an Airworthiness Directive (AD) applicable to your aeroplane is not complied with by the limit:
+A: The aircraft should not be flown until it is complied with or an approved means is used
+
+ID 23158
+Q: A Minimum Equipment List (MEL) lets you:
+A: Dispatch with certain inoperative items under stated conditions, if an MEL is approved for that aircraft
+
+ID 23159
+Q: Who certifies that maintenance has been carried out so the aircraft may return to service?
+A: An authorised licensed engineer / approved organisation, as required
+
+ID 23160
+Q: Flying with a known defect that is not allowed by MEL/CDL or the Rules is:
+A: An airworthiness and ops offence
+
+ID 23269
+Q: A Certificate of Airworthiness says, in effect, that:
+A: The aircraft meets the approved design and is fit for the operations stated, on the date and conditions of issue/validity
+
+ID 23727
+Q: A certificate of airworthiness is evidence that:
+A: The aircraft conforms to an approved design and is fit for flight on the conditions stated
+
+ID 23728
+Q: An airworthiness review certificate, where the system uses one, is:
+A: The periodic confirmation that the aircraft still meets the conditions of the C of A
+
+ID 23729
+Q: The certificate of registration differs from the certificate of airworthiness because it records:
+A: Nationality, marks, and the registered owner
+
+ID 23730
+Q: The MEL is:
+A: The operator list of equipment that may be inoperative, based on the MMEL and approved for that operator
+
+ID 23731
+Q: The MMEL is:
+A: The master list from the State of design, from which the operator MEL is drawn
+
+ID 23732
+Q: The CDL covers:
+A: Missing external parts, with the performance penalties that go with them
+
+ID 23733
+Q: A certificate of release to service is issued to show that:
+A: The maintenance just done was completed to the approved data by an authorised person
+
+ID 23734
+Q: A continuing-airworthiness management organisation differs from a maintenance organisation because the CAMO:
+A: Manages the programme, the records, and the airworthiness review
+
+ID 23735
+Q: An ageing-aircraft programme exists to:
+A: Inspect structure and control corrosion as the airframe grows older
+
+ID 23736
+Q: A compass swing is carried out to:
+A: Find the deviation and write a correction card for the magnetic compass
+
+ID 23737
+Q: The weight and balance schedule tells the crew:
+A: The empty weight, the centre of gravity, and the limits for loading
+
+ID 23738
+Q: The aircraft radio station licence is:
+A: A separate authority to carry and use the radio, not the same document as the C of A
+
+ID 23739
+Q: A noise certificate, or the equivalent statement, shows compliance with:
+A: The noise standards of Annex 16 for that aircraft
+
+ID 23740
+Q: An ELT required for carriage is:
+A: A 406 MHz beacon, coded to the aircraft, that can alert satellites after an impact
+
+ID 23741
+Q: GPWS or TAWS is required on turbine aeroplanes above the Annex 6 threshold so that the crew get:
+A: A warning of terrain closure, excessive sink, or a bad glideslope
+
+ID 23742
+Q: ACAS II, the TCAS used in airline operations, is required so that:
+A: The crew receive traffic advisories and resolution advisories around other transponder-equipped aircraft
+
+ID 23743
+Q: A flight data recorder is carried to:
+A: Record flight parameters for an investigation
+
+ID 23744
+Q: A cockpit voice recorder is there to:
+A: Preserve cockpit sounds and voices for an investigation, not for routine discipline
+
+ID 23745
+Q: A defect may be deferred only if:
+A: The MEL or CDL allows it, and the repair interval and any placard or maintenance action are respected
+
+ID 23746
+Q: Before flight after maintenance, the aircraft needs:
+A: A maintenance release or CRS from an authorised person
+
+ID 23747
+Q: A permit to fly, or special flight permit, is:
+A: Authority to fly an aircraft that does not meet the full C of A, for a stated purpose and under stated conditions
+
+ID 23748
+Q: An airworthiness directive is:
+A: A mandatory instruction to inspect or modify, issued because of an unsafe condition
+
+ID 23749
+Q: The approved maintenance programme sets:
+A: What is inspected, and at which hours, cycles, or calendar time
+
+ID 23750
+Q: An open defect in the technical log:
+A: Must be cleared or properly deferred before flight
+
+ID 23751
+Q: A mandatory life limit on an engine or a component:
+A: Must be respected even if the part looks serviceable
+
+ID 23752
+Q: A modification that affects the approved design needs:
+A: Approved data and a proper embodiment record
+
+ID 23753
+Q: Fuel or oil leaking onto the ramp is:
+A: A defect to be assessed before flight, not a stain to wipe and forget
+
+ID 23754
+Q: RVSM approval of the aircraft is lost for practical purposes when:
+A: The required altimetry or autopilot height-hold is unserviceable
+
+ID 23755
+Q: The journey log is an airworthiness and operations record of:
+A: The flight, the crew, and the times, kept in the form the authority accepts
+
+ID 23756
+Q: Duplicate inspection of a vital control, where the rules require it, means:
+A: A second qualified person checks the work before the release
+
+
+===== ops 42 =====
+
+ID 22974
+Q: Passenger safety cards are documents provided:
+A: At every passenger seat, using symbols so the instructions are clear
+
+ID 22992
+Q: Cabin crew first-aid kits carried for 150 passengers number:
+A: 2
+
+ID 22993
+Q: In an unforeseen operational emergency, flight time and flight duty period may be extended by not more than:
+A: One hour of flight time and two hours of flight duty period
+
+ID 22996
+Q: Markings that show where the fuselage can be broken into in an emergency are:
+A: Red or yellow, and outlined in white when the background needs the contrast
+
+ID 22998
+Q: If the fuel remaining is the turbine final reserve, that reserve is planned as:
+A: 30 minutes at holding speed, 1 500 ft above the destination, in standard conditions
+
+ID 22999
+Q: Life rafts on an extended over-water flight must still carry everyone in an emergency if:
+A: One raft, the one with the largest rated capacity, is lost
+
+ID 23202
+Q: A portable fire extinguisher fitted in the aeroplane must be a type that:
+A: Will not dangerously contaminate the air inside the aeroplane
+
+ID 23203
+Q: An aeroplane above 5 700 kg, or with more than nine passenger seats, carries a crash axe or crowbar:
+A: On the flight deck
+
+ID 23204
+Q: A passenger aeroplane with 80 passenger seats, carrying passengers, needs how many battery-powered megaphones?
+A: 1
+
+ID 23205
+Q: An aeroplane allowed to carry more than 19 passengers shall have:
+A: At least two ELTs, one of which is automatic
+
+ID 23206
+Q: In any 365 consecutive days, the maximum cumulative flight time and duty period are:
+A: 1 000 hours of flight time and 1 800 hours of duty
+
+ID 23270
+Q: For two pilots, a maximum flight time of 10 hours in any 24 hours goes with a flight duty period of:
+A: 13 hours and one landing
+
+ID 23757
+Q: Who makes the final decision on admitting a person to the flight deck?
+A: The commander
+
+ID 23758
+Q: A portable electronic device may be used on the aeroplane only when:
+A: It cannot adversely affect the aeroplane systems and equipment
+
+ID 23759
+Q: When dangerous goods are on board, the list of those goods must be:
+A: Brought specifically to the pilot-in-command's notice before the flight
+
+ID 23760
+Q: An air operator certificate is:
+A: A permit authorising the stated commercial air transport operations
+
+ID 23761
+Q: Local night, in these flight-duty rules, is:
+A: A period of 8 hours falling between 2200 and 0800 local time
+
+ID 23762
+Q: An air operator certificate remains valid while:
+A: The operator keeps the certification standards under the State of the Operator's continued surveillance
+
+ID 23763
+Q: An inspector authorised by the authority may board the aeroplane. The commander may still keep that person off the flight deck when:
+A: In the commander's opinion, access would endanger the aeroplane
+
+ID 23764
+Q: Restricted aerodrome operating minima are the normal minima with:
+A: 100 ft added to the decision height or minimum descent height, and 400 m added to the visibility or RVR
+
+ID 23765
+Q: The pilot-in-command shall not start an instrument approach when:
+A: The reported RVR or visibility is already below the applicable minimum
+
+ID 23766
+Q: An approach has already started, and the reported RVR then falls below minima. You shall not continue it:
+A: Below 1 000 ft above the aerodrome, or into the final approach segment
+
+ID 23767
+Q: The landing may be finished below the decision altitude or minimum descent altitude only when:
+A: The required visual reference is established at that height and is kept
+
+ID 23768
+Q: For the landing, which runway visual range is always controlling?
+A: The touch-down zone RVR
+
+ID 23769
+Q: Special VFR for a commercial air transport aeroplane is:
+A: Not permitted
+
+ID 23770
+Q: Where the aeroplane uses fuses, the spares for each rating must be at least:
+A: 10 percent of the number of that rating, or three, whichever is greater
+
+ID 23771
+Q: The pressure-altitude source on the aeroplane must resolve height to:
+A: 25 ft (7.62 m), or better
+
+ID 23772
+Q: Below the transition level or altitude, flight crew who are on flight-deck duty communicate through:
+A: A boom or throat microphone
+
+ID 23773
+Q: A turbo-jet aeroplane above 5 700 kg, or allowed to carry more than nine passengers, should have:
+A: A forward-looking wind-shear warning system, and a ground-proximity warning system with forward-looking terrain avoidance
+
+ID 23774
+Q: ACAS II is required on a turbine-engined aeroplane when:
+A: The maximum certificated take-off mass is above 5 700 kg, or it is allowed to carry more than 19 passengers
+
+ID 23775
+Q: A reinforced flight-crew compartment door is required on a passenger aeroplane when:
+A: The maximum certificated take-off mass is above 45 500 kg, or there are more than 60 passenger seats
+
+ID 23776
+Q: A second universal precaution kit is required when the aeroplane is allowed to carry:
+A: More than 250 passengers
+
+ID 23777
+Q: A medical kit, for a doctor or another qualified person, is required when:
+A: The aeroplane may carry more than 100 passengers and the sector is longer than two hours
+
+ID 23778
+Q: In the standard-atmosphere table in this chapter, 700 hPa, 620 hPa and 376 hPa are about:
+A: 10 000 ft, 13 000 ft and 25 000 ft
+
+ID 23779
+Q: The compartment pressure will stay between 700 hPa and 620 hPa for more than 30 minutes. Stored oxygen must then cover:
+A: All the crew, and 10 percent of the passengers, for that time beyond 30 minutes
+
+ID 23780
+Q: A 10-minute oxygen supply for the people in the passenger compartment is required when the flight-altitude pressure is below 376 hPa, or when:
+A: The aeroplane cannot descend safely within four minutes to a flight altitude where the pressure is 620 hPa
+
+ID 23781
+Q: A pressurised aeroplane that is meant to fly where the outside pressure would be below 376 hPa must have:
+A: A device that gives the flight crew a positive warning of dangerous loss of pressurisation
+
+ID 23782
+Q: Protective breathing equipment for a flight-crew member on flight-deck duty must be able to protect the eyes, nose and mouth and supply oxygen for at least:
+A: 15 minutes
+
+ID 23783
+Q: Contingency fuel is 5 percent of the planned trip fuel, and it must not be less than fuel for:
+A: Five minutes at holding speed, 1 500 ft above the destination, in standard conditions
+
+ID 23784
+Q: A flight planned with no destination alternate carries fuel to fly for:
+A: 15 minutes at holding speed, 1 500 ft above the destination, in standard conditions
+
+ID 23785
+Q: Fuel for a turbine aeroplane to an isolated aerodrome includes:
+A: Two hours at normal cruise consumption above the destination, including the final reserve
+
+ID 23786
+Q: Discretionary fuel is:
+A: Extra fuel the pilot-in-command decides to carry
+
+
+===== special-ops 39 =====
+
+ID 22988
+Q: Dangerous goods on passenger aircraft are:
+A: Regulated; only permitted items under the Technical Instructions / operator approval
+
+ID 22995
+Q: Dangerous goods on an aircraft must be:
+A: Carried only if packed, declared and accepted as per the applicable DG regulations
+
+ID 23207
+Q: ICAO Annex 18 and the Technical Instructions cover:
+A: Safe transport of dangerous goods by air
+
+ID 23208
+Q: A spare lithium battery in passenger cabin baggage is a risk because it can:
+A: Thermal-runaway / fire if damaged or shorted
+
+ID 23209
+Q: Who may accept dangerous goods for air transport?
+A: Trained, authorised staff following the Technical Instructions and operator approval
+
+ID 23210
+Q: The PIC is given information on DG on board (NOTOC) so that:
+A: In an emergency they know what is where and what the fire services face
+
+ID 23211
+Q: Dry ice in the cabin/hold is a DG concern mainly because it:
+A: Releases CO₂ gas and can reduce oxygen in a confined space
+
+ID 23253
+Q: A windshear warning on approach should make you:
+A: Be ready to go around, add the recommended speed, and delay if the cell is on short final
+
+ID 23254
+Q: Volcanic ash in the engine is a reason to:
+A: Avoid the cloud, follow the QRH if you enter it, and treat SIGMET/ASHTAM as real
+
+ID 23787
+Q: Dangerous goods by air are governed internationally by:
+A: Annex 18 and the ICAO Technical Instructions
+
+ID 23788
+Q: A UN number on a dangerous-goods document identifies:
+A: The substance or article in the international list
+
+ID 23789
+Q: Packing group I, compared with groups II and III, means:
+A: The highest danger of the three groups
+
+ID 23790
+Q: The NOTOC is:
+A: The written notice to the captain of dangerous goods on board, including where they are loaded
+
+ID 23791
+Q: Spare lithium batteries belonging to a passenger belong:
+A: In carry-on baggage, protected against short circuit, not in the hold
+
+ID 23792
+Q: An operator may carry dangerous goods as cargo only if:
+A: The operator is approved and the goods are accepted, packed, and documented under the Instructions
+
+ID 23793
+Q: On a windshear escape, the usual aeroplane response is:
+A: Maximum thrust, follow the escape guidance, and leave the configuration alone until clear
+
+ID 23794
+Q: A microburst on short final is best handled by:
+A: Going around early, rather than trying to salvage a landing through the outflow
+
+ID 23795
+Q: Volcanic ash is avoided because it:
+A: Melts in the engine and can flame out the aircraft, and it abrades the airframe and the windshield
+
+ID 23796
+Q: An ASHTAM is issued to warn operators about:
+A: Volcanic ash hazard to aviation
+
+ID 23797
+Q: Mountain-wave conditions often show as:
+A: Lenticular cloud and rotor cloud, with strong up and down drafts on the lee side
+
+ID 23798
+Q: Wake turbulence is strongest behind an aircraft that is:
+A: Heavy, slow, and clean
+
+ID 23799
+Q: A light aircraft following a heavy departure should expect:
+A: More wake separation than a heavy following a heavy
+
+ID 23800
+Q: After a suspected bird strike you should:
+A: Tell ATC, assess the handling and the instruments, and have the aircraft inspected if there is any sign of damage
+
+ID 23801
+Q: If a laser is aimed at the cockpit you should:
+A: Look away, fly on instruments, and report the location to ATC
+
+ID 23802
+Q: When RVSM equipment fails in the band, ATC will treat the aircraft as:
+A: Non-RVSM, and apply 2 000 ft or another separation
+
+ID 23803
+Q: EDTO, the idea once called ETOPS, is:
+A: An approval to fly a twin, or other aircraft, further from an adequate aerodrome than the basic threshold time
+
+ID 23804
+Q: An EDTO alternate has to be:
+A: Adequate and, for the planned window, at or above the required weather minima
+
+ID 23805
+Q: A Category II approach, compared with Category I, has:
+A: A decision height below 200 ft but not below 100 ft, and a lower RVR
+
+ID 23806
+Q: Category III operations are those with:
+A: A decision height below 100 ft, or no decision height, and RVR below the Category II figure
+
+ID 23807
+Q: During low-visibility operations the ILS critical and sensitive areas are protected so that:
+A: Aircraft and vehicles do not distort the localiser or glideslope signal
+
+ID 23808
+Q: A runway is contaminated when a significant part of it, in the ICAO sense, is covered by:
+A: More than 3 mm of water, slush, loose snow, or compacted snow or ice
+
+ID 23809
+Q: A braking-action report of NIL means:
+A: Do not plan to land or take off using that surface
+
+ID 23810
+Q: The clean-aircraft idea in winter operations means:
+A: Critical surfaces are free of frost, snow, and ice before take-off, except as the flight manual allows
+
+ID 23811
+Q: Holdover time starts when:
+A: The final anti-icing application begins, and it depends on the fluid and the precipitation
+
+ID 23812
+Q: Penetration of a thunderstorm in an airliner is:
+A: Not an accepted procedure; avoid the cell by a wide margin
+
+ID 23813
+Q: CFIT is:
+A: A controlled flight into terrain, water, or an obstacle, with a serviceable aircraft
+
+ID 23814
+Q: A GPWS PULL UP warning is met by:
+A: An immediate maximum-thrust climb at the escape attitude, wings level, until the warning stops
+
+ID 23815
+Q: A TCAS resolution advisory that conflicts with an ATC climb clearance is flown by:
+A: Following the RA, then telling ATC
+
+ID 23816
+Q: De-icing fluid on a wing must be:
+A: The type approved for the conditions, applied so that both wings are treated as the procedure requires
+
+
+===== communications 38 =====
+
+ID 23246
+Q: The spoken word for the distress signal is:
+A: MAYDAY
+
+ID 23247
+Q: If you hear a transmission that is unclear, a useful reply is:
+A: SAY AGAIN
+
+ID 23248
+Q: Read-back is required for, among other items:
+A: Clearances, runway, SSR code, and other safety-critical items in the radiotelephony rules
+
+ID 23249
+Q: SELCAL is used to:
+A: Call a particular aircraft on HF/VHF so the crew can listen on speaker less often
+
+ID 23255
+Q: A typical VHF air-band frequency range taught for civil use is about:
+A: 118–137 MHz
+
+ID 23285
+Q: WILCO means:
+A: I have received your message, understand it, and will comply
+
+ID 23286
+Q: A radio failure in VMC, as a typical rule of thumb taught with Annex 2, is to:
+A: Continue VMC and land at a suitable aerodrome
+
+ID 23287
+Q: 121.5 MHz is:
+A: The international VHF emergency / guard frequency
+
+ID 23817
+Q: MAYDAY is the spoken signal for:
+A: Distress, meaning grave and imminent danger requiring immediate assistance
+
+ID 23818
+Q: PAN PAN is:
+A: The urgency signal
+
+ID 23819
+Q: SECURITE is used to announce:
+A: A safety message such as a navigational or weather warning
+
+ID 23820
+Q: 121.5 MHz is:
+A: The international VHF emergency frequency
+
+ID 23821
+Q: 243.0 MHz is:
+A: The UHF guard frequency, used especially by military stations
+
+ID 23822
+Q: SELCAL allows a centre to:
+A: Call one aircraft on HF or VHF with a code, so the crew need not listen to every transmission on the speaker
+
+ID 23823
+Q: CPDLC is:
+A: Controller-pilot data link, used to pass clearances as text where the service is provided
+
+ID 23824
+Q: Items that must be read back include:
+A: Clearances, runway instructions, levels, headings, speeds, altimeter settings, and SSR codes
+
+ID 23825
+Q: A conditional line-up clearance may be acted on only when:
+A: You have the stated traffic in sight and the condition is clear
+
+ID 23826
+Q: WILCO means:
+A: I have received your message, I understand it, and I will comply
+
+ID 23827
+Q: ROGER means:
+A: I have received all of your last transmission
+
+ID 23828
+Q: AFFIRM and NEGATIVE are used for:
+A: Yes and no
+
+ID 23829
+Q: UNABLE means:
+A: I cannot comply with that instruction
+
+ID 23830
+Q: STANDBY means:
+A: Wait, I will call you back
+
+ID 23831
+Q: SAY AGAIN is the request to:
+A: Repeat all, or the part you specify, of the last transmission
+
+ID 23832
+Q: If the radio fails in VMC, the usual rule is to:
+A: Stay in VMC, land at the nearest suitable aerodrome, and tell ATC by any means
+
+ID 23833
+Q: If the radio fails in IMC on an IFR flight, you should:
+A: Squawk 7600 and follow the radio-failure procedure published for that airspace and your clearance
+
+ID 23834
+Q: Transponder code 7600 means:
+A: Radio failure
+
+ID 23835
+Q: HF is used mainly because it:
+A: Can cover long ranges beyond VHF line of sight, including oceanic tracks
+
+ID 23836
+Q: VHF aeronautical range is limited because the waves are:
+A: Essentially line of sight, so range grows with the height of both antennas
+
+ID 23837
+Q: On first contact you use:
+A: The full callsign as filed or as painted on the aircraft
+
+ID 23838
+Q: When ATC tells you to contact the next unit, you:
+A: Read back the frequency, select it, and check in with your callsign
+
+ID 23839
+Q: A blind transmission is made when:
+A: You believe your transmitter works but you are not receiving a reply
+
+ID 23840
+Q: A listening watch means:
+A: You keep the assigned frequency open and answer calls directed to you
+
+ID 23841
+Q: ATIS is:
+A: A continuous broadcast of aerodrome information, identified by a letter
+
+ID 23842
+Q: VOLMET is:
+A: A scheduled broadcast of meteorological reports for a list of aerodromes
+
+ID 23843
+Q: The order of priority among the three spoken warnings is:
+A: Distress, then urgency, then safety
+
+ID 23844
+Q: If you hear a MAYDAY and nobody answers, you should:
+A: Acknowledge, relay if you can, and give way
+
+ID 23845
+Q: A frequency readback is required so that:
+A: A wrong selection is caught before you disappear from the previous unit
+
+ID 23846
+Q: Standard phraseology is used instead of plain chat because:
+A: The meaning stays stable across accents and workload
+
+
+===== accident 37 =====
+
+ID 22970
+Q: ICAO Annex 13 deals with:
+A: Aircraft accident and incident investigation
+
+ID 23192
+Q: ICAO Annex 13 is about:
+A: Accident and incident investigation
+
+ID 23193
+Q: After an accident, wreckage should generally be:
+A: Left undisturbed except to save life, protect the public, or as the investigator allows
+
+ID 23194
+Q: The PIC’s duty after an accident, when able, includes:
+A: Protecting the injured so far as practicable and reporting as required
+
+ID 23195
+Q: A serious incident is investigated because:
+A: It nearly became an accident and the lessons still matter
+
+ID 23196
+Q: Cockpit voice and flight data recorders after an accident are:
+A: Protected investigation records; do not tamper
+
+ID 23271
+Q: Annex 13 is about:
+A: Aircraft accident and incident investigation
+
+ID 23847
+Q: Annex 13 is the SARP on:
+A: Aircraft accident and incident investigation
+
+ID 23848
+Q: The purpose of an Annex 13 investigation is:
+A: Prevention of future accidents and incidents
+
+ID 23849
+Q: In India, the body that investigates aircraft accidents under this system is:
+A: The Aircraft Accident Investigation Bureau
+
+ID 23850
+Q: The State that conducts the investigation is normally:
+A: The State of Occurrence
+
+ID 23851
+Q: Notification of an accident should be made:
+A: As soon as possible to the authority, with the place, the aircraft, the souls on board, and the hazards
+
+ID 23852
+Q: Wreckage should be left in place except when you must:
+A: Rescue people, prevent fire, or remove a danger
+
+ID 23853
+Q: Cockpit voice and flight data recorders after an accident should be:
+A: Preserved and removed only by the investigation authority
+
+ID 23854
+Q: A serious incident is:
+A: An occurrence in which an accident nearly happened, such as a near CFIT or a runway incursion with real collision risk
+
+ID 23855
+Q: An accident, as distinct from an incident, involves:
+A: Fatal or serious injury, or substantial damage to the aircraft, or the aircraft missing, in the circumstances the definition states
+
+ID 23856
+Q: Mandatory reporting of accidents and serious incidents applies to:
+A: The crew, the operator, and the other persons the rule names
+
+ID 23857
+Q: Cockpit voice recordings are protected so that:
+A: They are used for the investigation and not for routine public blame
+
+ID 23858
+Q: The investigator-in-charge is:
+A: The person appointed by the State of Occurrence to run the investigation
+
+ID 23859
+Q: An accredited representative is appointed by:
+A: The State of Registry, the Operator, the Design, or the Manufacture, to take part in the investigation
+
+ID 23860
+Q: ADREP is:
+A: The ICAO accident and incident data reporting system
+
+ID 23861
+Q: A go-team is:
+A: The group the investigation authority sends to the site
+
+ID 23862
+Q: The first duty of the PIC after an accident on the ground is:
+A: The safety of the people, including evacuation if it is needed
+
+ID 23863
+Q: If dangerous goods were on board an aircraft that has crashed, the PIC or the operator must:
+A: Tell the rescuers and the investigator what they are and where they were loaded
+
+ID 23864
+Q: Crew statements to the investigator should be:
+A: Factual, given to the appointed investigator, without a public theory of the cause
+
+ID 23865
+Q: Flight recorders are removed from a wreckage by:
+A: Persons authorised by the investigator, so the record is not damaged
+
+ID 23866
+Q: A safety recommendation from an investigation is:
+A: A proposal to prevent a repeat, addressed to the authority or the operator who can act
+
+ID 23867
+Q: Securing an accident site includes:
+A: Keeping unauthorised people out and protecting dangerous wreckage
+
+ID 23868
+Q: The operator cooperates with the investigation by:
+A: Producing records, crew, and wreckage access as the investigator asks
+
+ID 23869
+Q: A near mid-air collision that required an avoidance manoeuvre is reported as:
+A: A serious incident
+
+ID 23870
+Q: Fire or smoke in the aircraft in flight, even when it is extinguished, is:
+A: A reportable serious occurrence
+
+ID 23871
+Q: The State of the Operator and the State of Registry are notified because:
+A: They have a direct interest and may appoint accredited representatives
+
+ID 23872
+Q: Photographs of the untouched wreckage matter because:
+A: They freeze the evidence before anything is moved for rescue or recovery
+
+ID 23873
+Q: A pilot who suspects an accident was caused by a particular component should:
+A: Tell the investigator the facts, and leave the finding to the investigation
+
+ID 23874
+Q: Family and media questions about why the aircraft crashed are answered by:
+A: The investigation authority, not by a cockpit theory at the barrier
+
+ID 23875
+Q: An incident that is not serious is still worth reporting when:
+A: The operator or the State system asks for that class of event, because the trend matters
+
+ID 23876
+Q: After an accident the PIC still has to:
+A: Take reasonable steps to preserve the aircraft, the recorders, and the documents

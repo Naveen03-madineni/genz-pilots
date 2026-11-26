@@ -1,0 +1,318 @@
+
+---571---
+(ANNEX 13, Aircraft (Investigation of Accidents and
+Incidents) Rules, 2017 and
+CIVIL AVIATION REQUIREMENTS
+| SECTION 5 -— AIR SAFETY SERIES ‘C’ PART |
+Effective 26/02/2020)
+
+Aircraft Accident and Incident Investigation
+
+The causes of an aircraft accident or serious incident must be identified in order to
+prevent repeated occurrences. The identification of casual factors is best accomplished
+through a properly conducted investigation. The Annex spells out which States may
+pa icipate In an investigation, such as the States of Occurrence, Registry, Operator,
+
+Design and Manufacture. It also defines the rights and responsibilities of such States.
+Applicability:
+
+_ Unless otherwise stated, the specifications in this Annex apply to activities
+following accidents and incidents wherever they occurred.
+
+__Inthis Annex the specifications concerning the State of the Operator apply only
+‘when an aireraft is leased, chartered or interchanged and when that State is not the
+‘State of Registry and if it discharges, in respect of this Annex, in part or in whole, the
+
+ainctions and obligations of the State of Registry.
+
+Provisions
+
+* Any State which, on request, provides information, facilities or experts to the
+
+State conducting the investigation shall be entitled to appoint an accredited
+representative to participate in the investigation. .
+* The accident investigation final report shall be submitted to appropriate States
+and to the ICAO, in one of the working languages of ICAQ.
+56]
+
+---572---
+AIR REGULATIONS |
+* Upon receipt of the modification and a request by the state of gay
+participation, the state of design and the state of manufacture shal] jy
+
+of an accident or serious incident inform the state of occurence of th
+
+its representative to be present at the investigation when the aire
+
+maximum mass over 100000kg. “ss
+* The government of the state in which the accident took place is respons}
+Annex 13 of the Chicago convention for the initiation of an accident inye
+NATIONAL PROVISIONS
+
+Accident. An occurrence associated with the operation of an aircrafts ;
+(i) inthe case of a manned aircraft, takes place between the time any parsg
+
+the aircraft with the intention of flight until such time as all such perag
+
+disembarked; or
+(ii) in the case of an unmanned aircraft, takes place between the time hae
+ready to move with the purpose of flight until such time as it comes co reg
+end of the flight and the primary propulsion system 1s shut down, in wh
+a) a person is fatally or seriously injured as a result of: q
+* being in the aircraft, or
+* direct contact with any part of the aircraft, including parts which have
+detached from the aircraft, or a
+* direct exposure to jet blast, E
+* except when the injuries are from natural causes, self-inflicted or in
+other persons, or when the injuries are to stowaways hiding outside ff
+normally available to the passengers and crew; or
+b) ‘the aircraft sustains damage or structural failure which:
+
+* adversely affects the structural strength, performance or flight harac
+
+of the aircraft, and
+
+* except for failure of engine or damage, when the damage is limit
+
+single engine, (including its cowlings or accessories), to propellers, ¥
+
+antennas, probes, vanes, tires, brakes, wheels, fairings, panels, land
+
+doors, windscreens, the aircraft skin (such as small dents or pur pture
+
+or for minor damages to main rotor blades, tail rotor blades, landing ge
+
+those resulting from hail or bird strike (including holes in the radome
+c) the aircraft is missing or is completely maccesaible.
+
+For the purposes of this clause “fatally injured” means an injury resull
+death within thirty days of the date of the accident, For the purpose of a i |
+“aircraft 1s missing’ means the wreckage of the aircraft has not been located ¥
+official search has been terminated.
+
+H62
+
+---573---
+1
+AIRCRAFT ACCIDENT AND INCIDENT
+Serious incident. An incident involving circumstances indicating that there
+: high probability of an accident and associated with the operation of an aircraft
+i in the case of a manned aircraft, takes place between the time any person
+da the aircraft with the intention of flight until such time as all such persons have
+mbarked, or in the case of an unmanned aircraft, takes place between the time the
+aft is ready to move with the purpose of flight until such time as it comes to rest HH
+een of the flight and the primary propulsion system is shut down.
+peidents listed are typical examples of incidents that are likely to be serious i
+ents. The list is not exhaustive and only serves as guidance to the definition of |
+us incident
+@) Near collisions requiring an avoidance manoeuvre to avoid a collision or au {|
+‘| “ungafe situation or when an avoidance action would have been appropriate, \
+h) Collisions not classified as accidents,
+e) Controlled flight into terrain only marginally avoided. |
+d) Aborted take-offs on a closed or engaged runway, on a taxiway or unassigned
+runway. Tr
+#) Take-offs from a closed or engaged runway, from a taxiway or unassigned | |
+) Landings or attempted landings on a closed or engaged runway, on a taxiway
+OF unassigned runway. |
+4] Gross failures to achieve predicted performance during take-off or initial ani
+) Fires and/or smoke in the cockpit, in the passenger compartment, in cargo
+) tompartments or engine fires, even though such fires were extinguished by Mi
+| the uee of extinguishing agents, I
+_ #vents requiring the emergency use of oxygen by the flight crew. |
+Atreraft structural failures or engine disintegrations, including uncontained a
+tt irbine engine failures, not classified as an accident.
+M tiple malfunctions of one or more aircraft systems seriously affecting the | l
+“Operation of the aircraft. ii
+2 Might crew incapacitation in flight.
+)F i¢) quantity level or distribution situations requiring the declaration of
+Si emergency by the pilot, such as insufficient fuel, fuel exhaustion, fuel
+Starvation, or inability to use all usable fuel on board. |
+Ri Away incursions classified with severity A, The Manual on the Prevention
+he i Runway Incursions (Doe 9870) contains information on the severity
+‘Massilications. |
+ake-off or landing incidents. Incidents such as under-shooting, overrunning )
+running off the side of runways. |
+563 tl
+||
+
+---574---
+AIR REGULATIONS
+q) System failures, weather phenomena, operations outside the appr
+envelope or other occurrences which caused or could have ca sed ¢
+controlling the aircraft. -
+
+r) Failures of more than one system in a redundancy system mand
+
+flight guidance and navigation, _
+
+5) The unintentional or, as an emergency measure, the intentional pp
+
+slung load or any other load carried external to the aircraft, _
+
+Serious injury. An injury which is sustained by a person in an eck
+which: i
+
+a) requires hospitalization for more than 48 hours, commencing witl
+
+days from the date the injury was received; or i
+
+b) results in a fracture of any bone (except simple fractures of finger
+
+c) involves lacerations which cause severe haemorrhage, nerve, museley
+
+damage: or
+
+d) involves injury to any internal organ; or '
+
+e) involves second or third degree burns, or any burns affecting more tha
+
+cent of the body surface; or
+
+f) involves verified exposure to infectious substances or injurious adia
+
+Incident: in relation to an aircraft means an occurrence which takes: ala
+on the ground or in flight, in which .
+
+a) The aircraft suffers damage or a person associated either with the nail i
+
+or operation of aircraft, or both, suffers injury in circumstances oth
+those specified in the definition of “accident”, ]
+
+b) the aircraft makes a forced landing,
+
+c) the aircraft lands at aerodrome in an un airworthy condition,
+
+d) the aireraft is compelled to land at the aerodrome of departure |
+
+completing the scheduled flight, 4
+
+e) the aireraft lands owing to conditions which make continuance of th
+
+inadvisable, s
+
+) the position of the aircraft becomes “unknown for any period”, or 4
+
+g) the safety of the aircraft or its occupants or of any other person or prope
+
+jeopardised in any manner;
+
+Significant Incident. An incident involving circumstances indice ring #
+accident or a serious incident could have occurred, if the risk had not been ma
+within safety margins,
+
+564.
+
+---575---
+AIRCRAFT ACCIDENT AND INCIDENT
+: rr aff c Incidents :
+“air traffic incidents” is used to mean a serious occurrence related tothe provisions
++) traffic services, such as:
+serious difficulty resulting in a hazard to aircraft caused for example, by:
+? faulty procedures
+i) non-compliance with procedures, or
+qu) failure of ground facilities
+‘Reporting procedures (including in-flight procedures). The following are
+» procedures to be followed by a pilot who is or has been involved in an incident: |
+during flight, use the appropriate air/ground frequency for reporting an incident | |
+of major significance, particularly if it involves other aircraft, so as to permit the |
+facts to be ascertained immediately; |
+) As promptly as possible after landing, and im any case within 24 hours, submit
+acompleted Air Traffic Incident Report Form by quickest means available to
+Director General of Civil Aviation (Attn: Director Air safety, HQ) with a copy to
+‘Executive Director (ATM), Airports Authority of India, Rajiv Gandhi Bhawan,
+Safdarjung Airport, New Delhi. 110003.
+i) For confirming a report of an incident made initially by radio, or for making
+the initial report on such an incident if it had not been possible to report it by
+radio;
+4i) For reporting an incident which did not require immediate notification at the
+time of occurrence.
+initial report made by radio should contain the following information:
+a) aircraft identification;
+‘bh) type of Incident, e.g. aircraft proximity;
+©) the incident; (give information as laid down in Air Traffic Incident report
+form)
+dj miscellaneous: |
+\.. Investigation. In case of an accident or incident to an aircraft in the territory
+af India, notwithstanding its registration, the DG, Aircraft Accident Investigation
+Bureau(AA!B) shall institute an investigation into the circumstances of the accident or
+incident, and shall be responsible for conducting the investigation. “DG, AATB” means
+the Director General who shall be the head of the Aircraft Accident Investigation
+alata)
+
+---576---
+|
+AIR REGULATIONS
+
+Notification. Where an accident or incident occurs to an aircraft then the
+in-command of the aircraft or, if he be killed or incapacitated, the owner, the ope,
+the hirer or other person on whose behalf he was in command of the aj craft, ¢
+relevant person, as the case may be, shall, as soon as is reasonahl ¥ practic ole |
+any case not later than twenty-four hours after he bacomes aware of the accident,
+(4) send notice thereof to Aircraft Accident Investigation Bureau and Directe
+
+General of Civil Aviation by the quickest means of communication ave able;
+(6) in the ease of an accident of incident occurring in India, give informa ‘ion to
+
+District Magistrate and the Officer-in-charge of the nearest Police Sta lon.
+
+accident or incident and of the Place where it occurred.
+
+The notification shall also be submitted to the Aircraft Accident Inve stig
+Bureau by: _
+(a) Aerodrome operator;
+(b) Air Traffic services in-charge concerned:
+
+() DG,CA, wherever applicable.
+Protection of evidence, custody, removal and preservation of ¢ umag
+
+aircraft. 1
+
+(1) In the case of an accident or a serious incident, which is required to be not
+
+the Investigator-in-Charge shall have unhampered access to the w “eck
+
+and all relevant material and information, including flight recorders and
+
+Traffic Services records, and shall have unrestricted control over it to eng
+
+that a detailed examination can be made without delay by authorised p Person
+
+participating in the investigation, |
+
+(2) The aircraft and contents thereof shall not, except by a person under thea the
+of the DG, AATB, be removed or otherwise interfered with:
+
+Provided that-
+
+(a) the aircraft or any parts or contents thereof may be removed or interfered
+s0 far as may be necessary by persons authorized to canduct search and p a
+operations for the purpose of extricating persons or animals dead or alive,
+Preventing the destruction of the aircraft and its contents by fire or other cau
+oF preventing any damage or obstruction to the public or to air navigation oF
+other transport;
+
+(b) if the aircraft is wrecked on water. the aircraft or any parts or contents thet
+may be removed to such extent as may be necessary for bringing it or pm to
+place of safety by persons authorised to conduct search and rescue operations;
+
+(c) goods may be removed from the aircraft under the supervision and with | !
+concurrence of an officer of the Aircraft Accident Investigation Bureau or a per
+authorised by the DG, AATB:
+
+566
+
+---577---
+AIRCRAFT ACCIDENT AND INCIDENT
+personal luggage of Passengers and crew after photography, weighing, ete. may be
+_ removed from the aircraft under the supervision of a Police Officer, a Magistrate,
+an Officer of the Aircraft Accident Investigation Bureau or a Person authorised
+by DG, AAIB; and
+mails photography, weighing etc. may be removed under the supervision of a
+Police Officer, a Magistrate, an Officer of the Department of Posts and Telegrapha
+or an Officer of the Aircraft Accident Investigation Bureau or a person authorised
+OVE and airborne image recording data shall not he used for disciplinary, civil,
+‘administrative and criminal proceeding against the employees, operational
+pel sonal or organizations.
+|
+t
+5A7

@@ -395,6 +395,72 @@ select {
   background: linear-gradient(180deg, rgba(4, 17, 31, 0.35) 0%, rgba(4, 17, 31, 0.08) 22%, transparent 46%);
 }
 
+#auditList .history-item {
+  width: 100%;
+  text-align: left;
+  cursor: pointer;
+}
+
+#auditRunBtn,
+#auditDupBtn {
+  margin-bottom: 10px;
+  margin-right: 8px;
+}
+
+.audit-label {
+  display: block;
+  margin: 10px 0 6px;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--gold);
+}
+
+.audit-select {
+  width: 100%;
+  margin-bottom: 10px;
+  padding: 10px 12px;
+  border-radius: 12px;
+  border: 1px solid var(--line);
+  background: rgba(4, 17, 31, 0.7);
+  color: var(--text);
+  font: inherit;
+}
+
+.audit-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 0 0 12px;
+}
+
+.audit-filters .btn.on {
+  border-color: var(--gold);
+  color: var(--gold);
+}
+
+.audit-detail {
+  margin-top: 12px;
+}
+
+.audit-detail p {
+  margin: 6px 0;
+  line-height: 1.45;
+}
+
+.audit-detail textarea {
+  width: 100%;
+  min-height: 72px;
+  margin: 8px 0;
+  padding: 10px;
+  border-radius: 12px;
+  border: 1px solid var(--line);
+  background: rgba(4, 17, 31, 0.7);
+  color: var(--text);
+  font: inherit;
+}
+
 @keyframes rise {
   from {
     opacity: 0;
@@ -712,6 +778,18 @@ input:focus {
   font-size: 22px;
 }
 
+.section-title {
+  flex-wrap: wrap;
+  gap: 4px 12px;
+}
+
+.section-note {
+  margin: 0;
+  font-size: 13px;
+  color: var(--muted, #5c6470);
+  font-weight: 500;
+}
+
 .subject {
   display: flex;
   gap: 12px;
@@ -1022,6 +1100,10 @@ input:focus {
   z-index: 5;
 }
 
+#quizExplainBtn {
+  grid-column: 1 / -1;
+}
+
 .quiz-menu .btn {
   width: 100%;
   margin-top: 0;
@@ -1057,6 +1139,274 @@ input:focus {
   border-color: rgba(255, 107, 138, 0.4);
 }
 
+.lesson-card {
+  margin: 12px 0 4px;
+  padding: 14px;
+  border-radius: 18px;
+  border: 1px solid var(--line);
+  background: rgba(4, 17, 31, 0.62);
+}
+
+.lesson-card.ok {
+  border-color: rgba(62, 224, 160, 0.35);
+}
+
+.lesson-card.no {
+  border-color: rgba(255, 107, 138, 0.4);
+}
+
+.lesson-kicker {
+  margin: 0 0 8px;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--gold);
+}
+
+.lesson-video {
+  margin: 0 0 12px;
+}
+
+.image-cap {
+  margin: 8px 0 6px;
+  font-size: 12px;
+  color: var(--muted);
+  line-height: 1.4;
+}
+
+.answer-explain {
+  display: grid;
+  gap: 10px;
+}
+
+.ans-block {
+  padding: 12px 14px;
+  border-radius: 14px;
+  border: 1px solid var(--line);
+  background: rgba(4, 17, 31, 0.45);
+}
+
+.ans-block.yours {
+  border-color: rgba(255, 107, 138, 0.35);
+}
+
+.ans-block.right {
+  border-color: rgba(62, 224, 160, 0.35);
+}
+
+.ans-label {
+  display: block;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin-bottom: 4px;
+}
+
+.ans-block p {
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.why-wrong,
+.why-correct {
+  font-size: 14px;
+  line-height: 1.5;
+  margin: 8px 0 0;
+}
+
+.why-wrong {
+  color: #ffd0d8;
+  padding: 10px 12px;
+  border-radius: 12px;
+  background: rgba(255, 107, 138, 0.12);
+}
+
+.why-correct {
+  color: var(--text);
+}
+
+.lesson-video {
+  margin-top: 8px;
+}
+
+.video-stage {
+  position: relative;
+  width: 100%;
+  min-height: 220px;
+  aspect-ratio: 16 / 9;
+  border-radius: 16px;
+  overflow: hidden;
+  padding: 0;
+  background: #0b1c33;
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.08);
+}
+
+.concept-canvas {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  min-height: 220px;
+  background: #0b1c33;
+  position: relative;
+  z-index: 1;
+}
+
+#lessonVideoEl {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  background: #081828;
+  z-index: 2;
+  border: 0;
+}
+
+#lessonVideoEl.hidden {
+  display: none;
+}
+
+.video-badge.live {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  z-index: 3;
+  background: #e11d48;
+}
+
+.video-caption {
+  position: absolute;
+  left: 10px;
+  right: 10px;
+  bottom: 12px;
+  z-index: 4;
+  margin: 0;
+  padding: 8px 10px;
+  border-radius: 10px;
+  background: rgba(4, 12, 24, 0.82);
+  color: #fff;
+  font-size: 13px;
+  line-height: 1.4;
+  font-weight: 650;
+}
+
+.concept-canvas.hidden {
+  display: none;
+}
+
+.concept-overlay {
+  position: relative;
+  z-index: 1;
+  padding: 14px 14px 22px;
+  pointer-events: none;
+}
+
+.concept-overlay.playing {
+  background: linear-gradient(180deg, transparent 40%, rgba(4, 12, 24, 0.55));
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  padding: 40px 14px 18px;
+}
+
+.concept-overlay.playing h3,
+.concept-overlay.playing .video-topic,
+.concept-overlay.playing .video-badge {
+  display: none;
+}
+
+.video-stage.has-concept .concept-overlay {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  padding: 8px 14px 16px;
+  background: linear-gradient(180deg, transparent, rgba(4, 12, 24, 0.55));
+}
+
+.video-stage.has-concept .concept-overlay .video-badge,
+.video-stage.has-concept .concept-overlay .video-topic,
+.video-stage.has-concept .concept-overlay h3 {
+  display: none;
+}
+
+.video-stage.has-concept .concept-overlay p#lessonSlideBody {
+  color: #fff;
+  font-size: 13px;
+  margin: 0;
+}
+
+.video-badge {
+  display: inline-block;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  padding: 3px 8px;
+  border-radius: 99px;
+  background: rgba(0, 0, 0, 0.35);
+  color: #fff;
+}
+
+.video-topic {
+  margin: 8px 0 4px;
+  font-size: 11px;
+  color: rgba(255, 255, 255, 0.75);
+}
+
+.video-stage h3 {
+  margin: 0 0 8px;
+  font-family: "Fraunces", serif;
+  font-size: 20px;
+  color: #fff;
+}
+
+.video-stage p#lessonSlideBody,
+.review-slide-body {
+  margin: 0;
+  color: #fff;
+  font-size: 14px;
+  line-height: 1.45;
+}
+
+.video-bar {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 4px;
+  background: rgba(255, 255, 255, 0.15);
+}
+
+.video-bar span {
+  display: block;
+  height: 100%;
+  width: 0;
+  background: var(--gold);
+  transition: width 0.2s linear;
+}
+
+.topic-video iframe {
+  width: 100%;
+  min-height: 180px;
+  margin-top: 8px;
+  border: 0;
+  border-radius: 14px;
+}
+
+.answer-item .lesson-card {
+  margin-top: 10px;
+}
+
+.explain-mini {
+  margin-top: 10px;
+}
+
 .score-ring {
   width: 156px;
   height: 156px;
@@ -1081,6 +1431,10 @@ input:focus {
 
 .answer-item {
   margin-bottom: 12px;
+}
+
+.review-pic {
+  margin: 10px 0 12px;
 }
 
 .answer-item h3 {

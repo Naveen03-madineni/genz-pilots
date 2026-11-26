@@ -1,0 +1,691 @@
+
+---497---
+;
+
+I
+
+~ SPECIAL OPERATIONAL
+Minimum Equipment List
+
+The operator shall include in the Operations Manual a minimum equipment list
+(MEL), approved by the DGCA which will enable the pilot-in-command to determine
+whether a flight may be commenced or continued from any intermediate stop should
+@ny instrument, equipment or system become inoperative,
+
+_ DGCA may require the minimum equipment list of an operator approved to
+Specify the operating equipment. required for night and/or IMC operations, and for
+day/VMC operations,
+
+The Master Minimum Equipment List (MMEL) defines the equipment on which
+i er ia in in-flight failures can be allowed and the conditions under which this allowance
+au be accepted. This MMEL is drawn up by the manufacturer and approved by the
+
+Aeroplane Flight Manual (AFM);
+
+_ Aeroplanes shall be operated in accordance with the provisions of the Flight
+
+Manual approved by the State of design.
+
+__ An aeroplane shall be operated in compliance with the terms of its certificate of
+
+pewor hinees and within the approved operating limitations contained in its flight
+
+abel 2:
+ABT
+
+---498---
+ATR REGULATIONS
+
+Aecount shall be taken of all factors that significantly affect the performan
+the aeroplane, (including, but not limited to: the mass of the aeroplane, the a oer
+procedures, the pressure-altitude appropriate to the elevation of the aerodrom
+ambient temperature, the wind, the runway slope, and surface conditions of ru
+Le., presence of snow, elush, water, and/or ice; for landplanes, water surface cop
+for seaplanes), 3
+Ground de-icing ’
+
+A flight to be planned or expected to operate in suspected or known grou n
+conditions shall not take off unless the aeroplane has been inspected for icing s
+necessary, has been given appropriate de icing /anti icing treatment. Accumulat
+ice or other naturally occurring contaminants shall be removed so that the aerap
+is kept in an airworthy condition prior to take off.
+
+Definition and recognition, on ground/in-flight
+(a) An operator shall not operate an acroplane in expected or actual icing com
+unless it is certificated and equipped to operate in icing conditions. 5
+(b) An operator shall not operate an aeroplane in expected or actual icing cond
+at night unless it is equipped with a meane to illuminate or detect the ‘orm
+of ice. Any illumination that is used must be of a type that will not cause gi
+reflection that would handicap crew members in the performance of theird
+De-icing, anti-icing, types of de-icing fluids
+The most common techniques for removing frozen precipitation from 4
+critical surfaces and protecting the aircraft against re-contamination are accomp
+with aircraft deicing and anti-icing fluids respectively.
+Deicing is a procedure by which frost, ice, snow or slush (ie. the
+contamination) is removed from an aircraft by use of a heated Aircraft I =icin
+(ADF), to provide clean surfaces. Anti-icing is a procedure in which an Airert
+Icing Fluid (AAF) is applied to a surface free of frozen contaminants in order top
+the surface from the accumulation of frozen contaminants for a limited p Prine :
+De/anti-icing fluids are only required until the aircraft becomes airborm
+which the on-board de/anti-icing system then operate.
+Performance Deterioration, on Ground/in-flight "
+A very small amount of roughness, in thickness as low as 0.40 mm
+caused by ice, snow or frost, disrupts the air flow over the lift and control sur
+an aircraft. The consequence of this roughness is severe lift loss, increa sed d
+impaired maneuverability, particularly during the take off and initial climb pS
+flight. Ice can also interfere with the movement of control surfaces or add sigh
+to aircraft weight. The ice formation can severely affect instruments by block
+and Pitot vents or angle of attack vanes. Wind sereens may be obscured, undem
+obstructed, ice can form skin friction. There is no such thing as an insignificant’
+of ice.
+4588
+
+---499---
+SP CIAL OPERATIONAL PROCEDURES AND HAZARDS (GENERAL ASPECTS)
+Ice can form even when the Outside Air Temperature (OAT) is well above 0°C
+(92°F). An aircraft equipped with wing fuel tanks may have fuel that is at a sufficiently
+low temperature such that it lowers the wing skin temperature to below the freezing
+oun t. This phenomenon is known as cold-soaking. This situation can also occur when
+ina ireraft has been eruising at high altitude for a period of time followed by a quick |
+descent to a landing im a humid environment. Liquid water coming in contact with a |
+wing, which is at a below freezing temperature, will then freeze to the wing surfaces.
+ Cold-soaking can also be caused by fueling an aircraft with cold fuel. If there is
+ain or high humidity, ice ean form on the cold-soaked wing and accumulate over time.
+his ice can be invisible to the eye and is often referred to as clear ice. This ice can be
+detected by performing a tactile inspection or by using specially designed ice detecting
+vatems such as a Ground Ice Detection System (GIDS).
+
+[ Sheets of clear ice dislodged from the wing or fuselage during takeoff or climb can
+aingested by aft fuselage mounted engines, thereby causing a flameout or damage,
+heets of dislodged clear ice can also cause impact damage to critical surfaces such as
+e horizontal stabilizer.
+ird Strike Risk and Avoidance
+
+‘Bird strike prevention apart the airfield is most effectively conducted by warning
+eedures. As there is no direct interference possible to influence bird activity aloft,
+eonly chance to minimize the risk of bird strikes is to avoid flying through high
+
+‘concentrations in the air. The presence of hazardous bird concentrations are well
+
+wn during migration periods in the large temporal and gpatial scale.
+
+_B they also occur occasionally throughout the year on a local or regional scale,
+
+miy governed by the diurnal cycle. Monitoring, modeling, warning, predicting,
+
+tasting are the major aspects of handling the problem and result in a certain
+
+se, that is passed to the aviation community,
+
+‘The most effective method for scaring birds is shell crackers. 90% of bird strikes
+The observations and studies conducted on the behavior of birds on the ground,
+fof an aircraft taking off and having reached an average speed of 135 kts, show
+
+ris fly away about two seconds beforehand.
+489
+
+---500---
+AIR REGULATIONS
+Departure Climb
+Aeroplane operating procedures for the departure climb shall ensure th;
+safety of flight operations is maintained while minimizing exposure to noige oy
+ground, The following requirements need to be satistied: —
+
+‘ Noise abatement procedures shall not be executed below a height of 2 101
+ft) above aerodrome elevation. “7
+
++» The noise abatement procedure specified by an operator for any one aera
+type should be the same for all aerodromes. {
+
++ Noise abatement climb procedures are not to be used in conditions w here
+shear warnings exist, or the presence of wind shear or downburst a “tiv
+suspected. _
+
+« The maximum acceptable body angle specified for an aeroplane type shall
+exceeded. l
+
+Aeroplane Operating Procedures — Approach
+
+» Subject to safety requirements, the use of reverse thrust over reverse idle
+prohibited during specified period, specially during night hours.. .
+
+« During an approach procedure which involves noise abatement, the ser
+‘s to be in the final landing configuration at any point after passing the:
+marker or at a point 6 NM from the threshold of the landing runway, whit
+is earlier.
+
+* Noise preferential routes are established to ensure that departing ¢ nd arr
+aeroplanes avoid over flying noise-sensitive areas in the vicinity of the aero
+as far as practicable. a
+
+« Noise abatement shall not be the determining factor in the designatior
+runway, under the following circumstances:
+
+a) when cross wind component, including gust, exceeds 15kt
+b) when the tailwind component, including gust, exceeds 5 kt ‘
+c) when the runway is not clear or dry
+
++  Inestablishing noise preferential routes no turns should be required ‘coin
+with a reduction of power associated with a noise abatement procedure.
+
+*  NoILS or visual guidance precludes a runway being used for noise aba
+procedures if landing in VMC.
+
+490)
+
+---501---
+SERATIONAL PROCEDURES AND HAZARDS (GENERAL ASPECTS) |
+Gon consists of three elements: oxygen, heat, and fuel. Together, these
+sate a chemical chain reaction and result in a fire. The goal of firefighting
+; Jeast one element from the fire, in order to extinguish it.
+Oxygen ‘
+‘i = ' / |
+Fuel
+The Fire Triangle |
+Seupply has been cut off
+sho more oxygen available |
+perature has been cooled below the fammability temperature. |
+es th at involve wood, paper, cloth, or plastic. Class A fires needed to |
+yater extinguisher, or liquid containing a large percentage of water, for
+@, tea, juice will extinguish a class A fires.
+# se liquid containing alcohol !
+felyeol extinguishers are the most effective for class A fires. |
+Jsvally gray/brown in color. Can be quite thick, depending on the
+that involve flammable liquid, hydraulic fluid, oil, tar or aircraft fuel.
+ol fire cannot be extinguished with water. Foam or Halon fire |
+Should be vised to extinguish class B fires. |
+Usually black in color. Very thick, with a distinct oil/petrol-like odor.
+th i involve electrical equipment. This type of fire must be extinguished
+MOMetine mixture, in order to avoid electrocution and damage to electrical
+mM Hre extinguishers are effective for class C fires.
+“= 491
+
+---502---
+AIR REGULATIONS ’
+Smoke: Usually light grey or white, with a bluish tinge. Very ee,
+disperse rapidly. Has a distinct acrid odor.
+Class D: Fires that involve flammable metals, such as sodium, mar iestum,
+‘and potassium, Special powder extinguishers are effective on class D fires, he
+the possible chemical reaction between the burning and extinguishiny ag en 3.
+~ Never use Halon fire extinguishers on class D fires.
+= (Class A and C fires are the most commonly encountered fires onboar rE
+Fire Extinguishers: Hand-held fire extinguishers discharge on exting
+agent for 8 to 25 seconds, depending on thear type and capacity. [ue to thi
+period, it is essential to select and use the appropriate fire extinguisher imme
+There are different types of fire extinguishers:
+
+» Halon’ BCF (Green) — is the generic name for the gn
+hromochlorodifluoromethane (BCF) extinguishers that can bet
+class A, B, and C fires ’
+
+» Carbon dioxide (CO,) (Black) for class Band C fires
+
+» Dry powder (DP) (Blue) for class D fires .
+
+» Dry chemicals (Blue) for class A, B, and C fires #
+
+» Water solution (H,O) (Red) for class A fires. ,
+
++  Ahalon extinguisher is three times as effective as CO, extinguishers hat
+the game amount of extinguishing agent. =
+
+» Because of its chemical composition, some precautions must be taken whel
+Halon fire extinguishers:
+
+= Whena Halon fire extinguisher has been used on a Class A fire, the f
+
+the surrounding area must be cooled down with a non-alcoholi¢ hq id,
+
+~ When halon is used in crew compartments or confined areas, Pu
+
+Breathing Equipment (PRE) should be used,
+Location: 7
+» Atleast one Halon 1211 type extinguisher should be located on igh
+
+Galleys, personnel and cargo compartments should be equipped with
+
+extinguishers.
+
+The ICAO Standards mandate the use of an alternative agent to halon ae
+impact on environment as it depletes the ozone layer. As of now Halon use ts pee
+only in Cargo compartments till 25 Nov 2024. 4
+
+492
+
+---503---
+SIAL OPERATIONAL PROCEDURES AND HAZARDS (GENERAL ASPECTS)
+sng in cv se of overheated brakes after aborted take-off and landing :
+Werhesied brakes - The kinetic energy lost by slowing an aircraft down is usually
+pranstated into heat by frietion and could result in:
+
+> Las: of braking performance
+
+§ Tyre deflation / tyre burst
+Brake flure and subsequent poor directional control and deceleration in turn
+Runw=) scurelon
+
+Uneo manded aircraft ground movements / taxiway excursion
+
+Col iv). with objects on the ground/other aircraft
+
+A wide ;snge of practical problems could arise following brake related problems:
+
+High level of stress and increased workload - caused by directional
+~ control and deceleration problems resulting from brake failure during
+
+ Jancing, or during high speed rejected take off (RTO);
+
+6 Lack of awareness - Crew might be not aware of fire, tyre burst or deflation
+
+that could result from heavy braking upon landing, RTO, or from smoke
+coming from the undercarriage;
+
+-~ Request fire and rescue services - hot brake incidents could be
+considered by the crew a reason lo request attendance of fire and rescue;
+= Decision for emergency evacuation - the cockpit crew could take
+
+ihe decision for emergency evacuation if fire is detected following a high
+energy brake application.
+
+493
+
+---504---
+ATR REGULATIONS
+Decompression of Pressurized Cabin :
+
+Cabin Pressurization is the pumping of compressed air into an aircraft eae
+
+maintain a safe and comfortable environment for crew and passengers w hen fhy
+
+altitude, Loss of pressurisation isa serious emergency in an aireraft flying at thy
+
+cruising altitude for most passenger aircraft. .
+
+Causes: ’
+
+- Structural Failure. Failure of a window, door, or pressure nulkhe
+example, or in-flight explosion. An in-Aight explosion may be due to as
+failure, dangerous cargo, or a malicious act such as an explosive device Carri
+board by a terrorist.
+
+.  Pressurisation system failure. Failure of some part of the pressuris
+ayetem such as an outflow valve pe rhape. =
+
++ Deliberate Act A drastic measure but one which an aireraft ca otain:
+consider, for example, as a way of clearing the cabin of smoke.
+
+Rapid or Explosive Decompression
+
+Decompression which occurs rapidly and at a rate which 1s greater than th
+the lungs can decompress by will cause lung damage. The likelihood of the ti
+decompression reaching a level where lung damage is possible is increased fa
+particular size of pressure hull breach by the size of the pressure hull overall. —
+
+A decompression of an aircraft which takes less than 0.5 seconds is coms de
+most authorities to be “explosive”. The cabin air may fill with dust and debris, a
+caused by an associated drop in temperature and change in relative humidity
+may be momentarily dazed or shocked, especially if the event was unex recter
+may therefore be slow to fit oxygen masks.
+Slow Decompression
+
+It is similar to Rapid decompression. The only difference ie in sever
+availability of reaction time, In both cases the actions by the crew remain sames
+Crew and Passenger Incapacitation: a
+
+The great danger of depressurisation 1s crew incapacitation due to Ay
+Depending on the altitude of the aircraft when depressurisation takes place,
+pressurigation can very quickly lead to the incapacitation of the crew and pase
+unless they receive supplementary oxygen. The Time of Useful Conscious
+reduced by the explosive nature of the decompression.
+
+Depressurization warning is required when cabin altitude exceeds 10,000
+Passenger oxygen masks will drop when cabin altitude rises to between 1 20
+14,000 feet, but no higher than 15,000 feet.
+
+494
+
+---505---
+‘CL! OPERATIONAL PROCEDURES AND HAZARDS (GENERAL ASPECT o)
+ff the cause of the decompression is structural failure, failure of a window for
+jle, there may be a risk of some crew or passengers being buffeted by strong
+, hit by debris, and extreme cold temperatures, or even being sucked out of the
+ft - another reason for wearing a seat belt or harness when seated.
+
+Dxygen. In the event of loss of pressurisation, it is essential that the crew don
+Oxygen equipment as soon.as possible. Inthe case of adeliberate de-pressurisation,
+the crew should be on oxygen before the de- pressurisation commences.
+
+Emergency Descent. In the case of an emergency depressurisation, the crew
+mill want to descend immediately to an altitude at which they and the passengers
+fan breathe without supplementary oxygen - conventionally 10,000 ft..
+
+: ‘SI hear, Mieroburst :
+
+Hense down drafts, typically associated with thunderstorms, produce strong
+
+c alan d horizontal wind shear componente that are a hazard to aviation for aircraft
+Papproach, landing or takeoff phase of flight. Aircrew capable of reporting the
+nd altitude, both above and below the shear layer, from Flight Management
+
+15 (FM 5) are to da so. Palots without this equipment should report wind shear
+ing the loss or gain of airspeed and the altitude at which it was encountered.
+
+Shot able to report wind shear in these specific terms should do so in terms of its
+fal effect on the aircraft.
+
+he following guidelines are used to establish whether significant non-convective
+hear hazardous to aircraft existe:
+
+vector magnitude exceeding 25 kts within 500 ft AGL:
+
+Vector magnitude exceeding 40 kts within 1 000 ft AGL;
+
+‘Yeetor magnitude exceeding 50 kts within 1 500 ft AGL;
+
+A pilot report of loss or gain of LAS of 20 kts or more within 1 500 ft AGL,
+
+#
+495
+
+---506---
+AIR REGULATIONS
+
+Microburst
+Relatively recent meteorological studies have confirmed the oxistenue
+
+“burst” phenomena. These are small scale, intense downdrafts which, on pogeeee
+
+surface, spread outward from the down flow centre. This causes the presenes
+
+vertical and horizontal wind shear that can be extremely hazardous to al] Pais:
+categories of aircraft. Wind shear may create a severe hazard for aircraft with |
+
+ft AGL, particularly during the approach to landing and in the takeoff phage
+
+takeoff, the aircraft may encounter a headwind (performance increasing) (1) fol,
+
+by a downdraft (2), and tailwind (3) (both performance decreasing). i
+
+|
+
+| t ech on 2 |
+) portal PAT cgi
+
+ee \q wre. —
+Pyrans ip TAIL WIND
+—— .
+————— c
+
+tO oc aimy Shy Ni
+
+Characteristics of Microbursts Include:
+
+(a) Size - Approximately 1 NM in diameter at 2 000 ft AGL with a horizontal ext
+at the surface of approximately 2 to 2 1/2 NM.
+
+(b) Intensity - Vertical winds as high as 6 000 ft per minute. Horizontal winds fv
+as much as 45 KT at the surface (1.e., 90 KT shear). ‘
+
+(ec) Types - Microbrusts are normally accompanied by heavy rain in areas where?
+air is very humid. However, in drier areas, falling raindrops may haves Fics
+time and distance to evaporate before reaching the ground. This is knowit
+VIRGA.
+
+(dq) Duration - The life-cycle of a microburst from the initial downburst to dis sipath
+will seldom be longer than 15 minutes with maximum intensity winds [aaa
+approximately 2-4 minutes. Sometimes microbursts are concentrated intoall
+structure and under these conditions, activity may continue for as long a3)
+hour. |
+
+496
+
+---507---
+PTAL, OPERATIONAL PROCEDURES AND HAZARDS (GENERAL ASPECTS)
+Onee microburst activity starts, multiple microbursts in the same general area
+pemmon and should be expected,
+Actions to counter Wind Shear: The best defence against wind shear 1s to avoid
+: ge! her because it could be beyond your or your alrcrait’s capabilities. However,
+id you recognize a wind shear encounter, prompt action is required. In all aircraft,
+recovery could require full power and a pitch attitude consistent with the maximum
+= je of attack for your aircraft. Remember, should you experience a wind shear, warn
+pys, as soon as possible.
+KE TURBULENCE
+All airfoils produce a wake when they are producing lift. The higher-pressure
+‘unde the wing flows around the wingtip and tries to displace the lower-pressure
+mid consequently lower-energy -- air on the top of the wing. The greater the pressure
+flerer tial between the top and bottom of the wing, the stronger the flaw around the
+yetip. This airflow from the bottom of the wing tends to disturb the airflow on the |
+m of the wing -- that’s part of the increase in induced drag you notice with increased
+The air curling up around the wing tip forms a horizontal tornado that trails
+hind the airplane and tends to sink somewhat below the producing aircraft's flight
+th -- if that aircraft is in level flight. The vortices produced during a descent are
+omewhat less predictable. The vortex produced by the left wing rotates in a clockwise
+rection when seen from behind. The one from the right rotates counterclockwise.
+wrger airplanes produce stronger vortices because the wings produce more lift to
+ipport the weight of the airplane. The vortices settle behind the aircraft to an altitude
+pout 1,000 below the aircraft's flight path, where they tend to remain.
+vy
+pl is |
+vortices spread laterally from
+the rear of the aircraft
+up to 5 miles
+ue - 900 feet |
+r |
+AQT
+
+---508---
+ATR REGULATIONS
+CATEGORIES:
+Super Heavy (5): A separate designation that currently only refers te the &
+AS80-800, MCTOW(Maximum Certified Take Off Weight) 5,60,000 kes
+Heavy (H): All aircraft types of 136,000 kg MCTOW or more. Some examples g
+are: Boeing B777, B767, B747, B 787, A 300, A 310, A 330, A 340, A 250, Map
+Douglas DC-8, McDonnell Douglas DC-10, MD-11, IL 86, IL 96, AN 295° pe
+L-1011 ete. 1 oc
+Medium (M): Aircraft types of more than 7,000 kg and less than 136,000 ke ME
+Some examples of these are: Boeing B727, B737 and B77, A320, A 421, Bomb
+: Global Express, Challenger, CRJ, Fokker Friendship, Metro 4., BAo-146, Dg
+ATR-72. Hercules, DC—3, Saab 340 etc.
+Light (L); Aircraft types of less than 7,000 kg MCTOW. Some of the exam ple of |
+are: Bandeirante, Metro 4, Cessna 402 and 421, Islander, Nomad, Piper Navaje,
+air Beech 99 ete. s
+WAKE TURBULENCE LONGITUDINAL SEPARATION IN
+TIME BASED |
+ARRIVING AIRCRAFT :
+A Minimum separation as given in Table shall be applied Z
+Leading Aircraft Following Aircraft | Separation Minit
+MEDIUM
+| 2. | 380-800 LIGHT [4 Minutes
+HEAVY MEDIUM
+4, | HEAVY OR MEDIUM | LIGHT 3 Minutes
+DEPARTING AIRCRAFT
+A minimum separation as given in Table shall be applied when the aireralte are a
+a) the same runway:
+b) parallel runways separated by less than 760 m (2500 ft); a
+c) crossing runways if the projected flight path of the second aircraft will eres:
+projected flight path of the first aircraft at the same altitude or less than TM
+below: 5
+d) parallel runways separated by 760 m (2500 ft) or more, if the projected fligh a
+of the second aircraft will cross the projected flight path of the first aircra ta
+same altitude or less than 1000 ft below.
+498
+
+---509---
+SPECIAL OPERATIONAL PROCEDURES AND HAZARDS (GENERAL ASPECTS)
+as mum separation as given shall be applied when the aircraft are departing
+) s intermediate part of the same runway: or
+) an intermediate part of a parallel runway separated by less than 760 m (2500 ft).
+DISPLACED LANDING THRESHOLD
+pseparation minimum as specified in Table shall be applied between aircraft operating
+ma runway with a displaced landing threshold.
+Beers geen]
+Departure
+| MEDIUM Anival [LIGHT Departure | 2 Minutes
+| cial
+Arrival
+499
+
+---510---
+AIR REGULATIONS a
+The distance based wake turbulance separation minima as given ir Ta
+be applied to aircraft being provided with an ATS surveillance service in the g
+and departure phases of flight. a
+1) an aircraft is operating directly behind another aircraft at the same altitu
+than 1000 ft below; or | :
+li) both aircrafts are using the same runway, or parallel runways separates
+than 760 m; or ~
+iii) an aircraft is crossing behind anoher aireraft, at the same altitude or oss th;
+ft below. .
+Preeceding Aircaft Succeeding Aircraft Distance Base W,
+Turbulanes
+Separation Mini
+A380-800/ A380-800 quired+
+Non Ads0-800 HEAVY
+380.800 MEDIUM
+HEAVY MEDIUM |S NM*
+MEDIUM MEDIUM Not required
+LIGHT
+HEAVY
+LIGHT MEDIUM ___Not requiredt
+LIGHT
++ When o wake turbulance resiriction is not required, then separation reverts to prescribed radar separ
+minimum, E.
+* In the airspace wherein prescribed radar separation minimum is more than applicable wake tu bul
+separation minimum, prescribed radar separation minimum will have precedence over wake turbulan
+separction minimum.
+500
+
+---511---
+CIA OPERATIONAL PROCEDURES AND HAZARDS (GENERAL ASPECTS)
+DEALING WITH WAKE TURBULENCE
+.¢ Turbulence Characteristics; Wake turbulence is created only when an
+ane develops lift. It is greatest when generating airplane is heavy, clean and slow.
+‘al e turbulence the circulation of vartex is outward, upward and around each wing
+adling Wake Turbulence:
+Fly upwind rather than downwind of the flight path of a large aircraft.
+The most dangerous wind while landing or taking off behind large aireraft is light
+quartering tailwind.
+When taking off behind a larger aircraft, lift off before the larger aircraft's liftoff
+point and climb above its climb path.
+When landing behind a larger aircraft, touch down past its touchdown point.
+Vortices will stay on the runway longer in light or calm winds.
+Tn light crosewinds, the upwind vortex will tend to drift onto and remain on the
+punway.
+Vortices from a large aircraft landing on a parallel runway can be blown onto
+your runway by a strong crosswind.
+‘When flying or crossing behind a larger aireraft, maintain your flight path above
+the large aircraft's path rather than below.
+| When approaching behind a larger aireraft on an ILS, stay at or above the glide
+slope to avoid wake encounters.
+- In light crosswinds, the upwind vortex will tend to drift onto and remain on the
+runway.
+* Vortices from a large aircraft landing on a parallel runway can be blown onto
+your runway by a strong crossawind.
+| When flying or crossing behind a larger aireraft, maintain your flight path above
+the large aircraft's path rather than below.
+When approaching behind a larger aircraft on an ILS, stay at or above the glide
+slope to avoid wake encounters,
+501
+
+---512---
+AIR REGULATIONS ri
+SECURITY '
+Reporting acts of unlawful interference :
+
+Following an act of unlawful interference on board an aeroplane the cam:
+or, in his absence the operator, shall submit, without delay, a report of such a+
+the designated local authority and the Authority in the State of the opera or,
+Emergency and precautionary landings operations in various te ain.
+
+The foreed landing is defined as an immediate landing, on or off in @
+necessitated by the inability to continue further flight. A typical example one
+airplane forced to land due to engine failure. ai
+
+The precautionary landing is a premeditated landing, on or off he a
+when further flight is possible but inadvisable. Examples might incl dem
+a landing due to deteriorating weather, being lost, fuel shortage, and ‘grad
+developing engine trouble. r
+Ditching is defined as a forced or precautionary landing on water.
+
+FUEL JETTISONING
+General
+
+An aircraft in an emergency or other urgent situations may need to d mp fu
+as to reduce to maximum landing weight in order to effect a safe landing.
+
+When an aircraft operating within controlled airspace requires to dump fue
+flight crew shall advise ATC. The ATC unit should then coordinate with the flig ‘h
+the following: ‘
+(a) the route to be flown which, if possible, should be clear of cities ¢ nd te
+
+preferably over water and away from areas where thunderstorms have:
+
+reported or are expected;
+(b) the level to be used, which should be not less than 1800 m (6000 ft): and —
+(c) duration of the fuel dumping. .
+SEPARATION
+Other known trajfic should be separated fram the aircraft dumping fuel by:
+(a) at least 19 km (10 NM) horizontally, but not behind the aircraft dumping fue
+(b) vertical separation if behind the aircraft dumping fuel within 15 minutes ff
+time or a distance of 93 km (50 NM) by:
+
+G) at least 300 m (1000 ft) if above the aircraft dumping fuel: and
+
+(1) at least 900 m (3000 ft) if below the aircraft dumping fuel. |
+Note:-— The horizontal boundaries of the area within which other traffic vequet
+appropriate vertical separation extend for 19 km (10 NM) either side of the track fit
+by the aircraft which is dumping fuel from 19km (10 NM) ahead, to 93 km (50 vii
+15 minutes along track behind it (including turns).
+
+602
+
+---513---
+TAL OPERATIONAL PROCEDURES AND HAZARDS (GENERAL ASPECTS)
+COMMUNICATIONS
+fe the aircraft will maintain radio silence during the fuel dumping operation,
+quency to be monitored by the flight crew and the time when radio silence will
+sate should be agreed.
+- of dangerous goods
+More than half of the cargo carried by all modes of transport in the world is
+crous cargo — explosive, corrosive, flammable, toxic and even radioactive. These
+‘serous goods are essential for a wide variety of global industrial, commercial,
+Fical and research requirements and processes. Because of the advantages of air
+sport, a great deal of this dangerous cargo is carried by aircraft.
+a a gus goods forbidden for transport by air unless exempted
+“Phe dangerous goods described hereunder shall be forbidden on aircraft unless
+mpted by the States concerned :
+a) articles and substances that are identified in the Technical Instructions as
+being forbidden for transport in normal circumstances, and
+)) infected live animals.
+itaminated Runways
+aking action, brake co-efficient
+Runway surface friction is directly relevant to the braking action which will be
+ailable to an aircraft decelerating after touch down, or after a decision to reject a
+ke of. |
+‘For most multi crew aircraft, anti skid braking systems will be fitted which
+event wheel locking and can allow more aggressive brake input for wheels which are |
+ating on wet or otherwise slippery runways, without inducing dynamic or viscous
+quaplaning,
+_ Aircraft braking coefficient is dependent upon the surface friction between surface
+id aircraft tires. Less friction means less aircraft braking coefficient. and less aircraft
+anding - Wet and contaminated runways
+_An operator shall ensure that when the appropriate weather reports or forecasts,
+fa combination thereof, indicate that the runway at the estimated time of arrival
+lay be wet, the landing distance available is at least 115% of the required landing
+stance, determined .
+503
+
+---514---
+AIR REGULATIONS
+DYNAMIC HYDROPLANING :
+
+Aquaplaning also known as hydroplaning, is a condition that existe when |
+on a surface with standing water deeper than the tread depth of the tires, Wh
+brakes are applied, there is a possibility that the brake will lock up and the tj <a
+on the surface of the water, much like a water ski. When the tires are hy drop!
+directional control and braking action are virtually impossible. An effective ang
+system can minimize the effects of hydroplaning. _
+
+a
+T
+504

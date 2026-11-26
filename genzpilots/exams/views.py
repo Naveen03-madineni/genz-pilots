@@ -1,4 +1,5 @@
 import json
+import math
 import random
 import re
 
@@ -7,20 +8,23 @@ from django.contrib.auth import authenticate, login, logout
 from django.contrib.auth.models import User
 from io import BytesIO
 
+from django.db.models import Case, Count, IntegerField, Value, When
 from django.http import FileResponse, Http404, HttpResponse, JsonResponse
 from django.shortcuts import get_object_or_404
 from django.utils.timezone import localtime
 from django.views.decorators.csrf import ensure_csrf_cookie
 from django.views.decorators.http import require_GET, require_http_methods, require_POST
 
+from exams.lesson import explanation_payload
 from exams.met_question_data import MET_CHAPTERS
-from exams.question_data import AR_CHAPTERS, HF_CHAPTERS, NAV_CHAPTERS
+from exams.question_data import AR_CHAPTERS, NAV_CHAPTERS, RAI_CHAPTERS, TG_CHAPTERS
 
 CHAPTERS_BY_SUBJECT = {
     "air-regulations": AR_CHAPTERS,
     "meteorology": MET_CHAPTERS,
-    "human-perf": HF_CHAPTERS,
     "air-navigation": NAV_CHAPTERS,
+    "tech-general": TG_CHAPTERS,
+    "radio-aids": RAI_CHAPTERS,
 }
 
 
@@ -30,7 +34,7 @@ def chapter_meta(subject_slug, chapter_id):
             return item
     return None
 
-from .models import Attempt, Profile, Question, Subject
+from .models import Attempt, AuditResult, AuditRun, Profile, Question, Subject
 
 EMAIL_RE = re.compile(r"^[^\s@]+@[^\s@]+\.[^\s@]+$")
 MOBILE_RE = re.compile(r"^[6-9]\d{9}$")
@@ -228,19 +232,196 @@ def studio(request):
     )
 
 
+def _audit_counts():
+    from django.db.models import Count
+
+    rows = AuditResult.objects.values("status").annotate(n=Count("id"))
+    by_status = {r["status"]: r["n"] for r in rows}
+    total_q = Question.objects.count()
+    audited = AuditResult.objects.exclude(question_id=None).values("question_id").distinct().count()
+    remaining_by = {}
+    for s in Subject.objects.all():
+        remaining_by[s.slug] = {
+            "id": s.slug,
+            "name": s.name,
+            "total": s.questions.count(),
+            "verified": s.questions.filter(audit_results__status=AuditResult.STATUS_VERIFIED).distinct().count(),
+        }
+    audited_ids = set(
+        AuditResult.objects.exclude(question_id=None).values_list("question_id", flat=True)
+    )
+    for s in Subject.objects.all():
+        remaining_by[s.slug]["remaining"] = s.questions.exclude(id__in=audited_ids).count()
+    return {
+        "questionCount": total_q,
+        "auditedCount": audited,
+        "remaining": max(0, total_q - audited),
+        "byStatus": by_status,
+        "subjects": list(remaining_by.values()),
+        "lastRun": None,
+    }
+
+
+def serialize_audit_result(row, detail=False):
+    payload = {
+        "id": row.id,
+        "status": row.status,
+        "subject": row.subject_slug,
+        "chapter": row.chapter_slug,
+        "text": row.frozen_text,
+        "confidence": row.confidence,
+        "evidenceOk": row.evidence_ok,
+        "duplicateOf": row.duplicate_of_id,
+        "founderNote": row.founder_note,
+        "createdAt": localtime(row.created_at).strftime("%d/%m/%Y %H:%M"),
+    }
+    if detail:
+        payload.update(
+            {
+                "options": row.frozen_options,
+                "storedAnswer": row.frozen_answer,
+                "storedExplain": row.frozen_explain,
+                "independentAnswer": row.independent_answer,
+                "reasoning": row.reasoning,
+                "references": row.references,
+                "issues": row.issues,
+                "founderNote": row.founder_note,
+            }
+        )
+    return payload
+
+
+@require_GET
+@founder_required
+def studio_audit_summary(request):
+    data = _audit_counts()
+    last = AuditRun.objects.first()
+    if last:
+        data["lastRun"] = {
+            "id": last.id,
+            "status": last.status,
+            "processed": last.processed,
+            "counts": last.counts,
+            "provider": last.provider,
+            "model": last.model_name,
+            "note": last.note,
+            "startedAt": localtime(last.started_at).strftime("%d/%m/%Y %H:%M"),
+        }
+    from exams.audit_engine import llm_configured
+
+    data["llmReady"] = llm_configured()
+    return JsonResponse(data)
+
+
+@require_GET
+@founder_required
+def studio_audit_results(request):
+    status = (request.GET.get("status") or "").strip()
+    subject = (request.GET.get("subject") or "").strip()
+    rows = AuditResult.objects.all()
+    if status:
+        rows = rows.filter(status=status)
+    else:
+        rows = rows.exclude(status=AuditResult.STATUS_VERIFIED)
+    if subject:
+        rows = rows.filter(subject_slug=subject)
+    rows = rows[:80]
+    return JsonResponse({"results": [serialize_audit_result(r) for r in rows]})
+
+
+@require_GET
+@founder_required
+def studio_audit_detail(request, pk):
+    row = get_object_or_404(AuditResult, pk=pk)
+    return JsonResponse(serialize_audit_result(row, detail=True))
+
+
+@require_POST
+@founder_required
+def studio_audit_start(request):
+    from exams.audit_engine import llm_configured, run_audit_batch
+
+    data = parse_json(request) or {}
+    batch = min(max(int(data.get("batchSize") or 3), 1), 10)
+    subject = str(data.get("subject") or "").strip()
+    duplicates_only = bool(data.get("duplicatesOnly"))
+    if not duplicates_only and not llm_configured():
+        return error("Set OPENAI_API_KEY or ANTHROPIC_API_KEY on the server, or run duplicates-only.", 400)
+    try:
+        run = run_audit_batch(
+            batch_size=batch,
+            started_by=request.user,
+            subject_slug=subject,
+            duplicates_only=duplicates_only,
+        )
+    except Exception as exc:
+        return error(str(exc)[:400], 500)
+    return JsonResponse(
+        {
+            "runId": run.id,
+            "status": run.status,
+            "processed": run.processed,
+            "counts": run.counts,
+            "note": run.note,
+        }
+    )
+
+
+@require_POST
+@founder_required
+def studio_audit_note(request, pk):
+    row = get_object_or_404(AuditResult, pk=pk)
+    data = parse_json(request) or {}
+    row.founder_note = str(data.get("note") or "")[:4000]
+    row.save(update_fields=["founder_note"])
+    return JsonResponse({"ok": True})
+
+
+@require_POST
+@founder_required
+def studio_audit_set_status(request, pk):
+    """Founder review of an audit row. Never edits Question text/options/answer."""
+    row = get_object_or_404(AuditResult, pk=pk)
+    data = parse_json(request) or {}
+    wanted = str(data.get("status") or "").strip()
+    allowed = {
+        AuditResult.STATUS_VERIFIED,
+        AuditResult.STATUS_EXPERT,
+        AuditResult.STATUS_INCORRECT,
+        AuditResult.STATUS_OUTDATED,
+    }
+    if wanted not in allowed:
+        return error("Choose verified, needs_expert_review, incorrect, or outdated.")
+    note = str(data.get("note") or row.founder_note or "")[:4000]
+    row.status = wanted
+    row.founder_note = note
+    row.save(update_fields=["status", "founder_note"])
+    return JsonResponse(serialize_audit_result(row, detail=True))
+
+
 @require_GET
 @login_required_json
 def subjects(request):
-    rows = [
-        {
-            "id": s.slug,
-            "name": s.name,
-            "code": s.code,
-            "duration": s.duration,
-            "blurb": s.blurb,
-        }
-        for s in Subject.objects.all()
-    ]
+    verified_by_subject = dict(
+        Question.objects.filter(audit_results__status=AuditResult.STATUS_VERIFIED)
+        .values("subject_id")
+        .annotate(n=Count("id", distinct=True))
+        .values_list("subject_id", "n")
+    )
+    rows = []
+    for s in Subject.objects.all():
+        qcount = s.questions.count()
+        rows.append(
+            {
+                "id": s.slug,
+                "name": s.name,
+                "code": s.code,
+                "duration": s.duration,
+                "blurb": s.blurb,
+                "questionCount": qcount,
+                "verifiedCount": verified_by_subject.get(s.id, 0),
+            }
+        )
     return JsonResponse({"subjects": rows})
 
 
@@ -252,13 +433,9 @@ def serialize_questions(qs):
 @login_required_json
 def reveal_question(request, pk):
     question = get_object_or_404(Question, pk=pk)
-    return JsonResponse(
-        {
-            "answer": question.answer,
-            "explain": question.explain,
-            "studyRef": study_reference(question),
-        }
-    )
+    lesson = explanation_payload(question, request.GET.get("chosen"))
+    lesson["studyRef"] = study_reference(question)
+    return JsonResponse({"answer": question.answer, **lesson})
 
 
 def study_reference(question):
@@ -433,56 +610,104 @@ def tutor_speak(request):
 @login_required_json
 def chapters(request, slug):
     subject = get_object_or_404(Subject, slug=slug)
-    catalog = CHAPTERS_BY_SUBJECT.get(slug, [])
+    catalog = list(CHAPTERS_BY_SUBJECT.get(slug, []))
     if catalog:
+        count_map = dict(
+            subject.questions.values("chapter_slug").annotate(n=Count("id")).values_list("chapter_slug", "n")
+        )
+        verified_map = dict(
+            subject.questions.filter(audit_results__status=AuditResult.STATUS_VERIFIED)
+            .values("chapter_slug")
+            .annotate(n=Count("id", distinct=True))
+            .values_list("chapter_slug", "n")
+        )
+        total = subject.questions.count()
+        total_verified = subject.questions.filter(audit_results__status=AuditResult.STATUS_VERIFIED).distinct().count()
         rows = []
         for item in catalog:
-            count = subject.questions.filter(chapter_slug=item["id"]).count()
+            if item["id"] == "_all":
+                count = total
+                verified = total_verified
+            else:
+                count = count_map.get(item["id"], 0)
+                verified = verified_map.get(item["id"], 0)
             extra = {}
             if slug == "air-regulations" and item["id"] == "rules-air" and count >= 150:
-                extra = {"sets": 5, "setSize": 30, "setDuration": 30}
-            rows.append({**item, "count": count, "duration": max(10, count), **extra})
-        hint = "One paper per chapter. Combined paper is every chapter together."
+                checked = subject.questions.filter(
+                    chapter_slug="rules-air",
+                    source_note__contains="chapter-match",
+                ).count()
+                extra = {
+                    "sets": math.ceil(count / 30),
+                    "setSize": 30,
+                    "setDuration": 30,
+                    "checkedSetSize": checked,
+                }
+            duration = max(10, min(50, count or 10))
+            rows.append(
+                {
+                    **item,
+                    "count": count,
+                    "verifiedCount": verified,
+                    "duration": duration,
+                    **extra,
+                }
+            )
+        hint = (
+            "Practice every chapter here. Each card shows question count and how many "
+            "the audit has marked verified. Unverified questions stay available for practice."
+        )
         if slug == "meteorology":
             hint = (
-                "Original practice mapped to public DGCA Meteorology syllabus headings. "
-                "I.C. Joshi is recommended reading for the same topics. "
-                "These are not Joshi’s questions and not official DGCA papers."
+                "Practice Met chapter by chapter. Counts are original Genz Pilots Q&A "
+                "(not I.C. Joshi, not official DGCA papers). Verified = audit passed."
             )
         elif slug == "air-regulations":
             hint = (
-                "22 chapters matching the R.K. Bali Air Regulations contents list "
-                "(16th ed. headings only). Large original banks per chapter — not copied "
-                "from the book. Combined paper is a 50-question mix."
-            )
-        elif slug == "human-perf":
-            hint = (
-                "Chapters 23–26 from the same contents list (human performance). "
-                "Original practice — not copied from R.K. Bali."
+                "Practice AR chapter by chapter, including human factors as chapters 23 to 26. "
+                "Counts follow R.K. Bali 16th ed. headings only — questions are original, not copied. "
+                "Verified = audit passed. Combined is a 50-question mix."
             )
         elif slug == "air-navigation":
             hint = (
-                "35 chapters matching the R.K. Bali Air Navigation contents list "
-                "(7th ed. 2025 headings only: general nav, instruments, radio nav). "
-                "Original practice — not copied from the book. Sample papers in that book are not reproduced."
+                "Practice Nav chapter by chapter (Bali 7th ed. 2025 headings only). "
+                "Original questions — sample papers from that book are not reproduced. Verified = audit passed."
+            )
+        elif slug == "radio-aids":
+            hint = (
+                "Practice Radio Aids chapter by chapter (public ATPL Radio Navigation headings). "
+                "Original Genz Pilots Q&A — not copied from Oxford. Verified = audit passed."
+            )
+        elif slug == "tech-general":
+            hint = (
+                "Practice this subject here. Question counts are from the live bank. "
+                "Verified = audit passed."
             )
         return JsonResponse(
             {
                 "subject": subject.name,
                 "subjectId": subject.slug,
                 "chapters": rows,
-                "combinedCount": subject.questions.count(),
+                "combinedCount": total,
+                "combinedVerified": total_verified,
                 "combinedDuration": subject.duration,
                 "hint": hint,
             }
         )
+    total = subject.questions.count()
+    total_verified = subject.questions.filter(audit_results__status=AuditResult.STATUS_VERIFIED).distinct().count()
     return JsonResponse(
         {
             "subject": subject.name,
             "subjectId": subject.slug,
             "chapters": [],
-            "combinedCount": subject.questions.count(),
+            "combinedCount": total,
+            "combinedVerified": total_verified,
             "combinedDuration": subject.duration,
+            "hint": (
+                "Practice this subject here. Question counts are from the live bank. "
+                "Verified = audit passed."
+            ),
         }
     )
 
@@ -505,13 +730,19 @@ def paper(request, slug):
     questions = subject.questions.all()
     title = subject.name
     duration = subject.duration
-    if chapter:
+    if chapter and chapter != "_all":
         questions = questions.filter(chapter_slug=chapter)
         match = chapter_meta(subject.slug, chapter)
         title = match["name"] if match else chapter
-        questions = list(questions)
-        if len(questions) > 50:
-            questions = random.sample(questions, 50)
+        questions = list(
+            questions.annotate(
+                match_rank=Case(
+                    When(source_note__contains="chapter-match", then=Value(0)),
+                    default=Value(1),
+                    output_field=IntegerField(),
+                )
+            ).order_by("match_rank", "id")
+        )
         duration = max(20, min(50, len(questions)))
     else:
         pool = list(questions)
@@ -537,25 +768,23 @@ def paper(request, slug):
 def chapter_set(request, chapter, num):
     if chapter != "rules-air":
         return error("Chapter sets are only ready for Rules of the Air.")
-    if num < 1 or num > 5:
-        return error("Choose a set from 1 to 5.")
-    pool = list(
-        Question.objects.filter(subject__slug="air-regulations", chapter_slug=chapter)
-    )
+    base = Question.objects.filter(subject__slug="air-regulations", chapter_slug=chapter)
+    matched = list(base.filter(source_note__contains="chapter-match").order_by("id"))
+    unmatched = list(base.exclude(source_note__contains="chapter-match").order_by("id"))
+    ordered = matched + unmatched
     size = 30
-    if len(pool) < size * 5:
-        return error("Need 150 unique Rules of the Air questions for 5 non-overlapping sets.")
-    rng = random.Random(5200)
-    rng.shuffle(pool)
+    set_count = math.ceil(len(ordered) / size) if ordered else 0
+    if num < 1 or num > set_count:
+        return error("Choose a set from the chapter list.")
     start = (num - 1) * size
-    picked = pool[start : start + size]
+    picked = ordered[start : start + size]
     match = next((c for c in AR_CHAPTERS if c["id"] == chapter), None)
     chapter_name = match["name"] if match else "Rules of the air"
     return JsonResponse(
         {
             "title": f"{chapter_name} · Set {num}",
             "subjectId": f"air-regulations:{chapter}:set-{num}",
-            "duration": size,
+            "duration": len(picked),
             "questions": serialize_questions(picked),
         }
     )
@@ -614,15 +843,16 @@ def attempts(request):
         ok = chosen == question.answer
         if ok:
             score += 1
+        lesson = explanation_payload(question, chosen)
+        lesson["studyRef"] = study_reference(question)
         review.append(
             {
                 "q": question.text,
                 "options": question.options,
                 "answer": question.answer,
                 "chosen": chosen,
-                "explain": question.explain,
-                "studyRef": study_reference(question),
                 "subject": question.subject.name,
+                **lesson,
             }
         )
 

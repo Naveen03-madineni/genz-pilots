@@ -5,6 +5,12 @@ from . import views
 urlpatterns = [
     path("me/", views.me),
     path("studio/", views.studio),
+    path("studio/audit/", views.studio_audit_summary),
+    path("studio/audit/runs/", views.studio_audit_start),
+    path("studio/audit/results/<int:pk>/", views.studio_audit_detail),
+    path("studio/audit/results/", views.studio_audit_results),
+    path("studio/audit/results/<int:pk>/note/", views.studio_audit_note),
+    path("studio/audit/results/<int:pk>/status/", views.studio_audit_set_status),
     path("signup/", views.signup),
     path("login/", views.login_view),
     path("logout/", views.logout_view),

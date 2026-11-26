@@ -92,12 +92,13 @@
       </div>
       <p class="kicker">DGCA exam prep</p>
       <h1 class="hero-title">Genz Pilots</h1>
-      <p class="hero-sub">Clear Air Regulations, Nav, Met, Tech and more with practice tests built for student pilots.</p>
+      <p class="hero-sub">Clear Air Regulations, including human factors, plus Nav, Met and Tech with practice tests built for student pilots.</p>
       <div class="chips" aria-hidden="true">
+        <span class="chip">Regulations</span>
+        <span class="chip">Chapters 1–26</span>
         <span class="chip">Air Nav</span>
         <span class="chip">Met</span>
         <span class="chip">Tech</span>
-        <span class="chip">Regulations</span>
       </div>
       <button class="btn btn-primary" id="goSignup" type="button">Create account</button>
       <button class="btn btn-ghost" id="goLogin" type="button">I already have an account</button>
@@ -152,6 +153,7 @@
       </button>
       <div class="section-title">
         <h2>Practice tests</h2>
+        <p class="section-note">Chapter counts and verified Q&amp;A — tap a subject to practise</p>
       </div>
       <button class="subject featured" id="mixedTest" type="button">
         <span class="badge">10</span>
@@ -171,7 +173,7 @@
       </div>
       <p class="kicker" id="chaptersKicker">Air Regulations</p>
       <h2 class="hero-title" style="font-size:28px">Chapter practice</h2>
-      <p class="hero-sub" id="chaptersHint">One paper per chapter. Combined paper is every chapter together.</p>
+      <p class="hero-sub" id="chaptersHint">Practice every chapter here. Each card shows question count and verified count.</p>
       <div id="chapterList"></div>
     </section>
 
@@ -201,35 +203,51 @@
       <div class="quiz-top">
         <button class="btn btn-ghost back-link" id="quizHomeTop" type="button">Home</button>
         <div class="quiz-top-actions">
-          <button class="btn btn-ghost back-link" id="quizVoiceToggle" type="button">Voice on</button>
-          <button class="btn btn-ghost back-link" id="quizListen" type="button">Listen</button>
           <span id="quizClock">20:00</span>
         </div>
       </div>
-      <label class="voice-lang-wrap">
-        Voice language
-        <select id="quizVoiceLang">
-          <option value="en">English</option>
-          <option value="hi">Hindi tutor — हिन्दी</option>
-          <option value="te">Telugu tutor — తెలుగు</option>
-          <option value="ta">Tamil tutor — தமிழ்</option>
-          <option value="kn">Kannada tutor — ಕನ್ನಡ</option>
-          <option value="ml">Malayalam tutor — മലയാളം</option>
-        </select>
-      </label>
       <div class="progress-row">
         <span id="quizSubject">Air Regulations</span>
       </div>
       <div class="bar"><span id="quizBar"></span></div>
       <p class="q-text" id="quizQuestion"></p>
+      <div class="lesson-card hidden" id="quizLesson">
+        <p class="lesson-kicker" id="lessonHeadline">Explanation video</p>
+        <div class="lesson-video">
+          <div class="video-stage has-concept" id="lessonStage">
+            <span class="video-badge live">VIDEO</span>
+            <canvas id="conceptCanvas" class="concept-canvas" aria-label="Explanation video"></canvas>
+            <p class="video-caption" id="lessonVideoCaption">Explanation plays here</p>
+            <div class="video-bar"><span id="lessonBar"></span></div>
+          </div>
+          <p class="image-cap" id="lessonImageCap">This video is the explanation.</p>
+          <button class="btn btn-primary" id="lessonPlay" type="button">Play explanation video</button>
+        </div>
+        <div class="answer-explain">
+          <div class="ans-block yours" id="lessonYourWrap">
+            <span class="ans-label">Your answer</span>
+            <p id="lessonYourAns"></p>
+            <p class="why-wrong hidden" id="lessonWhyWrong"></p>
+          </div>
+          <div class="ans-block right">
+            <span class="ans-label">Correct answer</span>
+            <p id="lessonCorrectAns"></p>
+            <p class="why-correct" id="lessonWhyCorrect"></p>
+          </div>
+        </div>
+        <p class="study-ref hidden" id="quizStudyRef"></p>
+        <div class="topic-video hidden" id="lessonYoutubeWrap">
+          <p class="explain">Extra public topic clip</p>
+          <iframe id="lessonYoutube" title="Topic video" allowfullscreen loading="lazy"></iframe>
+        </div>
+      </div>
       <div id="quizOptions"></div>
-      <p class="explain quiz-explain hidden" id="quizExplain"></p>
-      <p class="study-ref hidden" id="quizStudyRef"></p>
       <nav class="quiz-menu" aria-label="Quiz menu">
         <button class="btn btn-ghost" id="quizPrev" type="button">Previous</button>
         <button class="btn btn-ghost" id="quizHome" type="button">Home</button>
         <button class="btn btn-primary" id="quizNext" type="button">Next</button>
         <button class="btn btn-ghost" id="quizViewAnswer" type="button">View answer</button>
+        <button class="btn btn-primary hidden" id="quizExplainBtn" type="button" hidden style="display:none">Explain</button>
       </nav>
     </section>
 
@@ -267,6 +285,25 @@
       <h2 class="hero-title" style="font-size:28px">Studio</h2>
       <p class="hero-sub" id="studioHint">This is the owner view. Students do not see this page.</p>
       <div class="stats" id="studioStats"></div>
+      <div class="section-title"><h2>AI question verification</h2></div>
+      <p class="hero-sub" id="auditHint">AI solves each MCQ independently. It never changes stored questions. You only review exceptions.</p>
+      <div class="stats" id="auditStats"></div>
+      <p class="explain" id="auditMeta"></p>
+      <label class="audit-label" for="auditSubject">Subject</label>
+      <select id="auditSubject" class="audit-select">
+        <option value="">All subjects</option>
+      </select>
+      <div class="audit-filters" id="auditFilters">
+        <button class="btn btn-ghost on" type="button" data-audit-status="">Queue</button>
+        <button class="btn btn-ghost" type="button" data-audit-status="incorrect">Incorrect</button>
+        <button class="btn btn-ghost" type="button" data-audit-status="needs_expert_review">Expert</button>
+        <button class="btn btn-ghost" type="button" data-audit-status="duplicate">Duplicates</button>
+        <button class="btn btn-ghost" type="button" data-audit-status="verified">Verified</button>
+      </div>
+      <button class="btn btn-primary" id="auditRunBtn" type="button">Verify next 3 with AI</button>
+      <button class="btn btn-ghost" id="auditDupBtn" type="button">Find duplicates only</button>
+      <div id="auditList"></div>
+      <div class="card audit-detail hidden" id="auditDetail"></div>
       <div class="section-title"><h2>Question bank</h2></div>
       <div id="studioSubjects"></div>
       <div class="section-title"><h2>Students</h2></div>
@@ -309,7 +346,8 @@
     </button>
   </nav>
 
-  <script src="js/questions.js"></script>
-  <script src="js/app.js"></script>
+  <script src="js/questions.js?v=53"></script>
+  <script src="js/concept-videos.js?v=49"></script>
+  <script src="js/app.js?v=49"></script>
 </body>
 </html>

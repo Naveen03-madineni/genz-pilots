@@ -6,9 +6,20 @@ from django.core.management.base import BaseCommand
 from exams.models import Question, Subject
 from exams.met_question_data import MET_CHAPTERS
 from exams.bali_nav_chapters import nav_chapter
-from exams.question_data import AR_CHAPTERS, AR_SLUG_REMAP, HF_CHAPTERS, NAV_CHAPTERS, QUESTIONS, SUBJECTS, ar_chapter, hf_chapter
+from exams.question_data import (
+    AR_CHAPTERS,
+    AR_SLUG_REMAP,
+    NAV_CHAPTERS,
+    QUESTIONS,
+    RAI_CHAPTERS,
+    SUBJECTS,
+    ar_chapter,
+)
 
-CHAPTER_TITLES = {c["id"]: c["name"] for c in AR_CHAPTERS + MET_CHAPTERS + HF_CHAPTERS + NAV_CHAPTERS}
+CHAPTER_TITLES = {
+    c["id"]: c["name"]
+    for c in AR_CHAPTERS + MET_CHAPTERS + NAV_CHAPTERS + RAI_CHAPTERS
+}
 
 
 class Command(BaseCommand):
@@ -48,8 +59,6 @@ class Command(BaseCommand):
                     chapter_slug, chapter_title = ar_chapter(q["q"])
                 if item["slug"] == "air-regulations":
                     chapter_slug = AR_SLUG_REMAP.get(chapter_slug, chapter_slug)
-                if item["slug"] == "human-perf" and not chapter_slug:
-                    chapter_slug, chapter_title = hf_chapter(q["q"])
                 if item["slug"] == "air-navigation" and not chapter_slug:
                     chapter_slug = nav_chapter(q["q"])
                 if chapter_slug:

@@ -1,0 +1,610 @@
+count 203
+matched 203
+Q: VFR flights generally remain clear of cloud by at least:
+A: 1000 ft vertically
+
+Q: These rules apply to:
+A: All aircraft flying over Indian territory, and aircraft bearing Indian nationality and registration marks wherever they are, so far as that does not conflict with the rules of the State overflown
+
+Q: PAN PAN is used for:
+A: Urgency (no immediate grave danger)
+
+Q: A transponder code 7700 means:
+A: Emergency
+
+Q: Transponder 7600 indicates:
+A: Radio communication failure
+
+Q: Special VFR is typically used when:
+A: VMC cannot be maintained in a control zone but ATC permits a special VFR clearance
+
+Q: A flight plan should be filed for:
+A: IFR flights and other flights as required by ATS / local rules
+
+Q: The semi-circular rule for IFR (magnetic track 000–179°) commonly uses:
+A: Odd flight levels
+
+Q: When two aircraft are approaching head-on, each shall alter its heading to the:
+A: Right
+
+Q: When two aircraft are converging at about the same level, the one that has the other on its right shall:
+A: Give way
+
+Q: An overtaking aircraft shall pass the one being overtaken on the:
+A: Right
+
+Q: An aircraft in flight or on the ground shall give way to aircraft that are:
+A: Landing or on final approach to land
+
+Q: When two aircraft are approaching to land, the one that is at the higher level shall:
+A: Give way to the lower aircraft (but not cut in front or overtake by descending)
+
+Q: Among these, which generally has right of way over a power-driven aeroplane?
+A: A glider
+
+Q: An aircraft in distress has:
+A: Priority over other aircraft
+
+Q: Except for take-off or landing (or as permitted), flight over a congested area shall not be below:
+A: 1000 ft above the highest obstacle within a 600 m radius
+
+Q: Over other than congested areas, the usual minimum height (except take-off/landing or as permitted) is:
+A: 500 ft above the surface or obstacle, as applicable
+
+Q: A steady green light from the aerodrome control tower to an aircraft in flight means:
+A: Cleared to land
+
+Q: A series of red flashes from the tower to an aircraft in flight means:
+A: Aerodrome unsafe, do not land
+
+Q: A steady red light from the tower to an aircraft on the ground means:
+A: Stop
+
+Q: A flashing white light from the tower to an aircraft in flight typically means:
+A: Land at this aerodrome and proceed to the apron
+
+Q: Anti-collision lights on an aircraft are displayed:
+A: By day and night whenever the aircraft is in operation, unless they adversely dazzle
+
+Q: Navigation lights are required from sunset to sunrise (and as prescribed). Port is:
+A: Red on the left wing, green on the right, white aft
+
+Q: The pilot-in-command has final authority as to:
+A: The disposition of the aircraft while in command
+
+Q: Nothing may be dropped or sprayed from an aircraft in flight except:
+A: Under Rule 96 of the Aircraft Rules, 1937, and as indicated by the relevant information, advice or clearance from ATS
+
+Q: Except in an emergency, a person shall not descend by parachute from an aircraft, and an article shall not be dropped, unless:
+A: It is done under a general or special order of the Central Government
+
+Q: Aerobatics are not flown within 2 NM of the aerodrome perimeter unless the height is greater than:
+A: 1 800 m (6 000 ft)
+
+Q: Although civil formation flying is not permitted in India, the Annex 2 text printed in this chapter limits each aircraft to:
+A: 1 km (0.5 NM) laterally and longitudinally, and 30 m (100 ft) vertically, from the leader
+
+Q: The aircraft that has the right of way keeps its heading and speed. The aircraft that must give way does not pass over, under or in front of the other unless:
+A: It passes well clear and takes account of wake turbulence
+
+Q: Civil formation flying in India, as stated in this chapter, is:
+A: Not permitted
+
+Q: Simulated instrument flight in a VFR aircraft generally requires:
+A: A safety pilot who can see and take control
+
+Q: Dropping objects from an aircraft is:
+A: Forbidden except as specifically permitted (and without endangering persons or property)
+
+Q: An aircraft taxiing on the manoeuvring area shall give way to aircraft that are:
+A: Taking off or about to take off, and landing or about to land
+
+Q: The international aeronautical emergency frequency is:
+A: 121.5 MHz
+
+Q: When two or more heavier-than-air aircraft are approaching to land, the higher one gives way to the lower one, but the lower one shall not:
+A: Cut in front of an aircraft on final approach, or overtake it
+
+Q: VFR flight shall not be conducted unless the aircraft can remain in Visual Meteorological Conditions and the pilot can:
+A: See and avoid other aircraft and obstacles
+
+Q: A marshaller with arms a little aside, palms facing backward, repeatedly moved upward-backward from shoulder height, means:
+A: Move ahead
+
+Q: Time used in ATS flight plans and ATC is normally:
+A: UTC (Co-ordinated Universal Time)
+
+Q: The Rules of the Air apply to an aircraft:
+A: In flight and on the movement area of an aerodrome, as set out in Annex 2 / national law
+
+Q: Before beginning a flight the commander shall become familiar with:
+A: All available information appropriate to the intended operation (weather, fuel, ATS, aerodromes)
+
+Q: An aircraft shall not be operated in a negligent or reckless manner so as to:
+A: Endanger life or property
+
+Q: Acrobatic flight over a congested area of a city or over an open-air assembly of persons is:
+A: Not permitted (except as specifically authorised)
+
+Q: A flight plan is submitted before:
+A: Any flight or part of it that will receive air traffic control service, any IFR flight in advisory airspace, and any flight across an international border
+
+Q: An aircraft shall not be flown so close to another as to create a:
+A: Collision hazard
+
+Q: Where an RNP, RVSM, RCP or RSP specification is prescribed for the route or area, the operator, before departure, ensures that:
+A: The aircraft has the appropriate approval and the conditions of that approval will be met
+
+Q: A flight plan shall be amended or a new delay sent if departure is delayed by:
+A: 15 minutes or more from the previously filed departure time
+
+Q: A report of arrival is made, for a flight whose plan covered the flight to the destination:
+A: In person, by radiotelephony or by data link, as soon as possible after landing, to the ATS unit at the arrival aerodrome
+
+Q: A controlled flight shall maintain a listening watch on the appropriate ATC frequency and shall:
+A: Acknowledge and comply with ATC clearances, or advise if unable
+
+Q: Except when necessary for take-off or landing, an IFR flight shall not be flown below the minimum flight altitude, or if none is published, not below:
+A: 2000 ft above the highest obstacle within 8 km in mountainous areas, and 1000 ft elsewhere (typical Annex 2 figures)
+
+Q: To change from IFR to VFR the pilot shall:
+A: Cancel the IFR flight plan / advise ATS when able to continue in VMC under VFR
+
+Q: A series of green flashes from the tower to an aircraft in flight means:
+A: Return for landing (come back to the aerodrome)
+
+Q: A flashing green light from the tower to an aircraft on the ground means:
+A: Cleared to taxi
+
+Q: A flashing red light from the tower to an aircraft on the ground means:
+A: Taxi clear of the landing area / runway
+
+Q: A red pyrotechnic from the tower, notwithstanding any previous signal, means the aircraft:
+A: Must not land for the moment
+
+Q: The radiotelephony distress message is spoken as MAYDAY. The equivalent Morse / visual distress group is:
+A: SOS (··· ––– ···)
+
+Q: If an aircraft is flying in, or about to enter, a restricted / prohibited / danger area without clearance, a series of projectiles bursting into red and green lights or stars means:
+A: You are about to enter a restricted, prohibited or danger area — leave / do not enter
+
+Q: A typical VMC visibility at and above 10 000 ft AMSL (or FL100, as published) is:
+A: 8 km
+
+Q: VFR flight at night is:
+A: Allowed only if the State / AIP permits it and the prescribed conditions are met
+
+Q: An IFR flight in controlled airspace shall, except as otherwise instructed, fly at a:
+A: Cruising level authorised by ATC, selected from the table of cruising levels as applicable
+
+Q: When data-link communications use a time, that time shall be accurate to within:
+A: 1 second of UTC
+
+Q: A time check for a controlled flight is obtained:
+A: From ATS, before operating as a controlled flight and when needed in flight; times are UTC
+
+Q: Unless otherwise authorised, a VFR flight shall not take off or land at an aerodrome in a control zone, or enter the ATZ/CTR circuit, when the ceiling is less than:
+A: 1500 ft (typical) or visibility less than 5 km, unless special VFR is granted
+
+Q: Crew members shall not perform duties while under the influence of psychoactive substances that:
+A: Might impair human performance
+
+Q: Unless authorised by ATS, a VFR flight shall not be flown:
+A: Above FL 150, at transonic or supersonic speed, or more than 100 NM seaward from the shoreline in controlled airspace
+
+Q: VFR flights are not permitted in:
+A: Class A
+
+Q: When two aircraft are approaching head-on on the manoeuvring area, each shall:
+A: Stop or where practicable alter to the right so as to keep well clear
+
+Q: A power-driven aircraft shall give way to an aircraft that is seen to be:
+A: Towing another aircraft or object (and also to balloons, gliders and airships)
+
+Q: A balloon generally has right of way over:
+A: Gliders, airships and power-driven aircraft
+
+Q: A controlled flight that is off track shall:
+A: Adjust heading at once so as to regain track as soon as practicable
+
+Q: If the Mach number or true airspeed at cruising level differs from the flight plan by Mach 0.02 or more, or by 19 km/h (10 kt) or more:
+A: The ATS unit is informed
+
+Q: Other lights shall not be displayed if they are likely to be mistaken for:
+A: The aircraft’s navigation lights
+
+Q: A steady green light from the tower to an aircraft on the ground means:
+A: Cleared to take off
+
+Q: A series of white flashes from the tower to an aircraft on the ground means:
+A: Return to the starting point on the aerodrome
+
+Q: The urgency signal (no immediate grave danger) by radiotelephony is PAN PAN. In Morse it is:
+A: XXX
+
+Q: A flight plan for an intended flight is submitted:
+A: At least 3 hours before EOBT, and not earlier than 120 hours before EOBT
+
+Q: When a flight plan has already been filed, a proposed departure delay must be notified if it is:
+A: 15 minutes or more
+
+Q: An IFR flight outside controlled airspace shall, when practicable:
+A: Maintain a listening watch on the appropriate ATS frequency and report position as required
+
+Q: Under the ICAO semi-circular table, an IFR flight on magnetic track 270° would normally cruise at:
+A: An even flight level (e.g. FL 180 or FL 200)
+
+Q: A VFR cruising level is typically:
+A: The IFR semicircular level plus 500 ft (e.g. FL 175 / 185 as published)
+
+Q: After a communication failure in instrument conditions, where radar is not used for control, the last assigned speed and level, or the minimum flight altitude if higher, are maintained for:
+A: 20 minutes after the aircraft fails to report over a compulsory reporting point, and then the filed flight plan is followed
+
+Q: SELCAL or a similar automatic device:
+A: Satisfies the requirement to maintain an air-ground voice communication watch
+
+Q: Unless otherwise instructed, an intercepted aircraft should squawk:
+A: 7700
+
+Q: The PIC of a controlled flight shall, if the aircraft deviates from a clearance:
+A: Notify ATC as soon as possible and obtain an amended clearance if needed
+
+Q: VFR flights are operated from 20 minutes before sunrise until 20 minutes after sunset, except:
+A: Local flights exempted by ATC, and flying-club training flights cleared by ATC
+
+Q: Below 10 000 ft AMSL, a common VMC flight visibility (away from the ‘clear of cloud’ band) is:
+A: 5 km
+
+Q: A VFR flight in level cruise above 900 m (3 000 ft) from the ground or water uses:
+A: A cruising level from the table appropriate to the track, unless ATC or the ATS authority indicates otherwise
+
+Q: If two-way radio fails in VMC, a common first action is to:
+A: Continue in VMC, land at a suitable aerodrome, and report arrival by the quickest means
+
+Q: To change from VFR to IFR, the pilot:
+A: Passes the changes to the current flight plan if one was filed, and, when required, files a plan and obtains a clearance before proceeding IFR in controlled airspace
+
+Q: An aircraft is overtaking when it approaches from the rear within less than:
+A: 70° of the aircraft’s plane of symmetry
+
+Q: Special VFR is authorised only by pilots who hold:
+A: An instrument rating, an Assistant Flight Instructor rating, or a Flight Instructor rating
+
+Q: Where no minimum flight altitude is published, an IFR flight over high or mountainous terrain is flown at least:
+A: 600 m (2 000 ft) above the highest obstacle within 8 km of the estimated position
+
+Q: A lighted stop bar at a taxi-holding position means the aircraft shall:
+A: Stop and not cross until the stop bar is switched off (or ATC specifically clears you by another method)
+
+Q: An IFR flight cruising outside controlled airspace uses the table of cruising levels, except:
+A: When the ATS authority specifies otherwise for flight at or below 900 m (3 000 ft) above mean sea level
+
+Q: In this chapter, night is the period:
+A: From half an hour after sunset to half an hour before sunrise
+
+Q: A steady red light from the tower to an aircraft in flight means:
+A: Give way to other aircraft and continue circling
+
+Q: A marshaller crossing the arms above the head (or repeatedly crossing them) typically means:
+A: Stop
+
+Q: If anti-collision lights would dazzle the crew or people on the ground, the pilot:
+A: May switch them off or reduce intensity
+
+Q: Simulated instrument flight also requires, besides a safety pilot:
+A: Fully functioning dual controls (or a second control station as prescribed)
+
+Q: A series of projectiles fired at intervals of 10 seconds, each bursting into red and green lights or stars, means:
+A: The aircraft is in, or about to enter, a restricted, prohibited or danger area without authority, and must take the remedial action required
+
+Q: The PIC has final authority while in command. If a rule and a safety need conflict in an emergency, the PIC:
+A: May depart from the rule to the extent required for safety
+
+Q: An interceptor rocking its wings from a position slightly ahead and usually to the left means:
+A: You have been intercepted — follow me
+
+Q: If the interceptor breaks away with a climbing turn of 90° or more, it typically means:
+A: You may proceed (interception completed)
+
+Q: The radiotelegraphy urgency signal is the group XXX. On the radio the spoken words are:
+A: PAN PAN
+
+Q: IFR means the flight is conducted in accordance with:
+A: Instrument flight rules
+
+Q: Except for a local flight inside 5 NM of the aerodrome reference point and up to 1 000 ft AGL, an aircraft operating in an ADIZ:
+A: Obtains air defence clearance before take-off, through the ATC unit concerned
+
+Q: For a non-scheduled domestic flight, air defence clearance is valid from:
+A: 15 minutes before EOBT until 3 hours after EOBT
+
+Q: If a radio instruction conflicts with a visual signal from the intercepting aircraft, the intercepted aircraft:
+A: Continues to follow the visual signal and asks at once for the conflict to be clarified
+
+Q: Unless otherwise prescribed, time in ATS messages is given to the nearest:
+A: Minute of UTC
+
+Q: A clearance to fly in controlled airspace does not relieve the PIC of:
+A: Responsibility to avoid collision and to comply with the Rules of the Air
+
+Q: If a controlled flight cannot comply with a clearance, the PIC shall:
+A: Advise ATC and obtain an amended clearance
+
+Q: Weather deviation from a cleared route should be:
+A: Requested / reported so ATC can issue a new clearance
+
+Q: An IFR flight on magnetic track 090° (standard ICAO table) normally uses:
+A: Odd flight levels
+
+Q: In RVSM airspace the normal vertical separation between IFR aircraft is:
+A: 2000 ft in the same direction and 1000 ft in the reciprocal direction, from FL290 to FL410
+
+Q: A special VFR clearance, where the State allows it, is issued:
+A: In a control zone when weather is below normal VFR minima
+
+Q: VFR flights shall not take off or land at a CTR aerodrome when ground visibility is less than 5 km unless:
+A: A special VFR clearance is obtained (if permitted)
+
+Q: Horizontal distance from cloud in the standard VMC table (most classes above the low-level band) is:
+A: 1500 m
+
+Q: Low-level Class F or G (at or below 3000 ft AMSL / 1000 ft AGL, as published) VMC may be:
+A: Clear of cloud and in sight of the surface, with the published visibility
+
+Q: The international UHF emergency frequency (military guard) is:
+A: 243.0 MHz
+
+Q: If radio fails in IMC on an IFR flight, a typical procedure is to:
+A: Squawk 7600 and continue in accordance with the last clearance / published radio-fail procedure
+
+Q: An airship shall give way to:
+A: Gliders and balloons
+
+Q: When an aircraft is towing another, the combination is treated as:
+A: A less manoeuvrable flight; other power-driven aircraft give way
+
+Q: A glider shall give way to:
+A: Balloons
+
+Q: Civil aircraft flown in formation in India are:
+A: Not permitted
+
+Q: Dropping or spraying from an aircraft is allowed only when:
+A: It is authorised and does not endanger persons or property
+
+Q: The intercepted aircraft shows that it cannot comply by:
+A: Switching all available lights on and off regularly, in a way that is distinct from flashing lights
+
+Q: By day, an aircraft acknowledges a tower light signal:
+A: By rocking the wings, and that acknowledgement is not expected on base or final
+
+Q: A remotely piloted aircraft (RPAS) in international airspace generally needs:
+A: Authorisation and compliance with the Rules of the Air like other aircraft
+
+Q: Aerodrome traffic means all traffic on the manoeuvring area and:
+A: Aircraft flying in the vicinity of the aerodrome
+
+Q: Unless signals or ATC say otherwise, an aeroplane joining the circuit should:
+A: Conform with the traffic pattern in use
+
+Q: A right-hand circuit is flown when:
+A: It is prescribed or instructed for that aerodrome / runway
+
+Q: An aircraft taxiing shall stop and hold at all lighted stop bars, and at holding points:
+A: Unless a clearance to cross / enter has been received
+
+Q: A horizontal red square with yellow diagonals in the signal area means:
+A: Landings are prohibited, and the prohibition is likely to last
+
+Q: A change from VFR to IFR is made by:
+A: Filing / requesting IFR and obtaining a clearance when required
+
+Q: Below FL290, the same-direction gap between IFR cruising levels is 2 000 ft and the reciprocal gap is 1 000 ft. The gap between an IFR level and a VFR level is:
+A: 500 ft
+
+Q: If you see a navigation light that is not moving relative to you, there is a risk of collision. A green light means:
+A: You have the right of way
+
+Q: An aircraft subject to unlawful interference that cannot follow the assigned track or level, and cannot make radio contact, should when possible:
+A: Broadcast a warning, and fly at a level offset from the normal IFR cruising level
+
+Q: A signalman stands, for a fixed-wing aircraft:
+A: On the left side, where the pilot can best see the signalman
+
+Q: Aircraft on or in the vicinity of an aerodrome shall:
+A: Observe other aerodrome traffic for collision avoidance
+
+Q: A flashing green light to an aircraft in flight means:
+A: Return for landing
+
+Q: The distress signal may also be a series of:
+A: Red pyrotechnic lights, or SOS by any means
+
+Q: Engines are numbered, for the signalman facing the aircraft:
+A: From the signalman's right to left, so number 1 is the port outer engine
+
+Q: Before operating as a controlled flight you shall obtain a time check and also:
+A: An ATC clearance when one is required
+
+Q: Position reports on a controlled flight are made:
+A: At designated points / as requested by ATC, unless radar identification makes them unnecessary
+
+Q: Anti-collision lights fitted to an aircraft in flight are displayed:
+A: By day as well as in the sunset-to-sunrise period, unless they dazzle the crew or an outside observer
+
+Q: At and below 900 m (3 000 ft) AMSL, or 300 m (1 000 ft) above the terrain, whichever is higher, Classes A to E in the VMC table require:
+A: 5 km flight visibility, 1 500 m horizontally from cloud and 300 m (1 000 ft) vertically
+
+Q: Night lighting of an aircraft in flight is required from sunset to sunrise or:
+A: Any other period prescribed by the authority
+
+Q: An aircraft on the movement area at night shall display:
+A: Lights that show its presence and, when taxiing, its path, as prescribed
+
+Q: Acrobatic flight in controlled airspace is:
+A: Not permitted unless authorised by the competent authority / ATC as required
+
+Q: The intercepting aircraft circling the aerodrome, lowering gear and overflying the runway means:
+A: Land at this aerodrome
+
+Q: A VFR flight in Class G airspace near the surface (where the AIP allows) must typically remain:
+A: Clear of cloud and in sight of the surface, with the published vis minimum
+
+Q: The minimum height over a congested area for an aeroplane, unless taking off or landing, is generally:
+A: 1000 ft above the highest obstacle within a 600 m radius, or as the Rules state
+
+Q: A VFR flight operated as a controlled flight, which finds it cannot stay in VMC on the current plan, first:
+A: Requests an amended clearance to continue in VMC to the destination or an alternate, or to leave the airspace that needs a clearance
+
+Q: Civil formation flying in India is:
+A: Not permitted
+
+Q: Simulated instrument flight in a single-pilot aeroplane requires:
+A: A safety pilot who can see ahead and around, as the Rules require
+
+Q: When two aircraft are approaching head-on and there is a risk of collision, each should:
+A: Alter heading to the right
+
+Q: An aircraft being overtaken has:
+A: Right of way; the overtaking aircraft keeps out of the way, normally on the right
+
+Q: An interceptor that rocks its wings and then makes a slow level turn, normally to the left, onto the desired heading means:
+A: You have been intercepted; follow
+
+Q: When aircraft of different categories converge, the right-of-way order gives priority to:
+A: A balloon over a glider, an airship and a power-driven heavier-than-air aircraft
+
+Q: Navigation lights on an aircraft in flight show:
+A: A red light on the left, a green light on the right, and a white light to the rear
+
+Q: Aerobatic flight is permitted:
+A: Only under conditions the authority prescribes, and as indicated by the relevant information, advice or ATS clearance
+
+Q: Dropping or spraying anything from an aircraft in flight is:
+A: Forbidden except under conditions the authority prescribes and as indicated by the relevant information, advice or ATS clearance
+
+Q: A formation flight in controlled airspace:
+A: Not permitted for civil aircraft in India. The 0.5 NM and 100 ft figures are only the Annex 2 text printed after that prohibition
+
+Q: Simulated instrument flight requires:
+A: Fully functioning dual controls, and a qualified safety pilot at the other controls with an adequate view forward and to each side, or a competent observer who can communicate with that safety pilot
+
+Q: Away from congested areas, and except when necessary for take-off or landing or when the authority permits, a VFR flight is not flown lower than about:
+A: 150 m (500 ft) above the ground or water
+
+Q: Position reports on a controlled flight are made:
+A: As soon as possible after passing each designated compulsory reporting point, unless the ATS unit has exempted the flight
+
+Q: In the semicircular cruising-level system used where levels are in feet and tracks are magnetic, below the special higher table, an easterly IFR track (000 to 179) uses:
+A: Odd thousands of feet, while VFR on that track uses those levels plus 500 ft
+
+Q: A marshaller who draws a hand, palm down, across the throat is telling you to:
+A: Cut engines
+
+Q: Flying-club aircraft that will go beyond the immediate vicinity of an aerodrome where no ATC is operating may obtain air defence clearance from:
+A: The nearest IAF ATC unit, which then advises the FIC
+
+Q: A special VFR flight is:
+A: A VFR flight cleared by ATC to operate inside a control zone in weather below VMC
+
+Q: Where the usual special VFR minima are applied, the flight:
+A: May be authorised when the ground visibility is not less than 1 500 m; performance Class I and II helicopters may be authorised at not less than 1 000 m
+
+Q: An IFR flight that is currently in VMC:
+A: Remains an IFR flight and still complies with the IFR clearance; being able to see does not cancel IFR
+
+Q: To leave IFR and continue under the visual flight rules you:
+A: Say "cancel IFR", get that cancellation acknowledged, and then maintain VMC as a VFR flight
+
+Q: The pilot-in-command is responsible for operating the aircraft under the rules of the air:
+A: Whether or not that pilot is manipulating the controls, and may depart from the rules only when absolutely necessary for safety
+
+Q: Before a flight away from the vicinity of an aerodrome, and before every IFR flight, pre-flight action includes:
+A: A careful study of current weather reports and forecasts, fuel requirements, and an alternative if the flight cannot be completed as planned
+
+Q: An aircraft shall not be flown over a congested city, town, settlement or open-air assembly, except for take-off or landing or with Director General permission, unless:
+A: The height allows an emergency landing without undue hazard to persons or property on the surface
+
+Q: Towing of one aircraft by another aircraft, in the Indian rule in this chapter, is:
+A: Not permitted
+
+Q: Aerobatics must be finished at not less than 600 metres above the ground, and they are not to be flown:
+A: Over a city, town, village or populous area, or within 2 NM of an aerodrome perimeter unless higher than 1 800 metres (6 000 ft)
+
+Q: Civil aircraft flown in formation in India are:
+A: Not permitted
+
+Q: When two aircraft approach head-on and there is danger of collision:
+A: Each alters heading to the right
+
+Q: When two aircraft converge at about the same level, the one that gives way is normally:
+A: The aircraft that has the other on its right
+
+Q: An overtaking aircraft approaches from the rear on a line forming an angle of less than 70 degrees. It keeps out of the way by:
+A: Altering heading to the right, and it remains the overtaking aircraft until it is entirely past and clear
+
+Q: An aircraft taxiing on the manoeuvring area gives way to an aircraft taking off, and at a lit stop bar it:
+A: Stops and holds, and continues only when the lights are switched off
+
+Q: From sunset to sunrise, or in any other period the Director General prescribes, an aircraft in flight displays:
+A: Anti-collision lights and navigation lights
+
+Q: Simulated instrument flight is allowed only when:
+A: Fully functioning dual controls are installed and a qualified pilot occupies a control seat as safety pilot
+
+Q: On or near an aerodrome, unless instructed otherwise, turns when approaching to land and after take-off are made:
+A: To the left, and take-off and landing are made into wind unless safety, the runway or ATC makes another direction preferable
+
+Q: A flight plan for an intended flight is submitted at least 3 hours before EOBT, and not earlier than:
+A: 120 hours before EOBT
+
+Q: If the fuel endurance or the total number of persons on board, as given before departure, is wrong at the time of departure, that is:
+A: A significant change to the flight plan and must be reported
+
+Q: Co-ordinated Universal Time is used in hours and minutes of the 24-hour day. Air traffic services clocks are kept within:
+A: Plus or minus 30 seconds of UTC
+
+Q: A controlled flight that deviates from track must:
+A: Adjust heading forthwith to regain track as soon as practicable
+
+Q: A VFR flight operated as a controlled flight, which cannot stay in VMC on its clearance, and which is inside a control zone, may:
+A: Request authorisation to operate as a special VFR flight
+
+Q: After a communication failure in IMC, in airspace where radar is used for control, the last assigned speed and level are maintained for:
+A: 7 minutes, counted from the later of reaching that level, setting transponder code 7600, or failing to report over a compulsory point
+
+Q: Without an ATC clearance, a VFR flight shall not take off or land at an aerodrome inside a control zone, or enter the traffic zone or pattern, when:
+A: The ceiling is less than 450 m (1 500 ft), or the ground visibility is less than 5 km
+
+Q: Except for take-off, landing, or permission from the Director General, a VFR flight over a congested area is not flown below:
+A: 300 m (1 000 ft) above the highest obstacle within a radius of 600 m from the aircraft
+
+Q: Special VFR may be authorised to enter a control zone for landing, to depart, to cross, or to operate locally, when the ground visibility is not less than:
+A: 1 500 metres
+
+Q: An aircraft changes from IFR to VFR, when a flight plan was submitted, by:
+A: Telling the ATS unit specifically that the IFR flight is cancelled, and passing the changes to the current flight plan
+
+Q: In this chapter, a flight by night is a flight performed between:
+A: Half an hour after sunset and half an hour before sunrise
+
+Q: At and above 3 050 m (10 000 ft) AMSL, the VMC flight visibility in the table is:
+A: 8 km, and the aircraft stays 1 500 m horizontally and 300 m (1 000 ft) vertically from cloud
+
+Q: Below 10 000 ft AMSL, but above 900 m (3 000 ft) AMSL or 300 m (1 000 ft) above the terrain, whichever is higher, VMC flight visibility is:
+A: 5 km, with 1 500 m horizontal and 300 m (1 000 ft) vertical distance from cloud
+
+Q: At and below 900 m (3 000 ft) AMSL, or 300 m (1 000 ft) above the terrain, whichever is higher, classes F and G require the aircraft to be:
+A: Clear of cloud and with the surface in sight, with a flight visibility of 5 km
+
+Q: For airspace F and G in India, in the band at and below 900 m (3 000 ft) AMSL or 300 m (1 000 ft) above the terrain, whichever is higher:
+A: Flight visibility may be reduced to not less than 3 000 m, and helicopters may be permitted down to 1 000 m flight visibility
+
+Q: Below FL290, an IFR flight on a magnetic track of 000 to 179 degrees uses:
+A: An odd cruising level, and a VFR flight on that track uses an odd level plus 500 ft
+
+Q: In RVSM airspace from FL290 to FL410, VFR cruising levels are:
+A: Not available
+
+Q: The radiotelephony distress signal in this chapter is the spoken word MAYDAY. It means:
+A: Grave and imminent danger threatens, and immediate assistance is requested

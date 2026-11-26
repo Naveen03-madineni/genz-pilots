@@ -1,0 +1,1065 @@
+===== 1 Definitions (10) =====
+
+1. A displaced landing threshold changes which declared distance?
+   A) It lengthens TORA by the same amount
+   B) It shortens LDA, because touchdown is not allowed before the displaced threshold  <-- old answer
+   C) It converts the RESA into a stopway
+   D) It removes the need for a clearway
+
+2. A helicopter differs from a gyroplane because the helicopter:
+   A) Is a lighter-than-air aircraft
+   B) Has fixed wings and a small rotor used only for steering
+   C) Is supported mainly by the reactions of the air on one or more power-driven rotors on substantially vertical axes  <-- old answer
+   D) Cannot hover, so it must keep forward speed
+
+3. The operator of an aircraft is:
+   A) Always the State of Registry
+   B) The person, organisation or enterprise engaged in, or offering to engage in, an aircraft operation  <-- old answer
+   C) Only the pilot flying that day
+   D) The aerodrome licence holder
+
+4. An upper flight information region (UIR) is:
+   A) The airspace inside an aerodrome traffic zone
+   B) A region established for the upper airspace, often overlying one or more FIRs  <-- old answer
+   C) Another name for a control zone
+   D) Airspace in which VFR is forbidden worldwide
+
+5. Distress and urgency are different because:
+   A) Urgency means grave and imminent danger requiring immediate assistance
+   B) Distress is grave and imminent danger requiring immediate assistance; urgency concerns safety but does not require immediate assistance  <-- old answer
+   C) Both words mean a radio test
+   D) Distress is used only for unlawful interference
+
+6. A runway incursion and a runway excursion are:
+   A) The same event
+   B) An incursion: the incorrect presence of an aircraft, vehicle or person on the protected area of a landing or take-off surface; an excursion: an aircraft departing the runway surface to the side or beyond the end  <-- old answer
+   C) An excursion: a vehicle on a taxiway; an incursion: a hard landing
+   D) Both limited to bird strikes
+
+7. A bird strike is:
+   A) Any bird seen from the cruise
+   B) A collision between a bird and an aircraft, and it is reportable as an occurrence even when the damage is small  <-- old answer
+   C) Automatically an accident only if the crew saw the bird
+   D) A type of NOTAM series
+
+8. Which set correctly names types of flight plan?
+   A) Filed plan, current plan (including later clearances), repetitive plan, and an abbreviated plan where the authority allows one  <-- old answer
+   B) Only a verbal plan to the cabin crew
+   C) QNH plan and QFE plan
+   D) A plan is required only for flights above FL290
+
+9. An ATC instruction differs from traffic information because the instruction:
+   A) Is a directive to take a specific action, whereas traffic information does not by itself authorise a change of level or entry into airspace  <-- old answer
+   B) Is optional in Class A airspace
+   C) Can only be issued by the operator's dispatcher
+   D) Is a suggestion with the same force as a forecast
+
+10. An AIRPROX is a situation in which, in the opinion of a pilot or of ATS personnel:
+   A) Two aircraft were parked on the same stand
+   B) Distance, relative position and speed were such that the safety of the aircraft involved may have been compromised  <-- old answer
+   C) A flight plan was filed late
+   D) The altimeters differed by 20 ft on the ground
+
+===== 4 Rules of the air (41) =====
+
+1. Airspace where IFR and VFR both fly, a radio watch is required, IFR are separated from IFR only, and VFR get traffic information, is:
+   A) Class A
+   B) Class B
+   C) Class D  <-- old answer
+   D) Class G
+
+2. Class A airspace is typically:
+   A) Uncontrolled; radio optional
+   B) IFR only; ATC separation between all flights  <-- old answer
+   C) VFR only below 500 ft
+   D) For balloons exclusively
+
+3. Class G airspace is:
+   A) The most restrictive controlled class
+   B) Uncontrolled; IFR and VFR possible, ATC does not provide separation as in controlled classes  <-- old answer
+   C) IFR only like Class A
+   D) Closed to all civil flights always
+
+4. A prohibited area is airspace where flight is:
+   A) Allowed if you squawk 7000
+   B) Not permitted except with specific permission of the authority  <-- old answer
+   C) Allowed below 200 ft only
+   D) The same as a danger area
+
+5. A danger area means:
+   A) Flight is always a criminal offence
+   B) Activities dangerous to flight may exist; the pilot assesses and complies with AIP/NOTAM advice  <-- old answer
+   C) The same as a prohibited area
+   D) Only military jets may enter, never civil
+
+6. QNH set on the altimeter makes it read:
+   A) Height above the aerodrome (zero on the field)
+   B) Altitude above mean sea level when on the ground at that aerodrome it reads elevation  <-- old answer
+   C) Flight level always
+   D) Density altitude only
+
+7. When the altimeter is set to 1013.2 hPa (standard), it indicates:
+   A) QFE height
+   B) QNH altitude
+   C) Flight level  <-- old answer
+   D) True altitude always, in all conditions
+
+8. A transponder code 7500 means:
+   A) Radio failure
+   B) General emergency
+   C) Unlawful interference (hijack)  <-- old answer
+   D) VFR conspicuity
+
+9. Towing of aircraft or other objects is:
+   A) Free for any private pilot at any time
+   B) Allowed only in accordance with the applicable regulations / authorisation  <-- old answer
+   C) Allowed only above FL200
+   D) Banned in all forms including glider towing worldwide
+
+10. On water, when two aircraft are approaching head-on, each shall alter its course to:
+   A) Port (left)
+   B) Starboard (right)  <-- old answer
+   C) Astern
+   D) Straight at each other
+
+11. If the destination aerodrome has no ATS unit, the arrival report to close the flight plan is made:
+   A) Never
+   B) As soon as practicable to the nearest ATS unit, by the quickest means  <-- old answer
+   C) Only by post after a month
+   D) Only if the weather was CAVOK
+
+12. If unlawful interference (hijack) is taking place or suspected, the crew should, if possible:
+   A) Squawk 7600 only and leave the frequency
+   B) Notify ATS, continue as practicable, and set transponder 7500 unless that worsens the situation  <-- old answer
+   C) Squawk 7600 only
+   D) Leave the frequency without telling anyone
+
+13. Except as authorised, parachute descents shall not be made:
+   A) Only over the sea
+   B) Over a congested area of a city or an open-air assembly of persons  <-- old answer
+   C) In Class G at any time, ever
+   D) From any aeroplane with a C of A
+
+14. A vehicle on the manoeuvring area shall give way to:
+   A) Parked baggage trolleys only
+   B) Aircraft that are landing, taking off, taxiing or being towed  <-- old answer
+   C) Other vehicles only, never aircraft
+   D) Pushback tugs only after sunset
+
+15. QFE set on the altimeter makes it read:
+   A) Height above the aerodrome datum used for that setting  <-- old answer
+   B) True altitude above mean sea level
+   C) Radio height
+   D) Flight level
+
+16. A restricted area is airspace where flight is:
+   A) Always a criminal hijack
+   B) Allowed only under the conditions published for that area  <-- old answer
+   C) Identical to Class G
+   D) Open to VFR but never to IFR
+
+17. Class C airspace provides ATC separation:
+   A) To nobody
+   B) Between IFR flights, and between IFR and VFR; VFR get traffic information on other VFR  <-- old answer
+   C) To VFR only, never IFR
+   D) Only after sunset
+
+18. An aircraft shall not be taxied on the manoeuvring area unless the person at the controls:
+   A) Is any passenger with a phone
+   B) Is competent, is familiar with the aerodrome layout and radio, and has been authorised as required  <-- old answer
+   C) Has switched off all lights at night
+   D) Keeps the transponder on 7500
+
+19. Lights displayed by an aircraft on the water at night include, in addition to the aircraft lights, lights required by:
+   A) ICAO Annex 17 security lights only
+   B) The International Regulations for Preventing Collisions at Sea, as applicable  <-- old answer
+   C) The railway signal code
+   D) Annex 19 only
+
+20. A helicopter is treated for right-of-way as:
+   A) A balloon
+   B) A power-driven aircraft  <-- old answer
+   C) Always the lowest priority, even in distress
+   D) A glider
+
+21. On water, an aircraft being overtaken has right of way. The overtaking aircraft shall alter course to:
+   A) Port
+   B) Starboard  <-- old answer
+   C) Straight up
+   D) Straight down
+
+22. Class B airspace provides ATC separation:
+   A) To IFR only
+   B) Between all flights (IFR and VFR)  <-- old answer
+   C) To nobody; it is uncontrolled
+   D) Only to balloons
+
+23. Class E airspace typically:
+   A) Is IFR only, like Class A
+   B) Separates IFR from IFR; VFR is permitted and is not fully controlled like Class C/D  <-- old answer
+   C) Bans all civil flights
+   D) Requires no altimeter ever
+
+24. Over the high seas, the Rules of the Air that apply are those of:
+   A) The national rules of the State of first intended landing only
+   B) ICAO Annex 2 (without exception as the international standard)  <-- old answer
+   C) Only the airline’s SMS manual
+   D) Class G of the departure aerodrome only
+
+25. The intercepted aircraft acknowledges ‘follow me’ by:
+   A) Switching the transponder off
+   B) Flashing its navigation lights at irregular intervals, by day or night  <-- old answer
+   C) Firing a red flare only
+   D) Descending in a spiral
+
+26. IMC is meteorological conditions expressed in terms of visibility, distance from cloud and ceiling that are:
+   A) Better than VMC
+   B) Less than the minima specified for VMC  <-- old answer
+   C) Always CAVOK
+   D) Used only for balloons
+
+27. A controlled aerodrome is one at which:
+   A) No ATS exists
+   B) Air traffic control service is provided to aerodrome traffic  <-- old answer
+   C) Only UN flights may land
+   D) VFR is banned at all times
+
+28. The manoeuvring area of an aerodrome is:
+   A) The passenger terminal shops
+   B) Used for take-off, landing and taxiing, excluding aprons  <-- old answer
+   C) Aprons only, excluding runways and taxiways
+   D) The passenger terminal building
+
+29. A person shall not be carried on the wings or undercarriage except:
+   A) When carrying parachutists on commercial air transport without authorisation
+   B) As specifically permitted (e.g. certain approved operations)  <-- old answer
+   C) On any flight below 3000 ft AGL
+   D) Above FL200
+
+30. Unmanned free balloons are classified as light, medium or heavy according to:
+   A) The colour of the envelope
+   B) Mass / payload as in Annex 2 Appendix 5  <-- old answer
+   C) The owner’s favourite FL
+   D) The time of day only, not payload mass
+
+31. Essential parts of an ATC clearance (route, level, runway, SSR code) should be:
+   A) Guessed
+   B) Read back  <-- old answer
+   C) Ignored if busy
+   D) Written only after landing
+
+32. Closing a flight plan on arrival at an aerodrome with ATS is normally:
+   A) The pilot’s letter to ICAO a year later
+   B) Done automatically by ATS; still confirm if you are not sure  <-- old answer
+   C) Never required
+   D) Only for balloons
+
+33. A transponder conspicuity / VFR code, where published (not 7500/7600/7700), is used:
+   A) During hijack only
+   B) When no other code has been assigned, as in the AIP  <-- old answer
+   C) Instead of navigation lights
+   D) Only above FL600
+
+34. Mode C (or Mode S altitude) should be selected, when the transponder has it:
+   A) Never, it confuses ATC
+   B) Unless ATC tells you otherwise  <-- old answer
+   C) Only on the ground after shutdown
+   D) Only in Class G
+
+35. If two aircraft are converging on the water at right angles, the one that has the other on its own starboard side shall:
+   A) Speed up
+   B) Give way  <-- old answer
+   C) Turn towards the other
+   D) Switch off lights
+
+36. SECURITÉ on the radio is used for:
+   A) Distress (life in immediate danger)
+   B) Safety-of-navigation or meteorological warning (no PAN/MAYDAY)  <-- old answer
+   C) Ordering fuel
+   D) Reading back a squawk only
+
+37. A cruising level is a level maintained during:
+   A) The take-off roll only
+   B) A significant portion of the flight (level flight segment)  <-- old answer
+   C) Refuelling on the stand
+   D) Passenger boarding
+
+38. If two aircraft are on approaching headings on the water, each shall alter to starboard so that the other passes on its:
+   A) Starboard side
+   B) Port side  <-- old answer
+   C) Stern only
+   D) Bow only
+
+39. If ATC says ‘go around’ on a visual approach, you should:
+   A) Continue to land to save fuel
+   B) Go around, follow the missed-approach or circuit as instructed, and talk  <-- old answer
+   C) Switch off the radio
+   D) Stop on the threshold
+
+40. If you find you have entered a published prohibited area without permission, you should:
+   A) Orbit inside it while you photograph the site and then continue
+   B) Leave by the shortest safe route and contact ATS as soon as you can  <-- old answer
+   C) Climb above FL600, where prohibited areas cease to exist
+   D) Declare the area a danger area on the radio and remain
+
+41. Two aircraft on the water approaching head-on, so that there is a risk of collision, should each:
+   A) Alter course to the right  <-- old answer
+   B) Alter course to the left
+   C) Stop and wait for the faster one to climb
+   D) Give way only if the other aircraft is a flying boat
+
+===== 5 Air traffic services (8) =====
+
+1. Transition altitude is where you:
+   A) Always land
+   B) Change from QNH altitudes to standard 1013.25 hPa flight levels when climbing  <-- old answer
+   C) Set QFE only
+   D) Leave controlled airspace automatically
+
+2. Below the transition altitude, at and above the transition level, and in the layer between them, vertical position is expressed as:
+   A) Altitude on QNH; flight level on 1013.2 hPa; and the layer is not used for cruising  <-- old answer
+   B) Flight level; QFE; and QNE as a cruising level
+   C) Height AGL at all three
+   D) QFE only, worldwide
+
+3. In the cruising-level table, RVSM separation from FL290 to FL410 is:
+   A) 2 000 ft in the same direction and 1 000 ft in the reciprocal direction  <-- old answer
+   B) From the surface to FL100
+   C) Only above FL450
+   D) 500 ft for every VFR flight
+
+4. A QFE passed for the circuit, in a State that uses it, gives:
+   A) Height above the aerodrome reference, so the altimeter reads about zero on the ground there  <-- old answer
+   B) A flight level
+   C) The elevation of a distant mountain
+   D) True altitude above mean sea level with no further setting
+
+5. If you reach a clearance limit such as a holding fix and have no onward clearance, you:
+   A) Continue on the planned track and climb
+   B) Hold as cleared, or as the procedure requires, and ask for a further clearance in good time  <-- old answer
+   C) Squawk 7600 immediately in all cases
+   D) Descend to the transition altitude
+
+6. Transfer of control and transfer of communication:
+   A) Always happen at the same instant, and you may leave the frequency early if you know the next one
+   B) Can be at different points; you change frequency when told, and control passes at the point in the clearance or the unit agreement  <-- old answer
+   C) Are both decided by the passenger
+   D) End the current clearance
+
+7. Before an ATC unit transfers you, coordination normally means:
+   A) The accepting unit has agreed, or a standing agreement already covers the transfer, including your estimate and level  <-- old answer
+   B) The pilot coordinates with the destination hotel
+   C) No estimate is ever passed
+   D) You are sent to a unit that has refused the aircraft
+
+8. Aerodrome flight information service (AFIS), where it is provided instead of a tower:
+   A) Issues take-off clearances like aerodrome control
+   B) Gives information to aerodrome traffic and does not provide air traffic control clearances  <-- old answer
+   C) Is an area control centre
+   D) Separates IFR flights by 15 minutes on the runway
+
+===== 6 Separation (17) =====
+
+1. Wake turbulence separation is greater when a light aircraft follows a:
+   A) Glider
+   B) Heavy or super aircraft, especially on departure or arrival  <-- old answer
+   C) Microlight
+   D) Balloon
+
+2. Above the RVSM band, same-direction and opposite-direction cruising gaps become:
+   A) 1 000 ft on every track
+   B) 4 000 ft for the same direction and 2 000 ft for the opposite direction  <-- old answer
+   C) 500 ft
+   D) No gap for opposite-direction traffic
+
+3. Composite separation is:
+   A) A published minimum that uses a reduced vertical element and a reduced horizontal element together, only where that procedure is authorised  <-- old answer
+   B) The sum of 1 000 ft and 5 NM applied everywhere
+   C) Visual separation in the circuit
+   D) Wake turbulence categories added together
+
+4. Lateral separation based on RNAV or RNP:
+   A) Is a single distance that every State must use, regardless of the navigation specification
+   B) Uses the distance published for that airspace and that navigation specification, for example a 50 NM minimum where RNP 10 is the approved basis  <-- old answer
+   C) Replaces all vertical separation worldwide
+   D) Can be applied to aircraft with no navigation approval
+
+5. ICAO wake-turbulence categories by maximum certificated take-off mass put HEAVY, MEDIUM and LIGHT at:
+   A) HEAVY 136 000 kg or more; MEDIUM more than 7 000 kg and less than 136 000 kg; LIGHT less than 7 000 kg  <-- old answer
+   B) HEAVY any jet; LIGHT any propeller aircraft
+   C) Categories based only on approach speed
+   D) LIGHT above 136 000 kg
+
+6. On a surveillance approach, the usual ICAO distance wake minima behind a HEAVY are:
+   A) 5 NM for another HEAVY, 5 NM for a MEDIUM and 6 NM for a LIGHT  <-- old answer
+   B) 1 NM for all types
+   C) 6 NM for a HEAVY and 2 NM for a LIGHT
+   D) No extra distance if the wind is calm
+
+7. Two aircraft on reciprocal tracks at the same level:
+   A) Can be separated by a 10-minute longitudinal gap in the same way as same-track traffic
+   B) Must be given vertical or lateral separation before they pass; time alone does not keep opposite-direction aircraft apart  <-- old answer
+   C) Need no separation if both are IFR
+   D) Are separated by squawk code
+
+8. A departure wake-turbulence minimum of 2 minutes is applied when a LIGHT or MEDIUM takes off behind a HEAVY, or a LIGHT behind a MEDIUM, from:
+   A) The same runway, or parallel runways less than 760 m apart  <-- old answer
+   B) An intermediate intersection, where the minimum becomes shorter
+   C) Any point, with the gap reduced to 30 seconds if the follower is a jet
+   D) The arrival holding fix
+
+9. When a MEDIUM or LIGHT departs from an intermediate point of the same runway behind a HEAVY, or a LIGHT behind a MEDIUM, the wake interval is:
+   A) 3 minutes  <-- old answer
+   B) 30 seconds
+   C) Zero if the intersection is marked
+   D) 10 minutes for every category pair
+
+10. A heading passed by radar is a:
+   A) True heading only
+   B) Magnetic heading  <-- old answer
+   C) Runway QFU plus 90 degrees
+   D) Grid north at every latitude
+
+11. Loss of the surveillance picture means ATC will:
+   A) Keep 3 NM separation by guessing tracks
+   B) Go back to time or distance separation  <-- old answer
+   C) Hand separation to the cabin crew
+   D) Clear every aircraft to the same level
+
+12. A LIGHT aircraft landing behind a MEDIUM or HEAVY, non-radar, should expect a time interval on the order of:
+   A) 3 minutes behind a HEAVY or a MEDIUM, and 4 minutes behind an A380-800  <-- old answer
+   B) 20 seconds
+   C) No interval if the runway is dry
+   D) The same interval as two LIGHT aircraft
+
+13. Same-direction tracks differ from crossing tracks in the separation table because:
+   A) Aircraft meeting head-on need the height gap from 10 minutes before they pass until 10 minutes after; aircraft going the same way at one level start 15 minutes apart  <-- old answer
+   B) Crossing tracks never need separation
+   C) Same-direction tracks are always reciprocal
+   D) Only crossing tracks use flight levels
+
+14. A pilot who considers a vector or a level unsafe:
+   A) Complies in silence
+   B) Says UNABLE, with the reason, when the instruction cannot be flown  <-- old answer
+   C) Leaves the frequency
+   D) Squawks 7500
+
+15. Wake turbulence behind a departing HEAVY is worst for a following LIGHT aircraft when the HEAVY is:
+   A) Slow, clean and heavy, with the follower below the HEAVY's flight path  <-- old answer
+   B) Fast, dirty and light
+   C) On the ground with engines shut down
+   D) Above and upwind of the follower by several thousand feet
+
+16. A combined height-and-distance minimum may be smaller than each full minimum, but:
+   A) Neither part may drop below half, and only where that region has agreed to use it  <-- old answer
+   B) They are more than the full lateral minimum apart
+   C) Both are RVSM approved and everything is normal
+   D) ATC passes traffic information
+
+17. On the controller's screen, the level sent by the transponder is accepted when it is within:
+   A) 500 ft everywhere
+   B) 200 ft in RVSM airspace and 300 ft elsewhere  <-- old answer
+   C) 50 ft on every approach
+   D) 1 000 ft below FL100 only
+
+===== 7 Separation near aerodromes (32) =====
+
+1. On final, a typical reason ATC increases spacing is:
+   A) Wake turbulence of the aircraft ahead, or a runway occupancy / missed-approach need  <-- old answer
+   B) The café queue
+   C) Sunset colour
+   D) QNE
+
+2. Simultaneous operations on parallel runways need, among other things:
+   A) No radar ever
+   B) Published procedures, spacing of the runways, and the ATS means in the AIP  <-- old answer
+   C) Only a windsock
+   D) Class G airspace
+
+3. In the circuit, a typical tower tool to keep aircraft apart is:
+   A) Silence
+   B) Traffic information, sequence (‘number 2, follow…’), and go-around instructions  <-- old answer
+   C) Changing QNH every 10 seconds
+   D) Switching off the runway lights
+
+4. A go-around from short final is used, among other reasons, to:
+   A) Save fuel
+   B) Restore spacing when the runway is occupied or the approach is unstable  <-- old answer
+   C) Practise a SID
+   D) Set the parking brake
+
+5. Land and hold short (LAHSO), where a State uses it, means:
+   A) You must be able to stop before a point so another runway/taxiway can be used  <-- old answer
+   B) You ignore the remaining runway
+   C) You always go around
+   D) You taxi across anyway
+
+6. Reduced radar separation on final is only legal when:
+   A) The unit’s procedures and surveillance quality allow that figure  <-- old answer
+   B) The first officer is hungry
+   C) It is a Sunday
+   D) QNH is 1013
+
+7. In the visual circuit, tower separation of arrivals is normally achieved by:
+   A) Sequence, spacing instructions and, if needed, a go-around, so that one aircraft occupies the runway at a time unless a published procedure says otherwise  <-- old answer
+   B) Sending every aircraft to the same point on final with no gap
+   C) Switching the runway lights off
+   D) Asking the first aircraft to land on the taxiway
+
+8. "Number two, follow the Cherokee on base" means you:
+   A) Are responsible for seeing that aircraft, following it, and telling ATC if you lose sight  <-- old answer
+   B) May cut inside it if you are faster
+   C) Have a landing clearance for the parallel runway
+   D) Should overtake it on short final
+
+9. Land and hold short (LAHSO) is available only if:
+   A) You accept it, the published hold-short distance is enough for you to land and stop, and you actually hold short of the intersecting runway or point  <-- old answer
+   B) ATC issues it and the pilot may not refuse
+   C) The full LDA is always available beyond the hold-short point
+   D) The other runway is closed
+
+10. Simultaneous operations on parallel runways require:
+   A) The runway spacing, procedures and surveillance or visual means published for that aerodrome  <-- old answer
+   B) Only a windsock between the runways
+   C) That both aircraft fly the same missed approach toward each other
+   D) Class G airspace
+
+11. SOIA (simultaneous offset instrument approaches) to close parallel runways depends on:
+   A) One straight-in approach and one offset approach, a monitor, and briefed breakout instructions  <-- old answer
+   B) Both aircraft flying the same localiser with no offset
+   C) VFR only, by day, with no ATC
+   D) A single ILS used by both runways
+
+12. On intersecting runways, a landing aircraft and traffic using the crossing runway are separated by:
+   A) Ensuring one aircraft has passed the intersection, or can stop short of it, before the other reaches it  <-- old answer
+   B) Hoping both will roll through the intersection together
+   C) A common transponder code
+   D) The fact that intersecting runways need no procedure
+
+13. A MEDIUM aircraft departing from the same point behind a HEAVY can expect a wake interval of about:
+   A) 2 minutes  <-- old answer
+   B) 15 seconds
+   C) 30 minutes
+   D) No interval, because both are departing
+
+14. A LIGHT aircraft departing from an intersection after a HEAVY has used the full runway should expect about:
+   A) 3 minutes  <-- old answer
+   B) 1 minute
+   C) The same spacing as two LIGHT aircraft
+   D) Spacing measured only in feet of altitude
+
+15. When the aircraft ahead goes around, the aircraft following on final should expect:
+   A) ATC to break it off, or should itself go around if the missed-approach path and the spacing are not safe  <-- old answer
+   B) To land underneath the missed approach
+   C) The go-around aircraft to turn toward the downwind join with no call
+   D) The runway to be permanently closed
+
+16. In a mixed VFR and IFR circuit in Class D:
+   A) The IFR aircraft is separated from other IFR, and VFR aircraft receive traffic information and follow the sequence  <-- old answer
+   B) VFR has automatic priority over an instrument approach
+   C) The IFR aircraft may leave the approach to join behind a VFR aircraft with no call
+   D) Neither needs a radio
+
+17. "Continue approach" means:
+   A) You do not yet have a landing clearance  <-- old answer
+   B) You are cleared to land and to hold short
+   C) You should land on the next taxiway
+   D) The approach is cancelled
+
+18. A touch-and-go or a low approach:
+   A) Needs its own clearance; a landing clearance is not automatically a touch-and-go clearance  <-- old answer
+   B) Is included in every circuit join
+   C) Requires no call because the tower can see you
+   D) Is flown only on the taxiway
+
+19. After landing you are clear of the runway when:
+   A) The entire aircraft has passed the holding-point side of the runway-holding position  <-- old answer
+   B) The nosewheel has crossed the threshold
+   C) You are abeam the control tower, still on the runway
+   D) You have slowed to taxi speed on the centre line
+
+20. Dependent parallel approaches differ from independent ones in that:
+   A) Dependent approaches still need diagonal or radar separation between an aircraft on one approach and an aircraft on the other  <-- old answer
+   B) Dependent approaches need no ATC
+   C) Independent approaches always use the same missed-approach track
+   D) Dependent approaches are flown only by helicopters
+
+21. A pilot told to orbit, or to extend downwind, in the circuit:
+   A) Complies, and does not rejoin final inside the aircraft already there  <-- old answer
+   B) May rejoin whenever the base turn looks empty
+   C) Leaves the ATZ without a call
+   D) Lands straight in from downwind
+
+22. Wake spacing on final behind a HEAVY is there because:
+   A) The vortices can persist on and near the runway and upset a following LIGHT or MEDIUM aircraft  <-- old answer
+   B) The HEAVY needs a longer ATIS
+   C) Radio failure is more likely behind a HEAVY
+   D) The tower cannot see a HEAVY
+
+23. Opposite-direction operations on one runway:
+   A) Are not flown at the same time unless a specific procedure keeps the aircraft apart  <-- old answer
+   B) Are normal at every tower with two pilots who have agreed
+   C) Require only that both aircraft use QFE
+   D) Are safer than same-direction circuits in all winds
+
+24. A helicopter using a parallel or opposite circuit:
+   A) Still follows the clearance or the AIP circuit, and does not drift across the fixed-wing final  <-- old answer
+   B) Has priority over an aeroplane on short final in all States
+   C) May hover over the runway threshold while an aeroplane lands
+   D) Is exempt from wake turbulence behind a HEAVY aeroplane
+
+25. When two aircraft are on final and the first is a full-stop landing, the second needs enough spacing that:
+   A) The first can land and vacate before the second reaches the threshold, unless a land-after or hold-short procedure is in force  <-- old answer
+   B) Both can touch down together
+   C) The second can overtake below the first
+   D) The first stops on the runway to wait for the second
+
+26. A formation arriving in the circuit:
+   A) Needs ATC's conditions if the airspace is controlled, and breaks as briefed so each aircraft is sequenced  <-- old answer
+   B) Is treated as six separate IFR approaches with no prior call
+   C) May line all members up on the runway together as a matter of right
+   D) Is separated internally by the tower
+
+27. "Land after" the preceding aircraft, where a State uses that procedure, requires you to:
+   A) Keep the preceding aircraft in sight and be able to go around if it does not vacate  <-- old answer
+   B) Land whether or not you can see it
+   C) Use the parallel runway
+   D) Hold short of the threshold in the air
+
+28. A go-around from a mixed parallel operation should follow:
+   A) The published missed approach or the heading ATC gives, which is designed to diverge from the other runway  <-- old answer
+   B) A turn toward the other final so you can see the parallel traffic
+   C) An orbit over the threshold
+   D) A descent back onto the glide path
+
+29. Spacing behind a SUPER departure is:
+   A) At least as large as the published SUPER minimum, which is greater than the HEAVY minimum  <-- old answer
+   B) The same as behind a LIGHT aircraft
+   C) Waived if the follower is also a SUPER
+   D) Applied only on the ground, never in the air
+
+30. An aircraft on a runway vacated report that was premature:
+   A) Can cause the next aircraft to be cleared to land or to take off while the first is still inside the protected area  <-- old answer
+   B) Has no effect because ATC can always see the whole runway
+   C) Is required by the AIP to speed traffic
+   D) Cancels the wake interval
+
+31. If tower tells you "go around", you:
+   A) Acknowledge and fly the missed approach or the instruction, without debating on short final  <-- old answer
+   B) Land if you think you can still make the touchdown zone
+   C) Stop on the runway
+   D) Turn opposite the published missed approach to rejoin downwind immediately
+
+32. Circuit direction is part of separation because:
+   A) Everyone joining the published way meets traffic in expected places; an opposite join without clearance conflicts with the base and final legs  <-- old answer
+   B) The downwind leg must always be flown to the right
+   C) Left-hand circuits are forbidden at controlled aerodromes
+   D) The direction cancels wake turbulence
+
+===== 8 Aerodrome control (31) =====
+
+1. ICAO Annex 14 is mainly about:
+   A) Personnel licensing
+   B) Aerodromes  <-- old answer
+   C) Dangerous goods
+   D) Units
+
+2. A runway declared distance TORA is:
+   A) Take-off run available  <-- old answer
+   B) Landing distance available only
+   C) The width of the grass
+   D) Taxiway strength
+
+3. A taxiway is:
+   A) A runway for take-off
+   B) A defined path for taxiing to and from the runway and apron  <-- old answer
+   C) Always a public road
+   D) Class A airspace
+
+4. Runway threshold markings show, among other things:
+   A) The airport café
+   B) The beginning of the runway available for landing (displaced if so marked)  <-- old answer
+   C) The FIR boundary
+   D) QNH
+
+5. Aerodrome Rescue and Fire Fighting (RFF) category is chosen from:
+   A) The colour of the terminal
+   B) Aeroplane length/width so the fire service matches the biggest aircraft using the field  <-- old answer
+   C) The METAR
+   D) The number of jet bridges only
+
+6. A conditional clearance such as ‘behind the landing 737, line up’ is used only when:
+   A) You have the landing aircraft in sight and the condition is possible  <-- old answer
+   B) You never look out
+   C) You are still in the hangar
+   D) ATC is closed
+
+7. Stop-bar lights at a holding point, when lit red, mean:
+   A) Taxi across, the runway is yours
+   B) Do not cross; wait for ATC and the bars to go out as required  <-- old answer
+   C) Land on the taxiway
+   D) Park on the runway
+
+8. A conditional line-up, such as "behind the landing Airbus, line up and wait behind", may be accepted only if:
+   A) You have that aircraft in sight, you can identify it, and the condition is workable  <-- old answer
+   B) You read back the runway and ignore the condition
+   C) The Airbus is still on the downwind leg and not in sight
+   D) You are number three and cannot see either aircraft ahead
+
+9. A lit red stop bar at a runway holding point means:
+   A) Do not cross  <-- old answer
+   B) Cross immediately, the runway is yours
+   C) The bar is only decorative at night
+   D) Taxi faster so you clear the bar before it cycles
+
+10. The runway-holding position is marked so that you stop:
+   A) On the solid-line side, short of the runway, until you are cleared past it  <-- old answer
+   B) On the dashed side, inside the runway
+   C) Wherever the nosewheel is convenient
+   D) On the runway centre line before calling ready
+
+11. An intersection take-off:
+   A) Uses a shorter TORA than a full-length departure, and you accept it only if the performance works  <-- old answer
+   B) Always gives the full TODA
+   C) Needs no readback of the intersection
+   D) Is compulsory for LIGHT aircraft
+
+12. If you abandon the take-off you call:
+   A) "Stopping", and you remain where ATC can use that information, vacating only when it is safe and you are cleared or it is obviously necessary  <-- old answer
+   B) Nothing, and you taxi back down the runway against a landing aircraft
+   C) "Mayday" in every reject, including a low-speed reject for a minor system
+   D) "Vacated" while you are still on the centre line
+
+13. A missed-approach instruction from ATC is flown by:
+   A) Following the published missed approach unless ATC gives you altitudes and headings to fly instead  <-- old answer
+   B) Levelling at circuit height and turning back onto final
+   C) Landing anyway if you can see the runway
+   D) Climbing straight ahead to the transition level with no call
+
+14. With radio failure, a steady green light to an aircraft in flight means:
+   A) Cleared to land  <-- old answer
+   B) Cleared for take-off
+   C) Do not land
+   D) Return to the starting point
+
+15. A steady green light to an aircraft on the ground means:
+   A) Cleared for take-off  <-- old answer
+   B) Cleared to taxi
+   C) Stop
+   D) Return to the apron
+
+16. A series of green flashes means:
+   A) Return for landing, if you are in flight; cleared to taxi, if you are on the ground  <-- old answer
+   B) Aerodrome unsafe in both cases
+   C) Stop on the runway
+   D) Transmit for a radio check
+
+17. A steady red light means:
+   A) Give way and continue circling, if you are in flight; stop, if you are on the ground  <-- old answer
+   B) Cleared to land
+   C) Cleared to taxi
+   D) Cut your engines immediately in flight
+
+18. A series of red flashes means:
+   A) Aerodrome unsafe, do not land, if you are in flight; taxi clear of the landing area in use, if you are on the ground  <-- old answer
+   B) Cleared for take-off
+   C) Line up and wait
+   D) The ATIS has changed
+
+19. A series of white flashes to an aircraft on the ground means:
+   A) Return to the starting point on the aerodrome  <-- old answer
+   B) Cleared for take-off
+   C) Stop and hold position
+   D) Cross the stop bar
+
+20. You acknowledge tower light signals by:
+   A) Rocking the wings by day or flashing lights by night if you are airborne, and by moving the ailerons or rudder if you are on the ground  <-- old answer
+   B) Transmitting on 121.5 only
+   C) Leaving the frequency
+   D) Flashing the anti-collision light in a private code
+
+21. Before taxi, at an aerodrome that broadcasts ATIS, you:
+   A) Obtain the current ATIS and quote the letter on first contact with delivery or ground  <-- old answer
+   B) Set the QNH after take-off
+   C) Need the ATIS only if you are IFR above FL180
+   D) May quote any letter from earlier in the day
+
+22. A pushback approval:
+   A) Is not a taxi clearance; when the push is complete you call for taxi  <-- old answer
+   B) Includes the take-off clearance
+   C) Lets you enter the runway facing the terminal
+   D) Replaces the flight plan
+
+23. A helicopter cleared to hover-taxi or air-taxi:
+   A) Moves above the surface, normally in ground effect, and does not treat that clearance as a departure or as permission to overfly other aircraft  <-- old answer
+   B) Is cleared for take-off on the main runway
+   C) Must wheel-taxi with the skids on the ground at all times
+   D) May transition into a climb without a further call
+
+24. Preventing a runway incursion on your own aircraft includes:
+   A) Reading back the runway and the hold-short instruction, stopping at the holding point, and querying any clearance you did not understand  <-- old answer
+   B) Crossing if the radio is busy and the runway looks empty
+   C) Accepting a clearance meant for a similar callsign
+   D) Taxiing onto the runway while you finish the checklist in silence
+
+25. If you are unsure whether your take-off clearance was for you, you:
+   A) Hold position and query it  <-- old answer
+   B) Roll, because a hesitation is worse
+   C) Take off and apologise airborne
+   D) Switch to the next frequency and depart
+
+26. Runway-holding positions for Category II and III operations are:
+   A) Further from the runway than the Category I holding point, and they are used when those low-visibility operations are active  <-- old answer
+   B) Closer to the runway than the normal point
+   C) Located on the runway centre line
+   D) Optional if the aircraft has an autoland capability
+
+27. A red pyrotechnic, or a red flare, from the aerodrome means:
+   A) Notwithstanding any previous instruction, do not land for the time being  <-- old answer
+   B) Cleared to land immediately
+   C) Start engines
+   D) The flight plan is cancelled
+
+28. Helicopters air-taxiing among parked aeroplanes:
+   A) Are expected to avoid overflying them, because rotor downwash can damage light aircraft and injure people  <-- old answer
+   B) Have right of way over pushback crews
+   C) May hover over a refuelling operation
+   D) Need no clearance on the apron
+
+29. If the radio fails on the ground after you have been cleared to taxi, you:
+   A) Stop, watch the tower for light signals, and acknowledge them by moving the controls  <-- old answer
+   B) Continue onto the runway and take off on the last taxi clearance
+   C) Vacate the aerodrome via the nearest runway
+   D) Squawk 7500 and push back again
+
+30. Sterile cockpit and a good lookout at the holding point matter because:
+   A) Most runway incursions develop while the crew is heads-down or assumes the runway belongs to them  <-- old answer
+   B) ATC no longer watches the holding points
+   C) Stop bars are only used in CAT III
+   D) A clearance to the holding point includes the line-up
+
+31. An instruction "hold position" on the manoeuvring area means:
+   A) Stop and stay there until you are cleared to continue  <-- old answer
+   B) Continue at a slower taxi speed
+   C) Line up
+   D) Transmit blind and enter the runway
+
+===== 9 Surveillance (22) =====
+
+1. If ATC says ‘stop squawk ident’ you should:
+   A) Keep the ident button in
+   B) Release ident; keep the assigned code unless told otherwise  <-- old answer
+   C) Squawk 0000
+   D) Switch the transponder off
+
+2. Squawk 7700 is used for:
+   A) Radio failure
+   B) Emergency  <-- old answer
+   C) Hijack
+   D) VFR in Class G only
+
+3. ‘Radar contact lost’ means you should:
+   A) Assume you are still identified forever
+   B) Continue as cleared, go back to procedural reports if required, and expect a new identification later  <-- old answer
+   C) Descend immediately to MSA without telling anyone
+   D) Switch off the transponder in anger
+
+4. Primary surveillance radar (PSR) works by:
+   A) Detecting energy reflected from the aircraft, without needing a transponder  <-- old answer
+   B) Reading the Mode S address
+   C) Receiving ADS-C contracts by satellite
+   D) Interrogating the altimeter subscale
+
+5. Mode A provides:
+   A) A four-digit octal identity code, giving 4 096 codes  <-- old answer
+   B) Pressure altitude only
+   C) A 24-bit aircraft address
+   D) GNSS position
+
+6. Mode C reports:
+   A) Pressure altitude in 100 ft increments, referenced to 1013.2 hPa  <-- old answer
+   B) The QNH the pilot has set
+   C) Height above the aerodrome
+   D) True altitude corrected for temperature
+
+7. Mode S improves on Mode A/C because it:
+   A) Selectively interrogates one aircraft using a unique 24-bit address and supports data link  <-- old answer
+   B) Removes the need for a transponder
+   C) Replaces the flight plan
+   D) Works only when the radar is primary
+
+8. "Squawk ident" asks you to:
+   A) Send the special position identification pulse, which highlights your return for a short time  <-- old answer
+   B) Change to code 0000
+   C) Switch the transponder to standby
+   D) Turn the transponder off
+
+9. Code 7000 is:
+   A) The VFR conspicuity code in many European AIPs; other States, including India, publish their own codes and you use those  <-- old answer
+   B) The worldwide hijack code
+   C) The code for radio failure
+   D) A code that cancels RVSM approval
+
+10. Squawk 7500 means:
+   A) Unlawful interference  <-- old answer
+   B) Radio failure
+   C) Emergency of a general kind
+   D) VFR conspicuity
+
+11. Squawk 7600 means:
+   A) Radio communication failure  <-- old answer
+   B) Unlawful interference
+   C) A normal IFR cruise
+   D) That you are below radar cover
+
+12. ADS-B In differs from ADS-B Out because In:
+   A) Is the capability to receive other broadcasts and traffic or weather uplinks; the ATS mandate is usually for Out  <-- old answer
+   B) Is the only signal ATC uses to separate you
+   C) Replaces Mode C
+   D) Is required for a VFR circuit at every uncontrolled field
+
+13. A radar vector is an ATC heading. You comply:
+   A) Unless it is unsafe, in which case you say unable and give the reason  <-- old answer
+   B) Even into a thunderstorm or below a safe altitude, because vectors override the PIC
+   C) Only if you are VFR
+   D) Until you feel like resuming your own track, with no call
+
+14. If radar service is terminated or radar contact is lost, you:
+   A) Resume the position reports the procedural service needs, keep the last clearance, and keep the assigned code unless told otherwise  <-- old answer
+   B) Assume 3 NM separation continues
+   C) Squawk 7000 and descend
+   D) Turn off the transponder
+
+15. A TCAS resolution advisory (RA):
+   A) Is flown immediately, even if it conflicts with an ATC instruction, and you tell ATC "TCAS RA"  <-- old answer
+   B) Is advice you follow only if it matches the last heading
+   C) Is the same as a traffic advisory and requires no manoeuvre
+   D) Cancels the flight plan
+
+16. The special position identification (SPI) pulse is:
+   A) The technical name for the ident highlight on the controller's display  <-- old answer
+   B) A permanent change to code 7700
+   C) The ADS-C contract
+   D) A primary-radar weather contour
+
+17. Mode S extended squitter is:
+   A) The 1090 MHz transmission that carries ADS-B Out  <-- old answer
+   B) A voice broadcast on the tower frequency
+   C) The ident button held down for the whole flight
+   D) Primary radar only
+
+18. Enhanced Mode S surveillance (EHS) downlinks:
+   A) Selected aircraft parameters such as indicated airspeed, heading and vertical rate, in response to interrogation  <-- old answer
+   B) Only the airline's booking reference
+   C) A continuous voice channel
+   D) The journey log
+
+19. A discrete Mode A code assigned by ATC:
+   A) Is retained until ATC changes it, tells you to squawk conspicuity, or you need an emergency code  <-- old answer
+   B) Expires at each FIR boundary with no further call
+   C) Is always 2000
+   D) May be swapped with a nearby aircraft to help identification
+
+20. Radar vectoring for a visual approach ends with the pilot responsible for:
+   A) Terrain and traffic once the pilot is visual and has accepted the visual approach  <-- old answer
+   B) Nothing, because vectors never end
+   C) The ATC unit's staffing
+   D) Issuing their own landing clearance
+
+21. A 24-bit Mode S address is:
+   A) Allocated to the airframe and is not the same as the four-digit squawk ATC gives you today  <-- old answer
+   B) Chosen by the pilot before each flight
+   C) Always equal to the registration painted on the tail, digit for digit
+   D) The SELCAL code
+
+22. Conspicuity codes do not authorise you to:
+   A) Enter controlled airspace or skip a clearance  <-- old answer
+   B) Be seen by SSR
+   C) Be filed as VFR
+   D) Remain clear of Class A if that was already your plan
+
+===== 10 AIS (14) =====
+
+1. Pre-flight information should include, as a minimum idea:
+   A) Only the café hours
+   B) Weather, NOTAM/AIS, fuel, aircraft status and ATS procedures for the route  <-- old answer
+   C) Instagram only
+   D) The previous captain’s jokes
+
+2. The Q line of a NOTAM carries:
+   A) Qualifiers: the FIR, a five-letter NOTAM code, traffic, purpose, scope, levels, and a coordinate with a radius  <-- old answer
+   B) The full text of the AIP amendment
+   C) The passenger manifest
+   D) Only the pilot's name
+
+3. NOTAM series letters (A, B and so on):
+   A) Have the meaning the State publishes in the AIP; many States use one series for international distribution and another for national  <-- old answer
+   B) Are the same worldwide, with A always meaning a snow report
+   C) Replace the need to read the text
+   D) Indicate the aircraft wake category
+
+4. AIS and the meteorological service differ in that:
+   A) AIS publishes aeronautical information; MET observes and forecasts the weather under its own Annex  <-- old answer
+   B) They are the same office and the same product
+   C) A METAR is a NOTAM
+   D) AIS issues SIGMETs
+
+5. A SIGMET is:
+   A) A meteorological warning of en-route weather significant to aircraft  <-- old answer
+   B) A NOTAM series for taxiway closures
+   C) An AIP amendment
+   D) A registration document
+
+6. A proper NOTAM check before flight covers:
+   A) Departure, destination, destination alternate, en-route alternates and the FIRs you will cross, from before off-block until after the planned arrival  <-- old answer
+   B) Only the destination, after you are airborne
+   C) Only NOTAMs more than a year old
+   D) The company roster
+
+7. A NOTAM whose end time is marked EST:
+   A) Has an estimated end, so you check whether it has been extended or cancelled before you rely on the end time  <-- old answer
+   B) Has already expired
+   C) Is permanent and will never change
+   D) Applies only to helicopters
+
+8. If your departure is delayed for a long time, the PIB should be:
+   A) Refreshed, because new NOTAMs and expired ones will have changed the picture  <-- old answer
+   B) Kept as printed the night before, to avoid confusion
+   C) Destroyed, because NOTAMs do not apply to delayed flights
+   D) Replaced by a TAF only
+
+9. Volcanic ash can generate both:
+   A) An ASHTAM from AIS and a SIGMET or ash advisory from MET  <-- old answer
+   B) Only a SNOWTAM
+   C) Only an AIC
+   D) A change to the nationality mark
+
+10. The scope in the NOTAM qualifiers tells a system:
+   A) Whether the subject is an aerodrome, an en-route facility, or a warning of wider application, so the NOTAM can be selected for the right briefing  <-- old answer
+   B) The aircraft registration
+   C) The pilot's licence number
+   D) The QNH
+
+11. Who is responsible for obtaining the pre-flight aeronautical information?
+   A) The pilot-in-command, even if someone else assembled the papers  <-- old answer
+   B) Only the NOTAM office
+   C) Only ATC after departure
+   D) The destination hotel
+
+12. A NOTAM that is not yet effective:
+   A) Is not applied before its start time, but it is briefed so the crew knows when the change begins  <-- old answer
+   B) Is applied immediately, regardless of the B field
+   C) Cancels the AIP
+   D) Is a trigger for an ELT test
+
+13. An integrated pre-flight briefing is expected to include:
+   A) Aeronautical information and the relevant meteorological information for the route  <-- old answer
+   B) Only the company phone list
+   C) Only the aircraft technical log
+   D) A history of last year's NOTAMs
+
+14. If a NOTAM and the AIP page disagree and the NOTAM is current, you:
+   A) Follow the current NOTAM for the temporary or short-notice change, and check whether an amendment has simply not been inserted  <-- old answer
+   B) Ignore the NOTAM because the AIP is bound
+   C) Average the two
+   D) Ask the passengers to choose

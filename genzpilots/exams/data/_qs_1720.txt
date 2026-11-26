@@ -1,0 +1,479 @@
+
+===== ops 42 =====
+
+Q: Passenger safety cards are documents provided:
+A: At every passenger seat, using symbols so the instructions are clear
+
+Q: Cabin crew first-aid kits carried for 150 passengers number:
+A: 2
+
+Q: In an unforeseen operational emergency, flight time and flight duty period may be extended by not more than:
+A: One hour of flight time and two hours of flight duty period
+
+Q: Markings that show where the fuselage can be broken into in an emergency are:
+A: Red or yellow, and outlined in white when the background needs the contrast
+
+Q: If the fuel remaining is the turbine final reserve, that reserve is planned as:
+A: 30 minutes at holding speed, 1 500 ft above the destination, in standard conditions
+
+Q: Life rafts on an extended over-water flight must still carry everyone in an emergency if:
+A: One raft, the one with the largest rated capacity, is lost
+
+Q: A portable fire extinguisher fitted in the aeroplane must be a type that:
+A: Will not dangerously contaminate the air inside the aeroplane
+
+Q: An aeroplane above 5 700 kg, or with more than nine passenger seats, carries a crash axe or crowbar:
+A: On the flight deck
+
+Q: A passenger aeroplane with 80 passenger seats, carrying passengers, needs how many battery-powered megaphones?
+A: 1
+
+Q: An aeroplane allowed to carry more than 19 passengers shall have:
+A: At least two ELTs, one of which is automatic
+
+Q: In any 365 consecutive days, the maximum cumulative flight time and duty period are:
+A: 1 000 hours of flight time and 1 800 hours of duty
+
+Q: For two pilots, a maximum flight time of 10 hours in any 24 hours goes with a flight duty period of:
+A: 13 hours and one landing
+
+Q: Who makes the final decision on admitting a person to the flight deck?
+A: The commander
+
+Q: A portable electronic device may be used on the aeroplane only when:
+A: It cannot adversely affect the aeroplane systems and equipment
+
+Q: When dangerous goods are on board, the list of those goods must be:
+A: Brought specifically to the pilot-in-command's notice before the flight
+
+Q: An air operator certificate is:
+A: A permit authorising the stated commercial air transport operations
+
+Q: Local night, in these flight-duty rules, is:
+A: A period of 8 hours falling between 2200 and 0800 local time
+
+Q: An air operator certificate remains valid while:
+A: The operator keeps the certification standards under the State of the Operator's continued surveillance
+
+Q: An inspector authorised by the authority may board the aeroplane. The commander may still keep that person off the flight deck when:
+A: In the commander's opinion, access would endanger the aeroplane
+
+Q: Restricted aerodrome operating minima are the normal minima with:
+A: 100 ft added to the decision height or minimum descent height, and 400 m added to the visibility or RVR
+
+Q: The pilot-in-command shall not start an instrument approach when:
+A: The reported RVR or visibility is already below the applicable minimum
+
+Q: An approach has already started, and the reported RVR then falls below minima. You shall not continue it:
+A: Below 1 000 ft above the aerodrome, or into the final approach segment
+
+Q: The landing may be finished below the decision altitude or minimum descent altitude only when:
+A: The required visual reference is established at that height and is kept
+
+Q: For the landing, which runway visual range is always controlling?
+A: The touch-down zone RVR
+
+Q: Special VFR for a commercial air transport aeroplane is:
+A: Not permitted
+
+Q: Where the aeroplane uses fuses, the spares for each rating must be at least:
+A: 10 percent of the number of that rating, or three, whichever is greater
+
+Q: The pressure-altitude source on the aeroplane must resolve height to:
+A: 25 ft (7.62 m), or better
+
+Q: Below the transition level or altitude, flight crew who are on flight-deck duty communicate through:
+A: A boom or throat microphone
+
+Q: A turbo-jet aeroplane above 5 700 kg, or allowed to carry more than nine passengers, should have:
+A: A forward-looking wind-shear warning system, and a ground-proximity warning system with forward-looking terrain avoidance
+
+Q: ACAS II is required on a turbine-engined aeroplane when:
+A: The maximum certificated take-off mass is above 5 700 kg, or it is allowed to carry more than 19 passengers
+
+Q: A reinforced flight-crew compartment door is required on a passenger aeroplane when:
+A: The maximum certificated take-off mass is above 45 500 kg, or there are more than 60 passenger seats
+
+Q: A second universal precaution kit is required when the aeroplane is allowed to carry:
+A: More than 250 passengers
+
+Q: A medical kit, for a doctor or another qualified person, is required when:
+A: The aeroplane may carry more than 100 passengers and the sector is longer than two hours
+
+Q: In the standard-atmosphere table in this chapter, 700 hPa, 620 hPa and 376 hPa are about:
+A: 10 000 ft, 13 000 ft and 25 000 ft
+
+Q: The compartment pressure will stay between 700 hPa and 620 hPa for more than 30 minutes. Stored oxygen must then cover:
+A: All the crew, and 10 percent of the passengers, for that time beyond 30 minutes
+
+Q: A 10-minute oxygen supply for the people in the passenger compartment is required when the flight-altitude pressure is below 376 hPa, or when:
+A: The aeroplane cannot descend safely within four minutes to a flight altitude where the pressure is 620 hPa
+
+Q: A pressurised aeroplane that is meant to fly where the outside pressure would be below 376 hPa must have:
+A: A device that gives the flight crew a positive warning of dangerous loss of pressurisation
+
+Q: Protective breathing equipment for a flight-crew member on flight-deck duty must be able to protect the eyes, nose and mouth and supply oxygen for at least:
+A: 15 minutes
+
+Q: Contingency fuel is 5 percent of the planned trip fuel, and it must not be less than fuel for:
+A: Five minutes at holding speed, 1 500 ft above the destination, in standard conditions
+
+Q: A flight planned with no destination alternate carries fuel to fly for:
+A: 15 minutes at holding speed, 1 500 ft above the destination, in standard conditions
+
+Q: Fuel for a turbine aeroplane to an isolated aerodrome includes:
+A: Two hours at normal cruise consumption above the destination, including the final reserve
+
+Q: Discretionary fuel is:
+A: Extra fuel the pilot-in-command decides to carry
+
+
+===== special-ops 39 =====
+
+Q: Dangerous goods on passenger aircraft are:
+A: Regulated; only permitted items under the Technical Instructions / operator approval
+
+Q: Dangerous goods on an aircraft must be:
+A: Carried only if packed, declared and accepted as per the applicable DG regulations
+
+Q: ICAO Annex 18 and the Technical Instructions cover:
+A: Safe transport of dangerous goods by air
+
+Q: A spare lithium battery in passenger cabin baggage is a risk because it can:
+A: Thermal-runaway / fire if damaged or shorted
+
+Q: Who may accept dangerous goods for air transport?
+A: Trained, authorised staff following the Technical Instructions and operator approval
+
+Q: The PIC is given information on DG on board (NOTOC) so that:
+A: In an emergency they know what is where and what the fire services face
+
+Q: Dry ice in the cabin/hold is a DG concern mainly because it:
+A: Releases CO₂ gas and can reduce oxygen in a confined space
+
+Q: A windshear warning on approach should make you:
+A: Be ready to go around, add the recommended speed, and delay if the cell is on short final
+
+Q: Volcanic ash in the engine is a reason to:
+A: Avoid the cloud, follow the QRH if you enter it, and treat SIGMET/ASHTAM as real
+
+Q: Dangerous goods by air are governed internationally by:
+A: Annex 18 and the ICAO Technical Instructions
+
+Q: A UN number on a dangerous-goods document identifies:
+A: The substance or article in the international list
+
+Q: Packing group I, compared with groups II and III, means:
+A: The highest danger of the three groups
+
+Q: The NOTOC is:
+A: The written notice to the captain of dangerous goods on board, including where they are loaded
+
+Q: Spare lithium batteries belonging to a passenger belong:
+A: In carry-on baggage, protected against short circuit, not in the hold
+
+Q: An operator may carry dangerous goods as cargo only if:
+A: The operator is approved and the goods are accepted, packed, and documented under the Instructions
+
+Q: On a windshear escape, the usual aeroplane response is:
+A: Maximum thrust, follow the escape guidance, and leave the configuration alone until clear
+
+Q: A microburst on short final is best handled by:
+A: Going around early, rather than trying to salvage a landing through the outflow
+
+Q: Volcanic ash is avoided because it:
+A: Melts in the engine and can flame out the aircraft, and it abrades the airframe and the windshield
+
+Q: An ASHTAM is issued to warn operators about:
+A: Volcanic ash hazard to aviation
+
+Q: Mountain-wave conditions often show as:
+A: Lenticular cloud and rotor cloud, with strong up and down drafts on the lee side
+
+Q: Wake turbulence is strongest behind an aircraft that is:
+A: Heavy, slow, and clean
+
+Q: A light aircraft following a heavy departure should expect:
+A: More wake separation than a heavy following a heavy
+
+Q: After a suspected bird strike you should:
+A: Tell ATC, assess the handling and the instruments, and have the aircraft inspected if there is any sign of damage
+
+Q: If a laser is aimed at the cockpit you should:
+A: Look away, fly on instruments, and report the location to ATC
+
+Q: When RVSM equipment fails in the band, ATC will treat the aircraft as:
+A: Non-RVSM, and apply 2 000 ft or another separation
+
+Q: EDTO, the idea once called ETOPS, is:
+A: An approval to fly a twin, or other aircraft, further from an adequate aerodrome than the basic threshold time
+
+Q: An EDTO alternate has to be:
+A: Adequate and, for the planned window, at or above the required weather minima
+
+Q: A Category II approach, compared with Category I, has:
+A: A decision height below 200 ft but not below 100 ft, and a lower RVR
+
+Q: Category III operations are those with:
+A: A decision height below 100 ft, or no decision height, and RVR below the Category II figure
+
+Q: During low-visibility operations the ILS critical and sensitive areas are protected so that:
+A: Aircraft and vehicles do not distort the localiser or glideslope signal
+
+Q: A runway is contaminated when a significant part of it, in the ICAO sense, is covered by:
+A: More than 3 mm of water, slush, loose snow, or compacted snow or ice
+
+Q: A braking-action report of NIL means:
+A: Do not plan to land or take off using that surface
+
+Q: The clean-aircraft idea in winter operations means:
+A: Critical surfaces are free of frost, snow, and ice before take-off, except as the flight manual allows
+
+Q: Holdover time starts when:
+A: The final anti-icing application begins, and it depends on the fluid and the precipitation
+
+Q: Penetration of a thunderstorm in an airliner is:
+A: Not an accepted procedure; avoid the cell by a wide margin
+
+Q: CFIT is:
+A: A controlled flight into terrain, water, or an obstacle, with a serviceable aircraft
+
+Q: A GPWS PULL UP warning is met by:
+A: An immediate maximum-thrust climb at the escape attitude, wings level, until the warning stops
+
+Q: A TCAS resolution advisory that conflicts with an ATC climb clearance is flown by:
+A: Following the RA, then telling ATC
+
+Q: De-icing fluid on a wing must be:
+A: The type approved for the conditions, applied so that both wings are treated as the procedure requires
+
+
+===== communications 38 =====
+
+Q: The spoken word for the distress signal is:
+A: MAYDAY
+
+Q: If you hear a transmission that is unclear, a useful reply is:
+A: SAY AGAIN
+
+Q: Read-back is required for, among other items:
+A: Clearances, runway, SSR code, and other safety-critical items in the radiotelephony rules
+
+Q: SELCAL is used to:
+A: Call a particular aircraft on HF/VHF so the crew can listen on speaker less often
+
+Q: A typical VHF air-band frequency range taught for civil use is about:
+A: 118–137 MHz
+
+Q: WILCO means:
+A: I have received your message, understand it, and will comply
+
+Q: A radio failure in VMC, as a typical rule of thumb taught with Annex 2, is to:
+A: Continue VMC and land at a suitable aerodrome
+
+Q: 121.5 MHz is:
+A: The international VHF emergency / guard frequency
+
+Q: MAYDAY is the spoken signal for:
+A: Distress, meaning grave and imminent danger requiring immediate assistance
+
+Q: PAN PAN is:
+A: The urgency signal
+
+Q: SECURITE is used to announce:
+A: A safety message such as a navigational or weather warning
+
+Q: 121.5 MHz is:
+A: The international VHF emergency frequency
+
+Q: 243.0 MHz is:
+A: The UHF guard frequency, used especially by military stations
+
+Q: SELCAL allows a centre to:
+A: Call one aircraft on HF or VHF with a code, so the crew need not listen to every transmission on the speaker
+
+Q: CPDLC is:
+A: Controller-pilot data link, used to pass clearances as text where the service is provided
+
+Q: Items that must be read back include:
+A: Clearances, runway instructions, levels, headings, speeds, altimeter settings, and SSR codes
+
+Q: A conditional line-up clearance may be acted on only when:
+A: You have the stated traffic in sight and the condition is clear
+
+Q: WILCO means:
+A: I have received your message, I understand it, and I will comply
+
+Q: ROGER means:
+A: I have received all of your last transmission
+
+Q: AFFIRM and NEGATIVE are used for:
+A: Yes and no
+
+Q: UNABLE means:
+A: I cannot comply with that instruction
+
+Q: STANDBY means:
+A: Wait, I will call you back
+
+Q: SAY AGAIN is the request to:
+A: Repeat all, or the part you specify, of the last transmission
+
+Q: If the radio fails in VMC, the usual rule is to:
+A: Stay in VMC, land at the nearest suitable aerodrome, and tell ATC by any means
+
+Q: If the radio fails in IMC on an IFR flight, you should:
+A: Squawk 7600 and follow the radio-failure procedure published for that airspace and your clearance
+
+Q: Transponder code 7600 means:
+A: Radio failure
+
+Q: HF is used mainly because it:
+A: Can cover long ranges beyond VHF line of sight, including oceanic tracks
+
+Q: VHF aeronautical range is limited because the waves are:
+A: Essentially line of sight, so range grows with the height of both antennas
+
+Q: On first contact you use:
+A: The full callsign as filed or as painted on the aircraft
+
+Q: When ATC tells you to contact the next unit, you:
+A: Read back the frequency, select it, and check in with your callsign
+
+Q: A blind transmission is made when:
+A: You believe your transmitter works but you are not receiving a reply
+
+Q: A listening watch means:
+A: You keep the assigned frequency open and answer calls directed to you
+
+Q: ATIS is:
+A: A continuous broadcast of aerodrome information, identified by a letter
+
+Q: VOLMET is:
+A: A scheduled broadcast of meteorological reports for a list of aerodromes
+
+Q: The order of priority among the three spoken warnings is:
+A: Distress, then urgency, then safety
+
+Q: If you hear a MAYDAY and nobody answers, you should:
+A: Acknowledge, relay if you can, and give way
+
+Q: A frequency readback is required so that:
+A: A wrong selection is caught before you disappear from the previous unit
+
+Q: Standard phraseology is used instead of plain chat because:
+A: The meaning stays stable across accents and workload
+
+
+===== accident 37 =====
+
+Q: ICAO Annex 13 deals with:
+A: Aircraft accident and incident investigation
+
+Q: ICAO Annex 13 is about:
+A: Accident and incident investigation
+
+Q: After an accident, wreckage should generally be:
+A: Left undisturbed except to save life, protect the public, or as the investigator allows
+
+Q: The PIC’s duty after an accident, when able, includes:
+A: Protecting the injured so far as practicable and reporting as required
+
+Q: A serious incident is investigated because:
+A: It nearly became an accident and the lessons still matter
+
+Q: Cockpit voice and flight data recorders after an accident are:
+A: Protected investigation records; do not tamper
+
+Q: Annex 13 is about:
+A: Aircraft accident and incident investigation
+
+Q: Annex 13 is the SARP on:
+A: Aircraft accident and incident investigation
+
+Q: The purpose of an Annex 13 investigation is:
+A: Prevention of future accidents and incidents
+
+Q: In India, the body that investigates aircraft accidents under this system is:
+A: The Aircraft Accident Investigation Bureau
+
+Q: The State that conducts the investigation is normally:
+A: The State of Occurrence
+
+Q: Notification of an accident should be made:
+A: As soon as possible to the authority, with the place, the aircraft, the souls on board, and the hazards
+
+Q: Wreckage should be left in place except when you must:
+A: Rescue people, prevent fire, or remove a danger
+
+Q: Cockpit voice and flight data recorders after an accident should be:
+A: Preserved and removed only by the investigation authority
+
+Q: A serious incident is:
+A: An occurrence in which an accident nearly happened, such as a near CFIT or a runway incursion with real collision risk
+
+Q: An accident, as distinct from an incident, involves:
+A: Fatal or serious injury, or substantial damage to the aircraft, or the aircraft missing, in the circumstances the definition states
+
+Q: Mandatory reporting of accidents and serious incidents applies to:
+A: The crew, the operator, and the other persons the rule names
+
+Q: Cockpit voice recordings are protected so that:
+A: They are used for the investigation and not for routine public blame
+
+Q: The investigator-in-charge is:
+A: The person appointed by the State of Occurrence to run the investigation
+
+Q: An accredited representative is appointed by:
+A: The State of Registry, the Operator, the Design, or the Manufacture, to take part in the investigation
+
+Q: ADREP is:
+A: The ICAO accident and incident data reporting system
+
+Q: A go-team is:
+A: The group the investigation authority sends to the site
+
+Q: The first duty of the PIC after an accident on the ground is:
+A: The safety of the people, including evacuation if it is needed
+
+Q: If dangerous goods were on board an aircraft that has crashed, the PIC or the operator must:
+A: Tell the rescuers and the investigator what they are and where they were loaded
+
+Q: Crew statements to the investigator should be:
+A: Factual, given to the appointed investigator, without a public theory of the cause
+
+Q: Flight recorders are removed from a wreckage by:
+A: Persons authorised by the investigator, so the record is not damaged
+
+Q: A safety recommendation from an investigation is:
+A: A proposal to prevent a repeat, addressed to the authority or the operator who can act
+
+Q: Securing an accident site includes:
+A: Keeping unauthorised people out and protecting dangerous wreckage
+
+Q: The operator cooperates with the investigation by:
+A: Producing records, crew, and wreckage access as the investigator asks
+
+Q: A near mid-air collision that required an avoidance manoeuvre is reported as:
+A: A serious incident
+
+Q: Fire or smoke in the aircraft in flight, even when it is extinguished, is:
+A: A reportable serious occurrence
+
+Q: The State of the Operator and the State of Registry are notified because:
+A: They have a direct interest and may appoint accredited representatives
+
+Q: Photographs of the untouched wreckage matter because:
+A: They freeze the evidence before anything is moved for rescue or recovery
+
+Q: A pilot who suspects an accident was caused by a particular component should:
+A: Tell the investigator the facts, and leave the finding to the investigation
+
+Q: Family and media questions about why the aircraft crashed are answered by:
+A: The investigation authority, not by a cockpit theory at the barrier
+
+Q: An incident that is not serious is still worth reporting when:
+A: The operator or the State system asks for that class of event, because the trend matters
+
+Q: After an accident the PIC still has to:
+A: Take reasonable steps to preserve the aircraft, the recorders, and the documents

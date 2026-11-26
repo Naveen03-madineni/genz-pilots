@@ -1,0 +1,141 @@
+CHAPTER 15 OLD 35
+1. Log books of a professional pilot must be:
+   OLD ANSWER: Maintained as required by Aircraft Rules and produced when demanded by DGCA
+2. Flying under the influence of alcohol is:
+   OLD ANSWER: Prohibited; bottle-to-throttle rules and fitness for duty apply
+3. A type rating is required when:
+   OLD ANSWER: The aircraft is of a type for which the Rules require a type rating (typically complex / multi-crew types)
+4. English Language Proficiency (ELP) for pilots is related to:
+   OLD ANSWER: ICAO language standards for radiotelephony
+5. A type rating is required when:
+   OLD ANSWER: The aircraft needs a type rating under the Rules (typically more complex / certified types)
+6. English Language Proficiency (ELP) for radiotelephony must be:
+   OLD ANSWER: At the level required for the privileges you exercise, and current
+7. A personal flying log book is used to:
+   OLD ANSWER: Record flight time and experience as required for licences and recency
+8. Recency for carrying passengers typically requires, in principle:
+   OLD ANSWER: Recent take-offs and landings (and night recency at night) as in the Rules/CAR
+9. Consuming alcohol before acting as a crew member is:
+   OLD ANSWER: Restricted by a ‘bottle to throttle’ time and a blood-alcohol limit in the Rules
+10. A student pilot licence allows the holder to:
+   OLD ANSWER: Fly solo only as authorised on that licence, without carrying passengers for hire
+11. The usual ICAO minimum age for a private pilot licence on aeroplanes is:
+   OLD ANSWER: 17
+12. FATA is:
+   OLD ANSWER: A Foreign Aircrew Temporary Authorisation issued by DGCA
+13. Class 1 and Class 2 medical certificates line up, in ordinary use, as:
+   OLD ANSWER: Class 1 for CPL and ATPL privileges, Class 2 for PPL
+14. If the medical certificate expires on Tuesday, on Wednesday the pilot:
+   OLD ANSWER: Must not exercise the privileges
+15. ICAO English language proficiency Level 4 is:
+   OLD ANSWER: Operational, the minimum for international radiotelephony privileges
+16. Compared with Level 4, Level 6 English is:
+   OLD ANSWER: Expert, and many States do not require routine re-testing
+17. A type rating differs from a class rating because a type rating is:
+   OLD ANSWER: For one specified aircraft type
+18. To carry passengers at night, a private pilot normally needs:
+   OLD ANSWER: Night training or a night rating as the State requires, plus recent night take-offs and landings
+19. A flight instructor may teach for a licence or rating only if:
+   OLD ANSWER: The instructor holds the instructor rating and is current for that instruction
+20. Pilot-in-command time in the log book is time when:
+   OLD ANSWER: You were designated and acting as PIC
+21. To carry passengers, the usual recency rule is:
+   OLD ANSWER: Three take-offs and three landings in the preceding 90 days
+22. Instrument privileges stay usable only if:
+   OLD ANSWER: The rating is valid and the recent-experience or proficiency-check requirement is met
+23. Flight time that counts toward a licence must be recorded in:
+   OLD ANSWER: The personal log book in the form DGCA prescribes
+24. A licence that is still inside its printed validity does not let you fly if:
+   OLD ANSWER: The medical, or a required rating, has expired
+25. Converting a foreign professional licence to an Indian licence normally requires:
+   OLD ANSWER: DGCA examination, a skill test, a medical, and verification, as the CAR states
+26. CRM training for commercial crew is:
+   OLD ANSWER: Initial and recurrent training in using the whole crew and other resources
+27. Dangerous-goods training for crew is required so that they can:
+   OLD ANSWER: Recognise and respond to dangerous goods, including items passengers try to carry
+28. A difference between two variants of a type may be covered by:
+   OLD ANSWER: Differences training, if the authority accepts that in place of a new type rating
+29. Multi-crew cooperation is required before a pilot acts as:
+   OLD ANSWER: A flight-crew member of a multi-pilot aircraft in commercial air transport
+30. An examiner privilege is:
+   OLD ANSWER: A separate authority to conduct tests, not something every instructor holds
+31. Recent experience for a co-pilot carrying passengers counts when:
+   OLD ANSWER: The take-offs and landings were made as the pilot flying, in the seat and the aircraft category the rule requires
+32. A rating that is not entered on the licence:
+   OLD ANSWER: Cannot be used
+33. Flying for remuneration on a PPL is:
+   OLD ANSWER: Outside the privileges
+34. The holder of a CPL who has not kept the type or class rating current:
+   OLD ANSWER: May not exercise that rating until it is renewed or the check is done
+35. A pilot who does not meet the ELP requirement:
+   OLD ANSWER: Must not exercise privileges that require radiotelephony
+
+CHAPTER 16 OLD 34
+1. A Minimum Equipment List (MEL) allows dispatch:
+   OLD ANSWER: With certain inoperative items only if the MEL and any conditions are followed
+2. If an Airworthiness Directive (AD) applicable to your aeroplane is not complied with by the limit:
+   OLD ANSWER: The aircraft should not be flown until it is complied with or an approved means is used
+3. A Minimum Equipment List (MEL) lets you:
+   OLD ANSWER: Dispatch with certain inoperative items under stated conditions, if an MEL is approved for that aircraft
+4. Who certifies that maintenance has been carried out so the aircraft may return to service?
+   OLD ANSWER: An authorised licensed engineer / approved organisation, as required
+5. Flying with a known defect that is not allowed by MEL/CDL or the Rules is:
+   OLD ANSWER: An airworthiness and ops offence
+6. An airworthiness review certificate, where the system uses one, is:
+   OLD ANSWER: The periodic confirmation that the aircraft still meets the conditions of the C of A
+7. The certificate of registration differs from the certificate of airworthiness because it records:
+   OLD ANSWER: Nationality, marks, and the registered owner
+8. The MEL is:
+   OLD ANSWER: The operator list of equipment that may be inoperative, based on the MMEL and approved for that operator
+9. The MMEL is:
+   OLD ANSWER: The master list from the State of design, from which the operator MEL is drawn
+10. The CDL covers:
+   OLD ANSWER: Missing external parts, with the performance penalties that go with them
+11. A certificate of release to service is issued to show that:
+   OLD ANSWER: The maintenance just done was completed to the approved data by an authorised person
+12. A continuing-airworthiness management organisation differs from a maintenance organisation because the CAMO:
+   OLD ANSWER: Manages the programme, the records, and the airworthiness review
+13. An ageing-aircraft programme exists to:
+   OLD ANSWER: Inspect structure and control corrosion as the airframe grows older
+14. A compass swing is carried out to:
+   OLD ANSWER: Find the deviation and write a correction card for the magnetic compass
+15. The weight and balance schedule tells the crew:
+   OLD ANSWER: The empty weight, the centre of gravity, and the limits for loading
+16. The aircraft radio station licence is:
+   OLD ANSWER: A separate authority to carry and use the radio, not the same document as the C of A
+17. A noise certificate, or the equivalent statement, shows compliance with:
+   OLD ANSWER: The noise standards of Annex 16 for that aircraft
+18. An ELT required for carriage is:
+   OLD ANSWER: A 406 MHz beacon, coded to the aircraft, that can alert satellites after an impact
+19. GPWS or TAWS is required on turbine aeroplanes above the Annex 6 threshold so that the crew get:
+   OLD ANSWER: A warning of terrain closure, excessive sink, or a bad glideslope
+20. ACAS II, the TCAS used in airline operations, is required so that:
+   OLD ANSWER: The crew receive traffic advisories and resolution advisories around other transponder-equipped aircraft
+21. A flight data recorder is carried to:
+   OLD ANSWER: Record flight parameters for an investigation
+22. A cockpit voice recorder is there to:
+   OLD ANSWER: Preserve cockpit sounds and voices for an investigation, not for routine discipline
+23. A defect may be deferred only if:
+   OLD ANSWER: The MEL or CDL allows it, and the repair interval and any placard or maintenance action are respected
+24. Before flight after maintenance, the aircraft needs:
+   OLD ANSWER: A maintenance release or CRS from an authorised person
+25. A permit to fly, or special flight permit, is:
+   OLD ANSWER: Authority to fly an aircraft that does not meet the full C of A, for a stated purpose and under stated conditions
+26. An airworthiness directive is:
+   OLD ANSWER: A mandatory instruction to inspect or modify, issued because of an unsafe condition
+27. The approved maintenance programme sets:
+   OLD ANSWER: What is inspected, and at which hours, cycles, or calendar time
+28. An open defect in the technical log:
+   OLD ANSWER: Must be cleared or properly deferred before flight
+29. A mandatory life limit on an engine or a component:
+   OLD ANSWER: Must be respected even if the part looks serviceable
+30. A modification that affects the approved design needs:
+   OLD ANSWER: Approved data and a proper embodiment record
+31. Fuel or oil leaking onto the ramp is:
+   OLD ANSWER: A defect to be assessed before flight, not a stain to wipe and forget
+32. RVSM approval of the aircraft is lost for practical purposes when:
+   OLD ANSWER: The required altimetry or autopilot height-hold is unserviceable
+33. The journey log is an airworthiness and operations record of:
+   OLD ANSWER: The flight, the crew, and the times, kept in the form the authority accepts
+34. Duplicate inspection of a vital control, where the rules require it, means:
+   OLD ANSWER: A second qualified person checks the work before the release

@@ -1,10 +1,11 @@
-const CACHE = "genz-pilots-v34";
+const CACHE = "genz-pilots-v53";
 const ASSETS = [
   "./",
   "./index.html",
   "./css/style.css",
   "./js/app.js",
   "./js/questions.js",
+  "./js/concept-videos.js",
   "./manifest.json",
   "./icons/icon.svg",
   "./icons/airliner.svg",
@@ -14,8 +15,6 @@ const ASSETS = [
   "./icons/glider.svg",
   "./icons/balloon.svg",
   "./icons/seaplane.svg",
-  "./sounds/landing.wav",
-  "./sounds/crash.wav",
 ];
 
 self.addEventListener("install", (event) => {

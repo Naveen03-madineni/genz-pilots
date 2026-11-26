@@ -1,0 +1,758 @@
+
+---537---
+(Ref: [CAO ANNEXUTE10, DOC 4444, AIP INDIA)
+VFR COMMUNICATIONS
+Definitions
+See chapter 1 of volume 1 for definitions and abbreviations.
+Commonly Used Abbreviations Specific to R/T:
+Some abbreviations, which by their common usage have become part of aviation
+terminology, may be spoken using their constituent letters rather than the spelling
+‘alphabet, for example, ILS, QNH, RVR. ete.
+‘Q-eode groups commonly used in RTF air-ground communications :
+| | Do vou intend to ask me for a series of howrings? | | intend to ask you for a series of bearings.
+JDM | Witt you indicate the MAGNETIC heading for | The MAGNETIC hoading for you to vteer tn
+) | tie to steer towards you fer...) with mo wind? reach me (or ..) with no wind waa ,,, degrees
+fat... hours),
+(SDE | What is my MAGNETIC hearing from you for Your MAGNETIC bearing from me for from...)
+} from ...¥? wae ... degrees (at ... hours).
+| i What should I set on the subscale of my Tf you ect the subscale of your altimeter to read
+| allimeter ao that the instrument would indicate | .., millibara, the instrument would indicate |
+| ts height above the reference elevation being its height above aerodrome elevation (above
+used? threshold, runway oumber ...),
+| The magnetic direction (or number) of the
+Pl) What ia the magnetic direction (or number) of | runway to be used is...
+| the runway to be used? Note— The runway number is indicated by a
+two-figure group and the mapmetic direction
+by a three-figure group.
+527
+
+---538---
+AIR REGULATIONS
+CC
+) May T land using ... (procedure or facihtyi? You may land using ....(proceda; © or
+On landing at... (place) at .,. he “a
+What indication will my altimeter give on sub-scale being set to 1013.2 millibar
+landing at ... (place) at ... hours, my eub-scale inches), your altimeter will indicate _
+being set to 1015.2 millibara (29.92 inches}? (figures and writs). =
+Li you set the subscale of yours cia '
+.. millibara, the instrument wo id ind i
+What should | set on the subscale of my elevation if your aircraft were ont WE ;
+] altimeter so that the instrument would indicate | my station at ... hours, ir
+its elevation if my aircraft were on the ground =| Note:-— When the setting is given in hem
+at your etation? of inch the abbreviation INS is used te
+the units. ‘3
+What is my TRUE bearing from you? Your TRUE bearing from me is ,.. deg
+jor hours, “a
+ATH | What is my TRUE bearing from... (call sign}? or i
+or Your TRUE bearing from ... (callsign
+What is the TRUE bearing of... (call sign) from | degrees at ... hours. :
+_.. (call sign)? or a
+The TRUE bearing of ... (call sign) fro
+(eall sign) was .. degrees at... how a.
+Wd | Will you indicate the TRUE track to reach you | The TRUE track to reach me (or i a
+for ...)? at ... hours, _
+
+Categories of Messages
+
+a) Distress messages, distress calls, and distress traffic (MAY DAY). :
+
+b) Urgency messages: Urgency message, including message preceded by the
+transports signals (PAN PAN or PAN PAN MEDICAL).And securite (SEC)
+SECURITE, SECURITE).
+
+c) Communications relating to direction finding 7
+
+d) Flight safety messages
+
+e) Meteorological messages
+
+f) Fhgeht Regularity messages
+
+a28
+
+---539---
+i,
+COMMUNICATIONS
+eneral Operating Procedures
+Aireral Air India 235 Air India TOO TREE FIFE
+call SET
+y I 7 ve |
+a 100
+mete: QNH nine eight four QNH NINor AIT FOWor |
+i
+529 j
+
+---540---
+AIR REGULATIONS
+Ail numbers used in the transmission of altitude, height, cloud height, v4
+and runway visual range information which contain whole bundn
+whole thousands shall be transmitted by pronouncing each digit in the
+of hundreds or thousands followed by the word HUNDRED or ' ‘OUS
+appropriate. Combinations of thousands and whole hundreds shall be tray
+by pronouncing each digit in the number of thousands followed by the
+THOUSAND and the number of hundreds followed by the ward 3) d HUND
+Transmission of Time: Time Statement
+When transmitting time, only the
+minutes of the hour are normally 0920 (2:20 AM) ae paree e..
+required. However, the hour should be or 4n-RO NIN-er TOG GES
+d if there is F ibili
+marie ore 18 any possibility Of | | 643.(4:43P.M) FOW-er TREE |
+; ar WUN SIX FOW-er TRE
+Time checks shall be given to the | 175994
+nearest half minute. Coordinated
+Universal Time (UTC) is to be used at (5:54:21 P.M.) FIFE TREE AND A
+all times, unless specified. 2400 hours HALF
+designates midnight, the end of the ee
+day, and 0000 hours the beginning of or WUN SEVEN FIFE
+ee TREE AND A HALF
+Phrase Meaning
+Li derstood this message.” =
+APPROVED: “Permission for proposed action grant
+BREAK: “[ hereby indicate the separation between
+portions of the message.”
+To be used where there is no clear distinen
+between. the text and other portions of the
+message,
+BREAK BREAK: “I hereby indicate the separation betwi
+messages transmitted to different aire
+530
+
+---541---
+COMMUNICATIONS |
+Phrase Meaning |
+: Saas “Annul the previously transmitted clearance.”
+NGING TO: When transferring to a pilot-to-controller
+E channel: Aircraft: CHANGING TO...
+(air traffic services unit concerned)
+¢ “Examine a system or procedure.”
+Not to be used in any other context. No answer
+; is normally expected.
+AR “Authorized to proceed under the conditions
+‘ specified,
+)FOR IMMEDIATE | Taxi immediately to runway and commence
+q “I request verification of: clearance,
+mo “Establish communications with...”
+oe
+EC ON: “An error has been made in this transmission
+i (or message indicated).
+The correct version 1s8..°
+ON, SAY AGAIN: | Ifa correction can best be made by repeating
+; phrase “CORRECTION, I SAY AGAIN” before
+} transmitting the message a second time.
+ate |
+
+---542---
+AIR REGULATIONS
+Phrase Weaning ‘
+LANDED: After landing: i
+Aircraft: LANDED . . . (location) . . . (tim
+oxo, titan teens
+Note: The phrase “GO AHEAD” has been deleted. In its place the
+of the calling aeronautical station’s call sign followed by the answ
+aeronautical stations’s call sign shall be considered the invitatu
+proceed with transmission by the station calling. 1
+abe
+
+---543---
+|
+COMMUNICATIONS
+Phrasé Meaning
+4 “No” or “Permission not granted” or
+| “That is not correct” or “Not capable”,
+Tf, in checking the correctness of a read back,
+an operator notices incorrect items, he shall
+TIVE, I SAY AGAIN: transmit the words “NEGATIVE I SAY i
+9 AGAIN” at the conclusion of the read back
+followed by the correct version of the items
+concerned,
+the prescribed call followed by the words
+“OPERATIONS NORMAL’,
+“My transmission is ended, and I expect a
+response from you.”
+Not normaily used in VHF communications |
+“This exchange of transmissions is ended .
+and no response is expected.”
+|
+LACK “Repeat all, or the specified part, of this |
+message back to me exactly as received,”
+7 “A change has been made to your last |
+: your previous clearance or part thereof.”
+. ‘T should like to know...” or
+“I wish to obtain...”
+533
+
+---544---
+AIR REGULATIONS
+Phrase Meaning
+ROGER: “I have received all of your last tra
+Under no circumstances to be | used
+a question requiring "READ BACK*,
+direct answer in the affirmative (AF
+negative (NEGATIVE), “
+SAY AGAIN: “Repeat all, or the following part, of your!
+SAY AGAIN...(item), SAY transmission,”
+AGAIN all after, SAY AGAIN
+all before, SAY AGAIN all
+between...and...
+SPEAK SLOWER: “Reduce your rate of speech.”
+STANDBY: “Wait and I will call you.”
+The caller would normally re-establigh
+contact if the delay is lengthy. STAND 3Y
+net an approval or denial,
+UNABLE / IMPOSSIBLE: “Teannot comply with your request
+by a reason.) "To indicate that a re
+not be complied with, or that a reque
+maneuver can not be executed,”
+WILCO (Abbreviation for “I understand your message and —
+“will comply”): | will comply with it.” a
+WORDS TWICE: “a) As a request; Communication is di fieul
+Please send every word, or group of wands,
+twice,”
+b) As information: “Since communication ®
+difficult, every word, or group of words,
+in this message will be sent twice.”
+bad
+
+---545---
+COMMUNICATIONS
+CALL SIGNS FOR AERONAUTICAL STATIONS:
+Area Control Centre |
+Upper/Lower Control Area
+Approach Control
+Approach Control Radar/
+Area Control Radar
+Aerodrome Control
+Surface Movement Control
+Radar (in general)
+Precision Approach Radar
+Direction-finding Station
+Flight Information Service
+Clearance Delivery
+Apron Control
+Company Dispatch
+Aeronautical Station
+Flow Control 3
+_ READ BACK AND ACKNOWLEDGEMENT REQUIREMENTS
+i Back Requirements:
+he flight crew shall read back to the air traffic controller safety-related parts of
+‘arances and instructions which are transmitted by voice. Information and items
+eluded below may be acknowledged by Aircraft call sign or by an abbreviated
+INH is always read back. Following items shall always be read-back:
+Al route clearance;
+Clearances and instructions to enter, land on, take off on, hold shart of, cross
+taxt and back track on any runway; and
+Odd
+
+---546---
+AIR REGULATIONS
+ec) Runway-in-use, altimeter settings, SSK codes, level ins ‘ions, |
+and speed instructions and, whether issued by the controller or cont,
+ATIS broadcast, transition levels. a
+Transfer of Communication
+
+An aircraft will normally be advised by the appropriate aeronautical gt
+change from one radio frequency to another in accordance with agreed pre red :
+
+In the absence of such advice, the aircraft shall notify the aeronautical
+before such a change takes place. Aircraft flying in controlled airspace must
+permission from the controlling authority before changing frequency. i
+
+An aircraft may be instructed to standby on a frequency when it is in
+that the ATSU will initiate communications, and to moniter a frequeney on
+information is being broadcast. “a
+Test procedures including readabtlity scale ;
+
+All radio transmissions for test purposes shall be of the minimum dk
+necessary for the test and shall not continue for more than 10 seconds. The rec
+of such transmissions shall be kept to the minimum necessary for the test,
+
+When the tests are made, the following readability scale should be used:
+ee
+
+a) Character corresponding to the registration marking |
+of the aircraft.
+b) The telephony designator of the aircraft operating
+agency, followed by the last four characters of the |
+registration marking of the aircraft,
+c) The telephony designator of the aircraft operating
+agency, followed by the flight identification.
+After satisfactory communication has been established, and provided that no onfu
+is likely to occur, aircraft call signs may be abbreviated as follows:
+536
+
+---547---
+COMMUNICATIONS
+"The first character of the registration and at
+least the last two characters of the call sign,
+The telephony designator of the aircraft operating
+agency, followed by at least the last two
+characters of the call sign.
+The telephony designator of the aircraft operating No
+agency, followed by the flight identification.
+RADAR PROCEDURAL PHRASEOLOGY
+I dentification of Aircraft
+An aircraft must be identified before it can be provided with a radar service.
+ever, the act of identifying aircraft is not a service in itself and pilota should not
+pe that they are receiving a radar service, particularly when they are flying
+ide controlled airspace. When a controller has identified an aircraft he will inform
+pilot, according to the circumstances, of the following:
+Phat the aircraft is identified, and
+if the position of the aircraft.
+he pi ot will be warned if identification is lost, or about to be lost, and appropriate
+da: Surveillance Radar Phrascology:
+‘he pilot must respond to SSR instructions, reading back specific settings.
+Service:
+there it is not self-evident pilots will normally be informed by the controller
+ney are under radar control, advisory or information service.
+Veet ori ng:
+ne) Alt may be given specific vectors to fly in order to establish separation. Pilots
+Mintormed of the reasons for radar vectoring.
+may be necessary for a controller to know the heading ofan aircraft as separation
+be established by instructing an aircraft to continue on its existing heading. |
+‘controller may not know the aircrafts heading but does require the aircraft to |
+! hen Vectoring is complete, pilots will be instructed to resume their own
+™ fven position information and appropriate instructions as necessary.
+acasic ally an aircraft may be instructed to make a complete turn (known as
+Sai 360 degree turn) or given a heading, for delaying purposes or to achieve a
+© spacing behind preceding traffic.
+637
+
+---548---
+AIR REGULATIONS
+
+Traffic Information and Avoiding Action Phraseology: Whenever praet
+information regarding traffic on a possible conflicting path should he riven
+following form: =
+a) Relative bearing of the conflicting traffic in terms of the 12 hour eloele
+
+the aircraft under service is established in a turn, the relative nos: tion
+
+conflicting traffic in relation to cardinal points i.e. northwest, south ete;
+b) =o [Mstance from the conflicting traffic; :
+e) Dhrection of flight of the conflicting traffic; and
+d) Relative speed of the conflicting traffic or the type of aircraft and level if
+
+known. 7
+
+Relative movement should be described by using one of the following ter
+applicable: .
+closing, converging, parallel, same direction, opposite direction, diverging, overt
+crossing left to right, crossing right to left; (if level is known) — 1000 above/bela
+
+The controller will inform the pilot when the conflict no longer exists, —
+
+Avoiding action to be taken by the pilot is given when the controller Poni
+that an imminent risk of collision will exist if action is not taken immediateh
+
+RELEVANT WEATHER INFORMATION TERMS (VFR)
+Aerodrome Weather —
+
+A pilot may obtain weather through many sources such as request from
+Meteorological offices, ATIS, Volmet ete. ‘
+Current Weather Message (METAR,SPEC! and TREND) and Forecasts:
+
+METAR: Aviation Routine weather report
+
+SPECI Aviation selected special weather report.
+
+TREND: Expected changes in next two hours,
+
+TAF: Aerodrome forecast.
+
+ROFOR: Route forecast.
+
+SIGMET Information: Information issued by a meteorological watch 6
+concerning the occurrence or expected occurrence of specified en-route we
+phenomena which may affect the safety of aircraft operations,
+
+AIRMET Information: Information issued by a meteorological wateh
+concerning the occurrence or expected occurrence of specified en-route Weal
+phenomena which may affect the safety of low-level aircraft operations and whie
+not already included in the forecast issued for low-level flights in the flighti forn
+region concerned or sub-area thereof, :
+
+538
+
+---549---
+COMMUNICATIONS
+ds are reported as follows;
+Few at 2000, Scattered at five hundred , scattered cumulonimbus at one thousand,
+en at two thousand five hundred .
+gabove example few equates 1-2 octas scattered equates to 3 or 4 Octas . broken
+es to §— 7 Octas and overcast means 8 octas.
+CAV-OK: When the visibility ig 10 km or more, there is no cloud below 1500
+00 ft) or below the highest minimum sector altitude, whichever is greater, and
+mulor imbus, and there is no precipitation, thunder storm, shallow fog or low
+a: METAR, SPECI and TREND:
+P070200Z 12003KT 2000 BR SKC 10/08 Q1013 NOSIG
+i eather at 0200 on O7(date) surface wind 120 deg 03 kts visibility 2000
+pmist sky clear temp lNdeg Celsius dew point 08 deg Celsius.QNH 1013.
+id no significant change,
+20700304 12003KT 4000 HZ BKNOO4 18/16 1014 TEMPO 3000.
+galurti weather at 0030 on 07 (date) surface wind 120 deg 03 kts visibility
+mis in haze clouds 5-7 octa at 4000 temp 18 deg Celsius dew point 16 deg
+MQNH 1014. Trend vis expected to decrease to 2000 mts.
+Visu Range (RVR)/Visibility/Absolute Minimum:
+tran: mitting the runway visual range the abbreviation RVR will be used
+aig the phonetic word for each letter, e.g. RVR runway 27, 800.The runway
+May be omitted if there is no possibility of confusion.
++ instr mented runway visual range (IRVR) observations are available,
+one reading may be transmitted,
+ind | ‘ommn unications.
+Found communication between aircraft and Indian ATS units are provided
+un d (Voice) over High Frequency (HF) Radio.
+ia (Voice) over Very High Frequency (VHF) Radio.
+Had (Voice) over Ultra High Frequency (UHF) Radio.
+Controlled Air — Ground communication (RCAG) — Por the extended
+J MUEF Radio.
+JLC Service is available at Mumbai, Delhi, Kolkata and Chennai.
+5a9
+
+---550---
+AIR REGULATIONS
+Automatic Terminal Information Service (ATIS),
+ATIS is available in almost all airports in India. Thia broadcast is relat
+terminal aerodrome and is continuous and repetitive,
+Data Link — ATIS (D-ATIS) service is provided through Pre-FANS p
+Please refer chapter 5 for details.
+WEATHER BROADCAST !
+Voice Weather Broadcast (VOLMET) ,
+Meteorological aerodrome reports for certain aerodromes are broad
+specified HF frequencies. The callsign of the VOLMET, frequency, operating
+aerodromes contained within the group, and contents are published in the ATP!
+is presently broadcast by Mumbai and Kolkata stations on HF frequencies,
+The content of a VOLMET broadcast is as follows:
+» Aerodrome identification (e.g. Mumbai/ Kolkata)
+» Surface wind
+» Visibility (Note 1) 4
+» KVR Gf applicable) (Note 1)
+» Weather
+» Cloud (Note 1) ‘
+» ‘Temperature
+» QNH
+» ‘Trend (Gf applicable) ,
+Data Link VOLMET (D-VOLMET) service is provided through Pre-F ANE
+link. Non essential words such as surface wind, visibility etc, are not spoken,
+DISTRESS AND URGENCY PROCEDURES
+Frequencies : Distress traffic shall normally be maintained on the freq
+on which such traffic was initiated until it is considered that better assistance
+provided by transferring that traffic to another frequency. Any other freq she 1 he
+to establish contact with any land/mobile or direction finding station. 4
+* 121.5 / 243 MHz: International VHF/UHF distress frequency.
+* 2182 KHz: International distress frequency. (MF band).
+* 600 KHz: International Maritime distress frequency. 4
+* Special Purpose SSR Codes are 7700 (Emergency), 7600 (Radio Failure) and’
+(Hijack or Other Act of Violence)
+* ELT Transmigsions are on 121.5 Mhz, 243 Mhz and 406 Mhz
+540
+
+---551---
+COMMUNICATIONS
+yrther details on Distess and Urgency procedures please refer Chapter 4, Rules of
+eption Communications: See chapter 4, Rules of the Air,
+f Communications
+The procedures specified above for VFR flights are equally applicable to IFR
+hts. IFR flights will maintain two way communications with ground in all classes
+
+FR flight operating outside controlled airspace shall maintain listening watch
+
+destablish two way communications with ATS unit providing Flight Information
+“j Tu rbulence:
+
+‘Aircraft in the heavy wake turbulence category shall include the word “HEAVY”
+wediately after the aircraft call sign in the initial call to each ATSU. The purpose
+iis call is to confirm the aircraft type and/or wake turbulence category is the same
+hat stated on the flight progress strip. For the A380 the word “SUPER” is to be
+
+dided after the call sign on initial contact.
+wel Reporting:
+All messages relating to an aircrafts climb or descent to a HEIGHT (QFE) or
+NITUDE (QNH) are given in whole numbers, Furthermore, the initia! message
+any such RTF exchange will also include the appropriate QFE or QNH. When
+ansmitting messages containing flight levels (1013.2 hPa) each digit shall be
+smitted separately,
+
+Onee having been given an instruction to climb or descend, a further overriding
+
+Tuction may be given to a pilot.
+
+antent of the Voice Position Reports:
+
+‘Aircraft identification
+
+position
+time
+
+flight level or altitude
+Next position and time over
+
+‘ensuing significant point.
+
+__ Pilots shall give the following meteorological information once in each FIR along
+ith position report at designated MET reporting points on international and national
+ah routes,
+
+641
+
+---552---
+AIR REGULATIONS
+Meteorological Information:
+* air temperature
+* wind direction
+* wind speed
+. turbulence :
+* aircraft icing
+- humidity (if available).
+MODEL AIRREP SPECIAL .
+as appropriate p.
+a
+“special air-report, :
+| 1 | Aircraftidentifcstion | (nterfk identification)
+Positian POSITION (latitude and longitude)
+OVER (nignificand point)
+ABEAM (significant point)
+(significant point) (Bearing) (distance) |
+ED rr eee
+PLIGHT LEVEL {number) or (number) METRES or PRET
+CLIMBING 10 FLIGHT LEVEL, (awiber} or (number) METRE
+DESCENDING TO FLIGHT LEVEL (number) or ruamber) METI
+eel
+cover L
+ee
+=
+I Endurance ENDURANCE (hours and minutes)
+t
+o42
+
+---553---
+ii
+COMMUNICATIONS |
+- PARAMETER TRANSMIT IN TELEPHONY
+' as appropriate
+"Phenomenon encountered or |
+pbserved, prompting a special
+[> Moderate turbulence TURBULENCE MODERATE |
+> Severe turbulence TURBULENCE SEVERE \
+> Moderate icing ICING MODERATE
+Seve icing ICING SEVERE
++ Severe mounbiin wave MOUNTAIN WAVE SEVERE |
+[> Thunderstorms wishout bail THUNDERSTORMS
+> Thun erstorins with hail THUNDERSTORMS WITH HAIL |
+. ‘Heavy dust sand storm DUST STORM or SAND STORM HEAVY
+> Volcanic ash cloud VOLCANIC ASH CLOUD .
+(} Pre-eruption volcanic activityor | PRE-ERUPTION VOLCANIC ACTIVITY or VOLCANIC ERUPTION t
+| -Foleante eruption sl
+Run breaking action:
+> Good Goon |
+[> Good! tn Medium 6000 TO MEDIUM :
+om der MEDIUM |
+® Mediom to Pour MEDIUM TO POOR |
+Less than Poor LESS THAN POOR
+dition for transonic and supersonic flights moderate turbulence or hail or
+omimbus clouds are included.
+fen in Radiotelephony: Air Rep Special Air India 213 Position zero six |
+fadial of DPN VOR at seventy five DME fix zero one three two Flight Level
+ine Zero climbing to Flight Level three five zero thunderstorm with hail. i
+ag Specifications apply: ' |
+F| Breaking deceleration is normal for the wheel breaking effort "
+_ | applied and directional control is normal. Ih
+q Breaking deceleration or directional control is between Good and |
+__| Medium |
+| i Breaking deceleration is noticeably reduced for the wheel breaking
+|__| effort applied or directional control is noticeably reduced.
+q Breaking deceleration or directional control is between Medium and |
+1 | Poor. i
+— | Breaking deceleration is significantly reduced for the wheel
+breaking effort applied or directional control is significantly
+_j reduced.
+543
+
+---554---
+ATR REGULATIONS
+COMMUNICATION FAILURE PROCEDURE
+Please refer chapter 4 Rules of the Atr.
+General Principles of VHF propagation and allocation of frequencies ;
+Wave energy is of a continuous nature in that it consists of many waves, one follow
+the other at regular intervals, with wave cycle repeating itself over and over again ag
+wave motion passes a given point. A cork floating on water would move up and down ag
+water waves pass. Note that the water itself does not move out horizontally with waye
+Wave motion can be discussed in fairly simple terms, the main ones being:
+* Wavelength(i): the length of one single wave (or of one complete cycle):j
+also the distance traveled by the wave during transmission of one cycle;
+* Frequency(F): the number of completed waves (or cycles) passing a pom
+one second:
+* Amplitude: the distance from one extremity of the oscillation to the off
+commonly referred to as ‘peak to peak’. :
+CURRENT
+-
+TIME
+AMPLITUDE ] ra
+F
+i C
+Fas Fu T .
+Where C= 3210" my sec (seed of em waves! light) higher the wavelength,
+lower the frequency and woe vers.
+1 cycle= LHZ ws
+ooze | Hee He diesel pale
+1000 KHZ = IMHZ= 10° HZ. aceite
+1000 MHZ=1GHEZ=10HZ tom= 10mm
+fat
+
+---555---
+COMMUNICATIONS |
+; ola isation: In an E.M. wave two component ie. electrical and magnetic |
+sanent travel perpendicular to each other in a direction which is mutually
+adicular to both. The direction in which electrical component lies is called |
+etion of polarization.
+Solar Diagram: It gives aerial characteristics of a transmitter or a receiver, For
+emitter its drawn up to a distance where, signal strength reduces up to 50% of |
+Henzontal Polar Diagram
+odulation: Process of super imposing audio frequency or information an to
+® wave is called modulation.
+lation is of 4 types:-
+@Amplitude (Gi) Frequency (iii) Pulse (iv) Phase
+erties of Radio Waves:
+EM. waves travel at the speed of 8 x10* m/s
+hey get refracted, reflected, diffracted and attenuated during their propagation
+itenuation lessening of amplitude in time).
+heir direction and velocity both change while passing from one medium to other.
+hile passing from medium of lower density to higher density they bend towards
+imaland vice- versa. They always bend towards the denser medium.
+545
+
+---556---
+ATR REGULATIONS .
+MF- Medium Frequency | 300 KHz 3 MHz | 1 km—100km | Hectome
+UHP-Ultra High Frequency) 300 MHz ~ 3 GHz | 1 m= 10cm Decimetr;
+| 3 ee ee | 380-300 GHz | lem-1 mm Millimet:
+e\
+LL -
+4 (Cc) away i
+t
+iT |
+546 4
+
+---557---
+COMMUNICATIONS
+,TELLITE COMMUNICATIONS:
+ateom refers to the voice and data service that allows an aircraft to communicate,
+ia satellite, with air traffic control and its airline operations center when outside
+saverage of conventional ground radar and Very High Frequency (VHF) stations.
+ere are three types of communication services that satellites provide:
+elecommunications, broadcasting, and data communications. Satellite
+smmunication systems provide real-time data to aircraft, allowing for more precise
+jomitoring and improved response times in the event of a maintenance or safety
+issue. This enhanced capability has led to improved safety and performance, as well
+i ir creased efficiency in aircraft maintenance operations.
+gcording to [CAO Doc 9869, SATCOM is used only when referring to both voice and
+ata satellite communication while SATVOICE is for satellite voice communications.
+e SATVOICE system shall be capable of detecting loss of service, equipment
+lures and/or logon failures and provide indication to the controller/radio operator
+flight crew of system status,
+addition to HF, ICAO recognizes SATVOICE as a valid Long-Range
+mmunication System (LACS). However, it will take some more maturing before
+ATVOICE replaces HF.
+ropagation of Radio Waves
+waves travel from a transmitter to a receiver in two ways, ie.
+(i Ground Waves
+fi) Sky Waves
+mind Wave: A wave received either directly from transmitter or after reflection
+‘ground is called a ground wave.
+¥v fave: A wave received at receiver after getting refracted from atmosphere
+547
+
+---558---
+AIR REGULATIONS
+
+Decca LF 7
+Leran C LF
+ADF LF/MF ,
+HF Communications HF
+ILS Markers VHF
+ILS Localiser VHF
+VOR Hz WHF
+VHF Communications VHF
+ILS Glidepath UHF
+DME UHF :
+SSR UHF
+GPS UHF 5
+
+UHF
+Satcome (Inmarsat) UHF
+
+0 SHF 1
+Radio Altimeter SHF
+Weather Radar SHF
+MLS SHF
+ATC Surveillance UHF
+Radars
+ATC Ground SHF
+Manoeuvre Radar L
+648
+
+---559---
+COMMUNICATIONS |
+© are absorbed by layers.VHF and above pass through the layers.Part
+and HF are reflected back.
+a | More range in ground wave
+| Sky wave |
+“UHE Line of sight
+Tx Power: Higher the transmission power, more 1s range. Hence to
+puble the range, power is to be increased 4 times. f
+dange Gt VW 7xpower i||
+Os (range)= 1.25 ( Vheightoflx + W Htothsx)
+t= feet Range = nm i
+equired Communication Performance; The RCP concept characterizes
+ormance required for communication capabilities that support ATM functions
+jreference to any specific technology and is open to new technology. This
+h is essential to evolving operational concepts using emerging technologies. An |
+metion is an individual operational component of air traffic services. Examples i
+functions include the application of separation between aircraft, the re-routing i
+aft, and the provision of flight information. ly
+e nu nber attached to your Required Communicationa Performance (RCP) is
+aber of seconds it takes for an instruction to travel from the ground to you and
+mowledgement back to the ground. |
+antroller Pilot Data Link Communications (CPDLC): CPDLC is a two-way
+ak system by which controllers can transmit non urgent ‘strategic messages to
+aft as an alternative to voice communications, The message is displayed on a
+eck visual display. |
+hen communicating with an aircraft that is operating within airspace beyond |
+ge of DCPC VHF voice communication, CPDLC is available, and local ATC
+ures do not state otherwise, the controller and flight crew would normally chose
+/a8 the means of communication.
+|
+549
+
+---560---
+AIR REGULATIONS
+
+The controller and flight crew would use voice as an alterns —
+communication (e.g. VHF, HF or SATVOICE direct or via a radio operator)
+in any case, the controller and flight crew will determine the communicatip
+that they deem to be the most appropriate at any given time.
+
+Messages from an aircraft to ATC may follow a standard format 7
+free-text. Messages from a controller normally follow a standard format. Re:
+required to most messages. sy
+
+Voice and data link shall co-exist as a means of ATS commy
+Implementation of CPDLC is intended as a supplementary means of comm
+to the use of voice communication. j "
+
+CPDLC shall only be used in the context of non-time-critical communicg
+Automatic Dependent Surveillance (ADS). 4
+
+Supports automatic reporting by the Aircraft Flight Management Syste
+of aircraft position, intent Information and Meteorological Information (S
+and Temperature). The FMS reports the required information in aceorda
+parameters selected by the ground system. Messages will be transferred by V
+satellite data links. 4
+
+ADS/CPDLC is integrated with Flight Data Processing system (FDPS) at!
+Mumbai, Delhi and Kolkata. ADS-CPDLC Service is available through FY 18-
+Link. All airerafts aided with this facility shall login 10 min prior to enter
+concerned FIR.
+
+ii
+;
+550
