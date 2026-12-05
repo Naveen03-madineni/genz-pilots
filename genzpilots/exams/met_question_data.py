@@ -1237,8 +1237,49 @@ MET_QUESTIONS = [
     ),
 ]
 
+from exams.met_cpl_extra import cpl_extra_questions
 from exams.met_joshi_more import joshi_more_questions
 from exams.met_joshi_topic_questions import joshi_topic_questions
+from exams.met_syllabus_more import syllabus_more_questions
 
 MET_QUESTIONS += joshi_topic_questions(mq)
 MET_QUESTIONS += joshi_more_questions(mq)
+MET_QUESTIONS += cpl_extra_questions(mq)
+MET_QUESTIONS += syllabus_more_questions(mq)
+
+
+def _drop_duplicate_stems(items):
+    seen = set()
+    unique = []
+    for item in items:
+        key = " ".join(str(item["q"]).split()).lower()
+        if key in seen:
+            continue
+        seen.add(key)
+        unique.append(item)
+    return unique
+
+
+def _spread_answer_keys(items):
+    """Put the correct option on A, B, C and D in turn. The correct text stays correct."""
+    spread = []
+    for index, item in enumerate(items):
+        options = list(item["options"])
+        answer = int(item["answer"])
+        if len(options) != 4 or answer not in (0, 1, 2, 3):
+            spread.append(item)
+            continue
+        target = index % 4
+        shift = (answer - target) % 4
+        rotated = options[shift:] + options[:shift]
+        new_answer = (answer - shift) % 4
+        if rotated[new_answer] != options[answer]:
+            raise RuntimeError("Answer key spread moved the wrong option.")
+        updated = dict(item)
+        updated["options"] = rotated
+        updated["answer"] = new_answer
+        spread.append(updated)
+    return spread
+
+
+MET_QUESTIONS = _spread_answer_keys(_drop_duplicate_stems(MET_QUESTIONS))

@@ -678,12 +678,21 @@ input:focus {
   font-size: 14px;
 }
 
-.switch-auth button {
+.switch-auth button,
+.forgot-link {
   background: none;
   border: 0;
   color: var(--gold);
   font-weight: 800;
   cursor: pointer;
+}
+
+.forgot-link {
+  display: block;
+  margin: 10px 0 0;
+  padding: 0;
+  font-size: 13px;
+  font-weight: 700;
 }
 
 .form-error {

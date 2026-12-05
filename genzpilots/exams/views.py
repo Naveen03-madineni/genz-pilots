@@ -197,6 +197,33 @@ def logout_view(request):
     return JsonResponse({"ok": True})
 
 
+@require_POST
+def password_reset(request):
+    data = parse_json(request)
+    if data is None:
+        return error("Invalid JSON.")
+    email = str(data.get("email") or "").strip().lower()
+    mobile = str(data.get("mobile") or "").strip()
+    password = str(data.get("password") or "")
+
+    if not EMAIL_RE.match(email):
+        return error("Enter a valid email ID.")
+    if not MOBILE_RE.match(mobile):
+        return error("Enter the 10-digit mobile number on this account.")
+    if len(password) < 6:
+        return error("Password must be at least 6 characters.")
+
+    user = User.objects.filter(username=email).first()
+    profile = Profile.objects.filter(user=user).first() if user else None
+    if user is None or profile is None or profile.mobile != mobile:
+        return error("Email and mobile number do not match.")
+
+    user.set_password(password)
+    user.save(update_fields=["password"])
+    login(request, user)
+    return JsonResponse(profile_payload(user))
+
+
 @require_GET
 @founder_required
 def studio(request):

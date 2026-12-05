@@ -135,16 +135,34 @@ function initials(name) {
 function setAuthMode(mode) {
   authMode = mode;
   const signup = mode === "signup";
-  document.getElementById("authTitle").textContent = signup ? "Create account" : "Log in";
+  const reset = mode === "reset";
+  document.getElementById("authTitle").textContent = signup
+    ? "Create account"
+    : reset
+      ? "Reset password"
+      : "Log in";
   document.getElementById("authSub").textContent = signup
     ? "Enter name, mobile number and email ID to start practising DGCA papers."
-    : "Use the email and password you registered with.";
+    : reset
+      ? "Enter the email and mobile number on your account, then choose a new password."
+      : "Use the email and password you registered with.";
   document.getElementById("signupFields").classList.toggle("hidden", !signup);
-  document.getElementById("authSubmit").textContent = signup ? "Create account" : "Log in";
-  document.getElementById("switchText").textContent = signup ? "Already flying with us?" : "New student?";
-  document.getElementById("switchAuth").textContent = signup ? "Log in" : "Create account";
+  document.getElementById("resetFields").classList.toggle("hidden", !reset);
+  document.getElementById("forgotPassword").classList.toggle("hidden", mode !== "login");
+  document.getElementById("passwordLabel").textContent = reset ? "New password" : "Password";
+  document.getElementById("authSubmit").textContent = signup
+    ? "Create account"
+    : reset
+      ? "Save new password"
+      : "Log in";
+  document.getElementById("switchText").textContent = signup
+    ? "Already flying with us?"
+    : reset
+      ? "Remembered it?"
+      : "New student?";
+  document.getElementById("switchAuth").textContent = mode === "login" ? "Create account" : "Log in";
   document.getElementById("authError").textContent = "";
-  document.getElementById("password").autocomplete = signup ? "new-password" : "current-password";
+  document.getElementById("password").autocomplete = mode === "login" ? "current-password" : "new-password";
 }
 
 function validMobile(n) {
@@ -813,7 +831,10 @@ document.getElementById("goLogin").addEventListener("click", () => {
 });
 document.getElementById("authBack").addEventListener("click", () => showScreen("welcome"));
 document.getElementById("switchAuth").addEventListener("click", () => {
-  setAuthMode(authMode === "signup" ? "login" : "signup");
+  setAuthMode(authMode === "login" ? "signup" : "login");
+});
+document.getElementById("forgotPassword").addEventListener("click", () => {
+  setAuthMode("reset");
 });
 
 document.getElementById("passwordView").addEventListener("click", () => {
@@ -856,6 +877,16 @@ document.getElementById("authForm").addEventListener("submit", async (e) => {
       currentUser = await api("signup/", {
         method: "POST",
         body: JSON.stringify({ name, mobile, email, password }),
+      });
+    } else if (authMode === "reset") {
+      const mobile = document.getElementById("resetMobile").value.trim();
+      if (!validMobile(mobile)) {
+        errorBox.textContent = "Enter the 10-digit mobile number on this account.";
+        return;
+      }
+      currentUser = await api("password-reset/", {
+        method: "POST",
+        body: JSON.stringify({ email, mobile, password }),
       });
     } else {
       currentUser = await api("login/", {
