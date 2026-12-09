@@ -725,8 +725,8 @@ def chapters(request, slug):
             )
         elif slug == "air-navigation":
             hint = (
-                "Practice Nav chapter by chapter (Bali 7th ed. 2025 headings only). "
-                "Original questions — sample papers from that book are not reproduced. Verified = audit passed."
+                "Practice Nav chapter by chapter from the DGCA CAR Series B Part VI syllabus. "
+                "Original questions — not official papers and not copied from a textbook. Verified = audit passed."
             )
         elif slug == "radio-aids":
             hint = (

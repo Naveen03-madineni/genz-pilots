@@ -97,43 +97,60 @@ RAI_CHAPTERS = [
     {"id": "gnss", "name": "Ch 18 · GNSS"},
 ]
 
+# CAR Series B Part VI, 16 June 2011 — Air Navigation syllabus headings.
 NAV_CHAPTERS = [
-    {"id": "solar-system", "name": "I-1 · The Solar System"},
-    {"id": "earth", "name": "I-2 · The Earth"},
-    {"id": "projections", "name": "I-3 · Projections"},
-    {"id": "convergency", "name": "I-4 · Convergency"},
-    {"id": "time", "name": "I-5 · Time"},
-    {"id": "compass-dir", "name": "I-6 · Compass and directions"},
-    {"id": "distances", "name": "I-7 · Distances on Earth surface"},
-    {"id": "magnetism", "name": "I-8 · Magnetism and compasses"},
-    {"id": "dr", "name": "I-9 · Dead reckoning (DR)"},
-    {"id": "dr-pressure", "name": "I-10 · DR elements — pressure"},
-    {"id": "temperature", "name": "I-11 · Temperature"},
-    {"id": "elements", "name": "I-12 · Measurement of elements"},
-    {"id": "inflight", "name": "I-13 · In-flight navigation"},
-    {"id": "mass-balance", "name": "I-14 · Mass and balance — aeroplanes"},
-    {"id": "performance", "name": "I-15 · Performance"},
-    {"id": "flight-planning", "name": "I-16 · Flight planning and monitoring"},
-    {"id": "air-data", "name": "II-1 · Air data systems (pressure instruments)"},
-    {"id": "altimeter", "name": "II-2 · Altimeter"},
-    {"id": "asi", "name": "II-3 · Air speed indicator (ASI)"},
-    {"id": "vsi", "name": "II-4 · Vertical speed indicator (VSI)"},
-    {"id": "gyro", "name": "II-5 · Gyroscope"},
-    {"id": "ins", "name": "II-6 · Inertial navigation"},
-    {"id": "alt-alert", "name": "II-7 · Altitude alert systems"},
-    {"id": "powerplant-inst", "name": "II-8 · Power plant and system monitoring"},
-    {"id": "displays", "name": "II-9 · Basics of electronic displays"},
-    {"id": "radio-theory", "name": "III-1 · Basic radio theory"},
-    {"id": "adf", "name": "III-2 · ADF / NDB"},
-    {"id": "track-drift", "name": "III-3 · Track and drift"},
-    {"id": "vor", "name": "III-4 · VOR"},
-    {"id": "vor-rmi", "name": "III-5 · VOR / RMI / ADF"},
-    {"id": "holding", "name": "III-6 · Holding, radial intercept, bearing to plot"},
-    {"id": "ils", "name": "III-7 · ILS"},
-    {"id": "radar", "name": "III-8 · Radar and DME"},
-    {"id": "gnss", "name": "III-9 · GNSS"},
-    {"id": "summary-aids", "name": "III-10 · Summary of navigation aids and instruments"},
+    {"id": "basics", "name": "1a · Basics of navigation"},
+    {"id": "compasses", "name": "1b · Magnetism and compasses"},
+    {"id": "charts", "name": "1c · Charts"},
+    {"id": "dr", "name": "1d · Dead reckoning"},
+    {"id": "inflight", "name": "1e · In-flight navigation"},
+    {"id": "efis", "name": "1f · EFIS"},
+    {"id": "fms", "name": "1g · Flight management system"},
+    {"id": "gpws", "name": "1h · GPWS"},
+    {"id": "tcas", "name": "1i · TCAS"},
+    {"id": "mass-balance", "name": "2 · Mass and balance"},
+    {"id": "takeoff", "name": "3 · Take-off and accelerate-stop"},
+    {"id": "climb-cruise", "name": "3 · Climb and cruise"},
+    {"id": "descent", "name": "3 · Descent and landing"},
+    {"id": "flight-plan", "name": "4 · Flight planning and monitoring"},
+    {"id": "radio-aids", "name": "4 · Radio navigation aids"},
+    {"id": "jet-plan", "name": "4 · Jet planning, PET, PSR and ETOPS"},
 ]
+
+NAV_SLUG_REMAP = {
+    "solar-system": "basics",
+    "earth": "basics",
+    "convergency": "basics",
+    "time": "basics",
+    "compass-dir": "basics",
+    "distances": "basics",
+    "magnetism": "compasses",
+    "projections": "charts",
+    "dr-pressure": "dr",
+    "temperature": "dr",
+    "elements": "dr",
+    "air-data": "dr",
+    "altimeter": "dr",
+    "asi": "dr",
+    "vsi": "dr",
+    "track-drift": "inflight",
+    "gyro": "efis",
+    "displays": "efis",
+    "ins": "fms",
+    "alt-alert": "gpws",
+    "powerplant-inst": "climb-cruise",
+    "performance": "takeoff",
+    "flight-planning": "flight-plan",
+    "radio-theory": "radio-aids",
+    "adf": "radio-aids",
+    "vor": "radio-aids",
+    "vor-rmi": "radio-aids",
+    "holding": "radio-aids",
+    "ils": "radio-aids",
+    "radar": "radio-aids",
+    "gnss": "radio-aids",
+    "summary-aids": "radio-aids",
+}
 
 AR_SLUG_REMAP = {
     "act-rules": "national-law",
@@ -2601,6 +2618,7 @@ from exams.bali_ar_ch2_studied import BALI_AR_CH2_STUDIED
 from exams.bali_ar_ch3_studied import BALI_AR_CH3_STUDIED
 from exams.bali_ar_ch4_studied import BALI_AR_CH4_STUDIED
 from exams.bali_nav_chapters import BALI_NAV_QUESTIONS
+from exams.nav_dgca_syllabus import NAV_DGCA_QUESTIONS
 from exams.nav_extra_questions import NAV_EXTRA_QUESTIONS
 from exams.rai_extra_questions import RAI_EXTRA_QUESTIONS
 
@@ -2760,6 +2778,7 @@ QUESTIONS["human-perf"].extend(CH23_NEW + CH24_NEW + CH25_NEW + CH26_NEW)
 QUESTIONS["air-regulations"].extend(QUESTIONS.pop("human-perf"))
 QUESTIONS["air-navigation"].extend(BALI_NAV_QUESTIONS)
 QUESTIONS["air-navigation"].extend(NAV_EXTRA_QUESTIONS)
+QUESTIONS["air-navigation"].extend(NAV_DGCA_QUESTIONS)
 QUESTIONS["radio-aids"].extend(RAI_EXTRA_QUESTIONS)
 
 from exams.atpl_question_data import ATPL_CHAPTERS, ATPL_QUESTIONS, ATPL_SUBJECTS

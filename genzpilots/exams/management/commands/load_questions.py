@@ -11,13 +11,14 @@ from exams.question_data import (
     AR_CHAPTERS,
     AR_SLUG_REMAP,
     NAV_CHAPTERS,
+    NAV_SLUG_REMAP,
     QUESTIONS,
     RAI_CHAPTERS,
     SUBJECTS,
     ar_chapter,
 )
 
-BANK_REVISION = "2026-12-09-atpl-met"
+BANK_REVISION = "2026-12-09-nav-syllabus"
 
 CHAPTER_TITLES = {
     c["id"]: c["name"]
@@ -77,6 +78,8 @@ class Command(BaseCommand):
                     chapter_slug = AR_SLUG_REMAP.get(chapter_slug, chapter_slug)
                 if item["slug"] == "air-navigation" and not chapter_slug:
                     chapter_slug = nav_chapter(q["q"])
+                if item["slug"] == "air-navigation":
+                    chapter_slug = NAV_SLUG_REMAP.get(chapter_slug, chapter_slug)
                 if chapter_slug:
                     chapter_title = CHAPTER_TITLES.get(chapter_slug, chapter_title)
                 Question.objects.create(
