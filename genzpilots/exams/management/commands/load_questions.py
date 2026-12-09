@@ -3,7 +3,7 @@ from pathlib import Path
 
 from django.core.management.base import BaseCommand
 
-from exams.models import Question, Subject
+from exams.models import ContentRelease, Question, Subject
 from exams.met_question_data import MET_CHAPTERS
 from exams.bali_nav_chapters import nav_chapter
 from exams.atpl_question_data import ATPL_CHAPTERS
@@ -16,6 +16,8 @@ from exams.question_data import (
     SUBJECTS,
     ar_chapter,
 )
+
+BANK_REVISION = "2026-12-09-atpl-met"
 
 CHAPTER_TITLES = {
     c["id"]: c["name"]
@@ -35,9 +37,19 @@ class Command(BaseCommand):
             action="store_true",
             help="Skip loading when questions already exist.",
         )
+        parser.add_argument(
+            "--if-current",
+            action="store_true",
+            help="Skip loading when this question-bank revision is already loaded.",
+        )
 
     def handle(self, *args, **options):
-        if options.get("if_empty") and Question.objects.exists():
+        if options.get("if_current"):
+            current = ContentRelease.objects.filter(key="questions").first()
+            if current and current.revision == BANK_REVISION:
+                self.stdout.write("Question bank already current; skipped.")
+                return
+        elif options.get("if_empty") and Question.objects.exists():
             self.stdout.write("Questions already present; skipped.")
             return
         created_subjects = 0
@@ -116,6 +128,10 @@ class Command(BaseCommand):
                 ensure_ascii=False,
             ),
             encoding="utf-8",
+        )
+        ContentRelease.objects.update_or_create(
+            key="questions",
+            defaults={"revision": BANK_REVISION},
         )
         self.stdout.write(
             self.style.SUCCESS(

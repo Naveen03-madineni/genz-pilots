@@ -20,6 +20,14 @@ class Profile(models.Model):
         return self.name
 
 
+class ContentRelease(models.Model):
+    key = models.CharField(max_length=40, primary_key=True)
+    revision = models.CharField(max_length=80)
+
+    def __str__(self):
+        return f"{self.key} {self.revision}"
+
+
 class Subject(models.Model):
     slug = models.SlugField(unique=True)
     name = models.CharField(max_length=80)
