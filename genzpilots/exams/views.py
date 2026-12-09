@@ -17,6 +17,7 @@ from django.views.decorators.http import require_GET, require_http_methods, requ
 
 from exams.lesson import explanation_payload
 from exams.met_question_data import MET_CHAPTERS
+from exams.atpl_question_data import ATPL_CHAPTERS
 from exams.question_data import AR_CHAPTERS, NAV_CHAPTERS, RAI_CHAPTERS, TG_CHAPTERS
 
 CHAPTERS_BY_SUBJECT = {
@@ -26,6 +27,7 @@ CHAPTERS_BY_SUBJECT = {
     "tech-general": TG_CHAPTERS,
     "radio-aids": RAI_CHAPTERS,
 }
+CHAPTERS_BY_SUBJECT.update(ATPL_CHAPTERS)
 
 
 def chapter_meta(subject_slug, chapter_id):
@@ -95,6 +97,7 @@ def profile_payload(user):
         "email": user.email,
         "joined": localtime(user.date_joined).strftime("%d/%m/%Y"),
         "role": Profile.ROLE_FOUNDER if founder else profile.role or Profile.ROLE_STUDENT,
+        "track": profile.track or "",
         "isFounder": founder,
         "stats": {
             "tests": len(attempts),
@@ -426,6 +429,31 @@ def studio_audit_set_status(request, pk):
     return JsonResponse(serialize_audit_result(row, detail=True))
 
 
+def subject_queryset_for(user):
+    track = (getattr(user.profile, "track", "") or "").strip().lower()
+    qs = Subject.objects.all()
+    if track == "atpl":
+        return qs.filter(slug__startswith="atpl-")
+    if track == "cpl":
+        return qs.exclude(slug__startswith="atpl-")
+    return qs.none()
+
+
+@require_POST
+@login_required_json
+def set_track(request):
+    data = parse_json(request)
+    if data is None:
+        return error("Invalid JSON.")
+    track = str(data.get("track") or "").strip().lower()
+    if track not in ("cpl", "atpl"):
+        return error("Choose CPL or ATPL.")
+    profile = request.user.profile
+    profile.track = track
+    profile.save(update_fields=["track"])
+    return JsonResponse(profile_payload(request.user))
+
+
 @require_GET
 @login_required_json
 def subjects(request):
@@ -436,7 +464,7 @@ def subjects(request):
         .values_list("subject_id", "n")
     )
     rows = []
-    for s in Subject.objects.all():
+    for s in subject_queryset_for(request.user):
         qcount = s.questions.count()
         rows.append(
             {
@@ -743,7 +771,12 @@ def chapters(request, slug):
 @login_required_json
 def paper(request, slug):
     if slug == "mixed":
-        questions = list(Question.objects.select_related("subject").order_by("?")[:12])
+        questions = list(subject_queryset_for(request.user).prefetch_related("questions"))
+        pool = []
+        for subject in questions:
+            pool.extend(list(subject.questions.all()))
+        random.shuffle(pool)
+        questions = pool[:12]
         return JsonResponse(
             {
                 "title": "Full DGCA mix",
@@ -822,7 +855,9 @@ def chapter_set(request, chapter, num):
 def mock_paper(request, num):
     if num < 1 or num > 10:
         return error("Choose a set from 1 to 10.")
-    pool = list(Question.objects.select_related("subject"))
+    pool = list(
+        Question.objects.select_related("subject").filter(subject__in=subject_queryset_for(request.user))
+    )
     rng = random.Random(1000 + num)
     rng.shuffle(pool)
     picked = pool[:50]

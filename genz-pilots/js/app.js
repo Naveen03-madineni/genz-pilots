@@ -1,6 +1,7 @@
 const screens = {
   welcome: document.getElementById("screen-welcome"),
   auth: document.getElementById("screen-auth"),
+  track: document.getElementById("screen-track"),
   home: document.getElementById("screen-home"),
   chapters: document.getElementById("screen-chapters"),
   chapterSets: document.getElementById("screen-chapter-sets"),
@@ -173,12 +174,31 @@ function validEmail(e) {
   return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(e);
 }
 
+async function enterApp() {
+  setLoggedInNav(true);
+  if (!currentUser.track) {
+    document.getElementById("trackError").textContent = "";
+    showScreen("track");
+    return;
+  }
+  await renderHome();
+  showScreen("home");
+}
+
+async function chooseTrack(track) {
+  document.getElementById("trackError").textContent = "";
+  currentUser = await api("track/", {
+    method: "POST",
+    body: JSON.stringify({ track }),
+  });
+  await renderHome();
+  showScreen("home");
+}
+
 async function boot() {
   try {
     currentUser = await api("me/");
-    await renderHome();
-    setLoggedInNav(true);
-    showScreen("home");
+    await enterApp();
   } catch (err) {
     if (err.code === "offline") {
       setServerOnline(false);
@@ -209,6 +229,17 @@ async function renderHome() {
   document.getElementById("statTests").textContent = String(stats.tests || 0);
   document.getElementById("statBest").textContent = stats.best == null ? "—" : `${stats.best}%`;
   document.getElementById("statAvg").textContent = stats.avg == null ? "—" : `${stats.avg}%`;
+  const atpl = currentUser.track === "atpl";
+  document.getElementById("practiceTitle").textContent = atpl ? "ATPL practice" : "CPL practice";
+  document.getElementById("practiceNote").textContent = atpl
+    ? "ATPL chapters — deeper than the CPL bank. Tap a subject."
+    : "CPL chapters and verified Q&A — tap a subject to practise";
+  document.getElementById("mixedTitle").textContent = atpl
+    ? "ATPL syllabus · 10 sets"
+    : "Full syllabus · 10 sets";
+  document.getElementById("mixedBlurb").textContent = atpl
+    ? "50 questions from the ATPL bank · 50 min"
+    : "50 questions from the CPL syllabus · 50 min";
 
   const data = await api("subjects/");
   subjects = data.subjects || [];
@@ -229,8 +260,11 @@ async function renderHome() {
 
 function renderProfile() {
   const role = isFounder() ? "Founder (owner)" : "Student";
+  const licence = currentUser.track === "atpl" ? "ATPL" : currentUser.track === "cpl" ? "CPL" : "Not chosen";
+  document.getElementById("switchTrack").textContent = currentUser.track === "atpl" ? "Switch to CPL" : "Switch to ATPL";
   document.getElementById("profileCard").innerHTML = `
     <div class="profile-row"><span>Name</span><strong>${escapeHtml(currentUser.name)}</strong></div>
+    <div class="profile-row"><span>Licence bank</span><strong>${licence}</strong></div>
     <div class="profile-row"><span>Role</span><strong>${role}</strong></div>
     <div class="profile-row"><span>Mobile</span><strong>${escapeHtml(currentUser.mobile)}</strong></div>
     <div class="profile-row"><span>Email ID</span><strong>${escapeHtml(currentUser.email)}</strong></div>
@@ -894,11 +928,31 @@ document.getElementById("authForm").addEventListener("submit", async (e) => {
         body: JSON.stringify({ email, password }),
       });
     }
-    await renderHome();
-    setLoggedInNav(true);
-    showScreen("home");
+    await enterApp();
   } catch (err) {
     errorBox.textContent = err.message;
+  }
+});
+
+document.getElementById("chooseCpl").addEventListener("click", async () => {
+  try {
+    await chooseTrack("cpl");
+  } catch (err) {
+    document.getElementById("trackError").textContent = err.message;
+  }
+});
+document.getElementById("chooseAtpl").addEventListener("click", async () => {
+  try {
+    await chooseTrack("atpl");
+  } catch (err) {
+    document.getElementById("trackError").textContent = err.message;
+  }
+});
+document.getElementById("switchTrack").addEventListener("click", async () => {
+  try {
+    await chooseTrack(currentUser.track === "atpl" ? "cpl" : "atpl");
+  } catch (err) {
+    window.alert(err.message);
   }
 });
 
@@ -1128,8 +1182,7 @@ tabbar.addEventListener("click", async (e) => {
   const tab = e.target.closest(".tab");
   if (!tab) return;
   if (tab.dataset.tab === "home") {
-    await renderHome();
-    showScreen("home");
+    await enterApp();
   } else if (tab.dataset.tab === "history") {
     await renderHistory();
     showScreen("history");
@@ -1141,8 +1194,7 @@ tabbar.addEventListener("click", async (e) => {
 
 async function goTab(name) {
   if (name === "home") {
-    await renderHome();
-    showScreen("home");
+    await enterApp();
   } else if (name === "history") {
     await renderHistory();
     showScreen("history");

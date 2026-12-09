@@ -15,6 +15,7 @@ urlpatterns = [
     path("login/", views.login_view),
     path("logout/", views.logout_view),
     path("password-reset/", views.password_reset),
+    path("track/", views.set_track),
     path("subjects/", views.subjects),
     path("subjects/<slug:slug>/chapters/", views.chapters),
     path("papers/mocks/<int:num>/", views.mock_paper),

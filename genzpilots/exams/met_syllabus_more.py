@@ -16,7 +16,7 @@ def syllabus_more_questions(mq):
 
     # --- Atmosphere / ISA / altimetry ---
     add(
-        "atmosphere",
+        "temp-pressure",
         "ICAO ISA mean sea-level pressure is:",
         ["1013.25 hPa", "1000 hPa", "990 hPa", "1030 hPa"],
         "The International Standard Atmosphere uses 1013.25 hPa (29.92 inHg) at mean sea level, with +15°C.",
@@ -48,7 +48,7 @@ def syllabus_more_questions(mq):
         "1.1 ISA — tropopause",
     )
     add(
-        "atmosphere",
+        "density-humidity",
         "Density of air decreases when:",
         ["Temperature rises or pressure falls", "Temperature falls and pressure rises", "Only humidity falls", "You descend in cold air"],
         "Warm air and low pressure both reduce density. High density altitude means poorer climb and a longer take-off.",
@@ -56,7 +56,7 @@ def syllabus_more_questions(mq):
         "1.1 Density",
     )
     add(
-        "atmosphere",
+        "altimetry",
         "QNH set on the altimeter subscale makes the instrument read:",
         ["Height above the aerodrome", "Altitude above mean sea level", "Flight level on 1013 hPa only", "Radio height"],
         "QNH is the sea-level pressure setting. On the ground the altimeter should then show aerodrome elevation.",
@@ -64,7 +64,7 @@ def syllabus_more_questions(mq):
         "1.1 Altimetry — QNH",
     )
     add(
-        "atmosphere",
+        "altimetry",
         "QFE set on the subscale makes the altimeter read approximately:",
         ["Flight level", "True altitude over the sea", "Height above the aerodrome", "Pressure altitude always"],
         "QFE is the aerodrome pressure. On the runway the altimeter reads about zero. Circuit height is then height above the field.",
@@ -72,7 +72,7 @@ def syllabus_more_questions(mq):
         "1.1 Altimetry — QFE",
     )
     add(
-        "atmosphere",
+        "altimetry",
         "Flying from high pressure toward low pressure without resetting QNH, true altitude is:",
         ["Higher than indicated", "Exactly the indicated altitude", "Unchanged because temperature compensates", "Lower than indicated"],
         "The altimeter over-reads as you fly into lower pressure. Memory: from high to low, look out below.",
@@ -80,7 +80,7 @@ def syllabus_more_questions(mq):
         "1.1 Altimetry — pressure error",
     )
     add(
-        "atmosphere",
+        "altimetry",
         "In air colder than ISA, for a given indicated altitude, true altitude is:",
         ["Higher than indicated", "The same", "Lower than indicated", "Always FL100"],
         "Cold air is denser, so the pressure surfaces are closer together. True altitude is lower than the altimeter shows. Hot to cold, look out below.",
@@ -88,7 +88,7 @@ def syllabus_more_questions(mq):
         "1.1 Altimetry — temperature error",
     )
     add(
-        "atmosphere",
+        "altimetry",
         "Pressure altitude is indicated when the subscale is set to:",
         ["QFE", "QNH of the field", "1013.25 hPa", "The regional QNH plus 10 hPa"],
         "Pressure altitude uses the standard setting 1013.25 hPa. Flight levels are pressure altitudes.",
@@ -96,7 +96,7 @@ def syllabus_more_questions(mq):
         "1.1 Pressure altitude",
     )
     add(
-        "atmosphere",
+        "altimetry",
         "Near sea level, 1 hPa of pressure is roughly:",
         ["3 ft", "10 ft", "100 ft", "about 27–30 ft"],
         "A common cockpit rule is about 30 ft per hPa near sea level (about 27 ft in the ISA formula). The figure shrinks aloft.",
@@ -112,7 +112,7 @@ def syllabus_more_questions(mq):
         "1.1 Composition — ozone",
     )
     add(
-        "atmosphere",
+        "density-humidity",
         "Water vapour in the atmosphere is important because it:",
         ["Is always 21% by volume", "Can condense, release latent heat and form cloud", "Fixes the ISA lapse at 3°C", "Replaces nitrogen above FL100"],
         "Water vapour is the variable gas. Condensation releases latent heat, which is why saturated air cools more slowly than dry air.",
@@ -128,7 +128,7 @@ def syllabus_more_questions(mq):
         "1.1 Inversion",
     )
     add(
-        "atmosphere",
+        "altimetry",
         "Transition altitude is the altitude at or below which:",
         ["You must use 1013 only", "You set QFE for the cruise", "Vertical position is an altitude on QNH", "Radio altitude replaces the pressure altimeter"],
         "Below the transition altitude you fly altitudes on QNH. Above the transition level you fly flight levels on 1013.25 hPa.",
@@ -186,7 +186,7 @@ def syllabus_more_questions(mq):
         "1.2 Katabatic wind",
     )
     add(
-        "wind",
+        "jet-streams",
         "A jet stream is a strong narrow current, commonly defined as at least about:",
         ["10 kt", "30 kt", "60 kt", "400 kt"],
         "A jet is often defined as a wind of 60 kt or more in a relatively narrow band, usually near the tropopause.",
@@ -226,7 +226,7 @@ def syllabus_more_questions(mq):
         "1.2 Wind reporting",
     )
     add(
-        "wind",
+        "jet-streams",
         "The subtropical jet is typically found:",
         ["At the surface on the equator", "Near the polar tropopause only", "On the winter pole", "In the upper troposphere on the poleward side of the Hadley cell"],
         "The subtropical jet sits near 30° latitude in the upper troposphere. The polar-front jet is farther poleward and more variable.",

@@ -13,7 +13,7 @@ def joshi_more_questions(mq):
             "1.1 The Atmosphere — composition, ozone",
         ),
         mq(
-            "atmosphere",
+            "density-humidity",
             "ISA sea-level air density is taken as:",
             ["0.125 kg/m³", "1.225 kg/m³", "12.25 kg/m³", "1013 kg/m³"],
             1,
@@ -22,7 +22,7 @@ def joshi_more_questions(mq):
             "1.1 The Atmosphere — ISA density",
         ),
         mq(
-            "atmosphere",
+            "altimetry",
             "In the lower atmosphere, pressure falls with height at roughly:",
             ["1 hPa per 30 ft near sea level (order of magnitude)", "1 hPa per 3000 ft", "1 hPa per 1 ft", "Pressure rises with height"],
             0,
@@ -33,7 +33,7 @@ def joshi_more_questions(mq):
             review_flag="1 hPa ≈ 27–30 ft is a teaching approximation; confirm the figure used in class.",
         ),
         mq(
-            "atmosphere",
+            "altimetry",
             "QNE is associated with:",
             ["Setting aerodrome elevation to zero", "The standard 1013.25 hPa setting used for flight levels", "QFE plus 10 hPa always", "Cabin altitude"],
             1,
@@ -60,7 +60,7 @@ def joshi_more_questions(mq):
             "1.2 Wind — isobars and wind speed",
         ),
         mq(
-            "wind",
+            "jet-streams",
             "The polar-front jet is associated with:",
             ["A strong horizontal temperature contrast in mid-latitudes", "The equator only", "Surface sea breezes", "Radiation fog"],
             0,

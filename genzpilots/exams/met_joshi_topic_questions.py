@@ -9,12 +9,12 @@ def joshi_topic_questions(mq):
     return [
         mq(
             "atmosphere",
-            "The most abundant gas in the dry atmosphere by volume is:",
-            ["Oxygen", "Nitrogen", "Carbon dioxide", "Ozone"],
-            1,
-            "Dry air is mostly nitrogen (about 78%) then oxygen (about 21%). Water vapour is the important variable gas for weather. Ozone in the stratosphere absorbs ultraviolet light; it is not a major part of the air you breathe at the surface.",
+            "Carbon dioxide’s share of dry air by volume, near the surface, is:",
+            ["About 78%", "About 21%", "Well under 1%", "About the same as nitrogen"],
+            2,
+            "Nitrogen is about 78% and oxygen about 21%. Argon is just under 1%. Carbon dioxide is only about 0.04%, so it is well under 1% even though it matters for infrared radiation. It is not the gas of the ozone layer.",
             "easy",
-            "1.1 The Atmosphere — composition",
+            "1.1 The Atmosphere — gases by volume",
             **j("The Atmosphere"),
         ),
         mq(
@@ -40,7 +40,7 @@ def joshi_topic_questions(mq):
             **j("The Atmosphere"),
         ),
         mq(
-            "atmosphere",
+            "temp-pressure",
             "The Earth’s surface is heated mainly by:",
             [
                 "Conduction from space",
@@ -55,7 +55,7 @@ def joshi_topic_questions(mq):
             **j("Temperature"),
         ),
         mq(
-            "atmosphere",
+            "temp-pressure",
             "Maximum surface air temperature on a clear day is usually reached:",
             ["At sunrise", "About mid-afternoon, after the ground has stored heat", "At solar noon exactly", "Just after midnight"],
             1,
@@ -65,7 +65,7 @@ def joshi_topic_questions(mq):
             **j("Temperature"),
         ),
         mq(
-            "atmosphere",
+            "temp-pressure",
             "ICAO standard mean-sea-level pressure is:",
             ["1000 hPa", "1013.25 hPa", "29.92 inches only, never hectopascals", "850 hPa"],
             1,
@@ -75,7 +75,7 @@ def joshi_topic_questions(mq):
             **j("Atmospheric Pressure and Altimetry"),
         ),
         mq(
-            "atmosphere",
+            "altimetry",
             "Transition from altitudes (QNH) to flight levels (1013.25 hPa) is made at:",
             ["Transition altitude climbing, transition level descending", "Always 1000 ft AGL", "Only in the stratosphere", "Whenever you see a cloud"],
             0,
@@ -85,7 +85,7 @@ def joshi_topic_questions(mq):
             **j("Atmospheric Pressure and Altimetry"),
         ),
         mq(
-            "atmosphere",
+            "altimetry",
             "True altitude is:",
             [
                 "Always the same as indicated altitude",
@@ -100,7 +100,7 @@ def joshi_topic_questions(mq):
             **j("Atmospheric Pressure and Altimetry"),
         ),
         mq(
-            "atmosphere",
+            "density-humidity",
             "Absolute humidity is the mass of water vapour in:",
             ["A unit volume of air", "The whole troposphere only", "Ice crystals in cirrus", "The stratospheric ozone layer"],
             0,
@@ -165,7 +165,7 @@ def joshi_topic_questions(mq):
             **j("Local winds"),
         ),
         mq(
-            "wind",
+            "jet-streams",
             "Jet streams are narrow bands of strong wind found typically:",
             [
                 "In the first 500 ft AGL only",

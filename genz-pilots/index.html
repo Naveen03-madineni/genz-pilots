@@ -12,7 +12,7 @@
   <link rel="icon" href="icons/icon.svg" />
   <link rel="apple-touch-icon" href="icons/icon-192.png" />
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,700;9..144,800&family=Manrope:wght@400;600;700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="css/style.css?v=54" />
+  <link rel="stylesheet" href="css/style.css?v=55" />
 </head>
 <body>
   <header class="site-header" id="siteHeader">
@@ -138,6 +138,29 @@
       </p>
     </section>
 
+    <section class="screen" id="screen-track">
+      <p class="kicker">Choose your licence</p>
+      <h2 class="hero-title">CPL or ATPL?</h2>
+      <p class="hero-sub">The question bank follows this choice. You can switch it later from Profile.</p>
+      <button class="subject featured" id="chooseCpl" type="button">
+        <span class="badge">CPL</span>
+        <span>
+          <strong>CPL</strong>
+          <p>Air regulations, navigation, meteorology, technical general and radio aids.</p>
+        </span>
+        <span class="chev">›</span>
+      </button>
+      <button class="subject featured" id="chooseAtpl" type="button">
+        <span class="badge">ATPL</span>
+        <span>
+          <strong>ATPL</strong>
+          <p>Flight planning, advanced navigation, meteorology, air law, human performance, instruments, jet systems, high-speed flight and airline operations.</p>
+        </span>
+        <span class="chev">›</span>
+      </button>
+      <p class="form-error" id="trackError"></p>
+    </section>
+
     <section class="screen" id="screen-home">
       <div class="topbar">
         <div class="hello"><span id="homeGreeting">Welcome aboard</span><strong id="homeName">Pilot</strong></div>
@@ -157,14 +180,14 @@
         <span class="chev">›</span>
       </button>
       <div class="section-title">
-        <h2>Practice tests</h2>
-        <p class="section-note">Chapter counts and verified Q&amp;A — tap a subject to practise</p>
+        <h2 id="practiceTitle">Practice tests</h2>
+        <p class="section-note" id="practiceNote">Chapter counts and verified Q&amp;A — tap a subject to practise</p>
       </div>
       <button class="subject featured" id="mixedTest" type="button">
         <span class="badge">10</span>
         <span>
-          <strong>Full syllabus · 10 sets</strong>
-          <p>50 questions from the whole syllabus · 50 min</p>
+          <strong id="mixedTitle">Full syllabus · 10 sets</strong>
+          <p id="mixedBlurb">50 questions from the whole syllabus · 50 min</p>
         </span>
         <span class="chev">›</span>
       </button>
@@ -323,6 +346,7 @@
         <p class="explain">Tap the button below, or Chrome’s three dots → Add to Home screen.</p>
         <button class="btn btn-primary" id="installBtnProfile" type="button">Install app on this phone</button>
       </div>
+      <button class="btn btn-ghost" id="switchTrack" type="button">Switch CPL / ATPL</button>
       <button class="btn btn-danger" id="logoutBtn" type="button">Log out</button>
     </section>
   </div>
@@ -353,6 +377,6 @@
 
   <script src="js/questions.js?v=53"></script>
   <script src="js/concept-videos.js?v=49"></script>
-  <script src="js/app.js?v=54"></script>
+  <script src="js/app.js?v=55"></script>
 </body>
 </html>

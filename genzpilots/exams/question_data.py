@@ -2761,3 +2761,8 @@ QUESTIONS["air-regulations"].extend(QUESTIONS.pop("human-perf"))
 QUESTIONS["air-navigation"].extend(BALI_NAV_QUESTIONS)
 QUESTIONS["air-navigation"].extend(NAV_EXTRA_QUESTIONS)
 QUESTIONS["radio-aids"].extend(RAI_EXTRA_QUESTIONS)
+
+from exams.atpl_question_data import ATPL_CHAPTERS, ATPL_QUESTIONS, ATPL_SUBJECTS
+
+SUBJECTS.extend(ATPL_SUBJECTS)
+QUESTIONS.update(ATPL_QUESTIONS)

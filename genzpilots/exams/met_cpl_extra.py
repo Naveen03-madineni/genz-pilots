@@ -18,7 +18,7 @@ def cpl_extra_questions(mq):
             "1.1 The Atmosphere — composition",
         ),
         mq(
-            "atmosphere",
+            "temp-pressure",
             "On an upper-air chart, isohypses (contours) join places with the same:",
             [
                 "Sea-level pressure",
@@ -32,7 +32,7 @@ def cpl_extra_questions(mq):
             "1.1 The Atmosphere — contours (isohypses)",
         ),
         mq(
-            "atmosphere",
+            "altimetry",
             "QFF is:",
             [
                 "Height above the aerodrome with the altimeter reading zero on the runway",
@@ -46,7 +46,7 @@ def cpl_extra_questions(mq):
             "1.1 The Atmosphere — QFF",
         ),
         mq(
-            "atmosphere",
+            "temp-pressure",
             "On a clear, calm day the surface temperature rises and falls more than on a cloudy, windy day because:",
             [
                 "Cloud and wind both reduce the diurnal range",

@@ -16,8 +16,12 @@ MET_RECORD = (
 )
 
 MET_CHAPTERS = [
-    {"id": "atmosphere", "name": "Ch 1 · The atmosphere, ISA, altimetry", "joshi": "The Atmosphere, Temperature, Pressure and Altimetry"},
-    {"id": "wind", "name": "Ch 2 · Wind, turbulence, jet streams", "joshi": "Wind, Turbulence and Jet Streams"},
+    {"id": "atmosphere", "name": "Ch 1 · The atmosphere and ISA", "joshi": "The Atmosphere, Temperature and Pressure"},
+    {"id": "altimetry", "name": "Altimetry", "joshi": "Altimetry"},
+    {"id": "temp-pressure", "name": "Temperature and atmospheric pressure", "joshi": "Temperature and Atmospheric Pressure"},
+    {"id": "density-humidity", "name": "Air density and humidity", "joshi": "Air Density and Humidity"},
+    {"id": "wind", "name": "Ch 2 · Wind and turbulence", "joshi": "Wind and Turbulence"},
+    {"id": "jet-streams", "name": "Jet streams", "joshi": "Jet streams"},
     {"id": "thermo", "name": "Ch 3 · Humidity and adiabatic processes", "joshi": "Humidity, Density and Adiabatic Processes"},
     {"id": "clouds-fog", "name": "Ch 4 · Clouds, fog, mist and haze", "joshi": "Clouds, Fog, Mist, Haze and Visibility"},
     {"id": "precip", "name": "Ch 5 · Precipitation", "joshi": "Precipitation"},
@@ -26,6 +30,15 @@ MET_CHAPTERS = [
     {"id": "climate", "name": "Ch 8 · Climatology and Indian weather", "joshi": "Climatology and Weather over India"},
     {"id": "hazards", "name": "Ch 9 · Flight hazards", "joshi": "Thunderstorms, Icing and other Flight Hazards"},
     {"id": "metinfo", "name": "Ch 10 · METAR, TAF, SIGMET and charts", "joshi": "Meteorological Services, METAR, TAF and Charts"},
+    {"id": "thunderstorms", "name": "Thunderstorms", "joshi": "Thunderstorms"},
+    {"id": "circulation", "name": "General circulation", "joshi": "General circulation"},
+    {"id": "cat-waves", "name": "CAT and mountain waves", "joshi": "Clear air turbulence and mountain waves"},
+    {"id": "ice-accretion", "name": "Ice accretion", "joshi": "Ice accretion"},
+    {"id": "optical", "name": "Optical phenomena", "joshi": "Optical phenomena"},
+    {"id": "station-model", "name": "Station model", "joshi": "Station model"},
+    {"id": "met-services", "name": "Meteorological services for aviation", "joshi": "Meteorological services for aviation"},
+    {"id": "weather-radar", "name": "Weather radar", "joshi": "Weather radar"},
+    {"id": "met-satellites", "name": "Meteorological satellites", "joshi": "Meteorological satellites"},
 ]
 
 JOSHI_TOPIC_BY_CHAPTER = {c["id"]: c["joshi"] for c in MET_CHAPTERS}
@@ -95,7 +108,7 @@ MET_QUESTIONS = [
         "1.1 The Atmosphere — composition, extent, vertical division",
     ),
     mq(
-        "atmosphere",
+        "temp-pressure",
         "Heat transferred by horizontal movement of an air mass is called:",
         ["Conduction", "Convection", "Advection", "Latent heat only"],
         2,
@@ -113,7 +126,7 @@ MET_QUESTIONS = [
         "1.1 The Atmosphere — inversions",
     ),
     mq(
-        "atmosphere",
+        "temp-pressure",
         "A night-time radiation inversion near the ground is most likely when the sky is:",
         ["Overcast with strong wind", "Clear and the wind is light", "Filled with cumulonimbus", "Covered by a warm front sheet"],
         1,
@@ -122,7 +135,7 @@ MET_QUESTIONS = [
         "1.1 The Atmosphere — inversions, diurnal variation, surface effects",
     ),
     mq(
-        "atmosphere",
+        "altimetry",
         "QNH is the altimeter setting that makes the instrument read:",
         [
             "Height above the aerodrome when on the runway",
@@ -136,7 +149,7 @@ MET_QUESTIONS = [
         "1.1 The Atmosphere — altimetry: QNH, QFE, 1013.25 hPa",
     ),
     mq(
-        "atmosphere",
+        "altimetry",
         "You are on the runway with QFE set. The altimeter should read approximately:",
         ["Aerodrome elevation AMSL", "Zero (height above the aerodrome)", "Flight level 30", "1013 ft"],
         1,
@@ -145,7 +158,7 @@ MET_QUESTIONS = [
         "1.1 The Atmosphere — altimetry QFE",
     ),
     mq(
-        "atmosphere",
+        "altimetry",
         "If you fly from a high-pressure area towards a low-pressure area without updating QNH, true altitude will be:",
         ["Higher than indicated", "Lower than indicated", "Unchanged", "Equal to pressure altitude always"],
         1,
@@ -154,7 +167,7 @@ MET_QUESTIONS = [
         "1.1 The Atmosphere — altimetry, pressure variation, terrain clearance",
     ),
     mq(
-        "atmosphere",
+        "altimetry",
         "Air colder than ISA makes the true altitude, for a given indicated altitude:",
         ["Higher than indicated", "Lower than indicated", "The same as indicated", "Equal to density altitude only"],
         1,
@@ -163,7 +176,7 @@ MET_QUESTIONS = [
         "1.1 The Atmosphere — temperature influence on altimetry",
     ),
     mq(
-        "atmosphere",
+        "altimetry",
         "Pressure altitude is the altitude shown when the subscale is set to:",
         ["QNH", "QFE", "1013.25 hPa (standard pressure)", "QFF"],
         2,
@@ -172,7 +185,7 @@ MET_QUESTIONS = [
         "1.1 The Atmosphere — pressure altitude, QFF, standard setting",
     ),
     mq(
-        "atmosphere",
+        "altimetry",
         "Density altitude increases when:",
         [
             "Temperature falls and pressure rises",
@@ -186,7 +199,7 @@ MET_QUESTIONS = [
         "1.1 The Atmosphere — density and interrelationship of P, T, density",
     ),
     mq(
-        "atmosphere",
+        "altimetry",
         "A jet departing a hot, high-elevation aerodrome should expect, compared with a cold sea-level day:",
         [
             "A shorter take-off run and a steeper climb",
@@ -260,7 +273,7 @@ MET_QUESTIONS = [
         "1.2 Wind — jet streams and CAT",
     ),
     mq(
-        "wind",
+        "jet-streams",
         "A subtropical jet over India in winter is typically found near:",
         ["5000 ft", "The tropopause band around 30 000–40 000 ft", "Mean sea level in the monsoon trough", "FL050 only"],
         1,
@@ -1241,11 +1254,13 @@ from exams.met_cpl_extra import cpl_extra_questions
 from exams.met_joshi_more import joshi_more_questions
 from exams.met_joshi_topic_questions import joshi_topic_questions
 from exams.met_syllabus_more import syllabus_more_questions
+from exams.met_extra_chapters import extra_chapter_questions
 
 MET_QUESTIONS += joshi_topic_questions(mq)
 MET_QUESTIONS += joshi_more_questions(mq)
 MET_QUESTIONS += cpl_extra_questions(mq)
 MET_QUESTIONS += syllabus_more_questions(mq)
+MET_QUESTIONS += extra_chapter_questions(mq)
 
 
 def _drop_duplicate_stems(items):

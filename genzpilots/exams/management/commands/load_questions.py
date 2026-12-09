@@ -6,6 +6,7 @@ from django.core.management.base import BaseCommand
 from exams.models import Question, Subject
 from exams.met_question_data import MET_CHAPTERS
 from exams.bali_nav_chapters import nav_chapter
+from exams.atpl_question_data import ATPL_CHAPTERS
 from exams.question_data import (
     AR_CHAPTERS,
     AR_SLUG_REMAP,
@@ -20,6 +21,9 @@ CHAPTER_TITLES = {
     c["id"]: c["name"]
     for c in AR_CHAPTERS + MET_CHAPTERS + NAV_CHAPTERS + RAI_CHAPTERS
 }
+for _chapters in ATPL_CHAPTERS.values():
+    for _chapter in _chapters:
+        CHAPTER_TITLES.setdefault(_chapter["id"], _chapter["name"])
 
 
 class Command(BaseCommand):

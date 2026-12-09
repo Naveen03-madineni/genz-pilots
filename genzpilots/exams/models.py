@@ -14,6 +14,7 @@ class Profile(models.Model):
     name = models.CharField(max_length=120)
     mobile = models.CharField(max_length=10)
     role = models.CharField(max_length=20, choices=ROLE_CHOICES, default=ROLE_STUDENT)
+    track = models.CharField(max_length=8, blank=True, default="")
 
     def __str__(self):
         return self.name
