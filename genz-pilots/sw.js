@@ -1,4 +1,4 @@
-const CACHE = "genz-pilots-v55";
+const CACHE = "genz-pilots-v60";
 const ASSETS = [
   "./",
   "./index.html",
@@ -8,6 +8,8 @@ const ASSETS = [
   "./js/concept-videos.js",
   "./manifest.json",
   "./icons/icon.svg",
+  "./icons/icon-192.png",
+  "./icons/icon-512.png",
   "./icons/airliner.svg",
   "./icons/airliner-far.svg",
   "./icons/ga-plane.svg",
