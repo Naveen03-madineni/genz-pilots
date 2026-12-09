@@ -1,19 +1,68 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="Genz Pilots">
   <defs>
-    <linearGradient id="gpBg" x1="20" y1="8" x2="108" y2="122" gradientUnits="userSpaceOnUse">
-      <stop offset="0" stop-color="#49d0ef"/>
-      <stop offset="0.42" stop-color="#1486c4"/>
-      <stop offset="1" stop-color="#102a58"/>
+    <linearGradient id="gpSky" x1="16" y1="0" x2="112" y2="128" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#b9e2fb"/>
+      <stop offset="0.5" stop-color="#3aa0d4"/>
+      <stop offset="1" stop-color="#0e6498"/>
     </linearGradient>
-    <linearGradient id="gpGold" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#fff3c4"/>
-      <stop offset="1" stop-color="#e6a30f"/>
+    <linearGradient id="fuse" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="0.38" stop-color="#f4f7fb"/>
+      <stop offset="0.72" stop-color="#c9d5e6"/>
+      <stop offset="1" stop-color="#8ea0b8"/>
     </linearGradient>
+    <linearGradient id="wing" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#eef3f8"/>
+      <stop offset="1" stop-color="#9aabc0"/>
+    </linearGradient>
+    <linearGradient id="eng" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#d8e0ea"/>
+      <stop offset="0.5" stop-color="#6d7c90"/>
+      <stop offset="1" stop-color="#2c3644"/>
+    </linearGradient>
+    <linearGradient id="tail" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0" stop-color="#0b2a5c"/>
+      <stop offset="1" stop-color="#1d5de0"/>
+    </linearGradient>
+    <linearGradient id="gpSun" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fff6d4"/>
+      <stop offset="1" stop-color="#f0b423"/>
+    </linearGradient>
+    <clipPath id="gpTile">
+      <rect width="128" height="128" rx="36"/>
+    </clipPath>
   </defs>
-  <rect width="128" height="128" rx="36" fill="url(#gpBg)"/>
-  <path fill="url(#gpGold)" d="M62 66 34 50l-8 12 16 4-14 10 18-4 16 8z"/>
-  <path fill="url(#gpGold)" d="M66 66 94 50l8 12-16 4 14 10-18-4-16 8z"/>
-  <circle cx="64" cy="70" r="18" fill="#fff8e4"/>
-  <circle cx="64" cy="70" r="12" fill="url(#gpGold)"/>
-  <path fill="#fff8e4" d="M64 61.5l2.1 4.4 4.8.6-3.5 3.3.9 4.7L64 72.2l-4.3 2.3.9-4.7-3.5-3.3 4.8-.6z"/>
+  <g clip-path="url(#gpTile)">
+    <rect width="128" height="128" fill="url(#gpSky)"/>
+    <circle cx="102" cy="26" r="14" fill="url(#gpSun)"/>
+    <circle cx="102" cy="26" r="6.5" fill="#fff7dc"/>
+    <g transform="translate(64 70) rotate(-24) scale(0.162) translate(-340 -118)">
+      <path d="M438 118 L602 92 L618 108 L520 128 L438 130 Z" fill="url(#wing)"/>
+      <path d="M70 112 C88 78 130 70 188 74 L470 78 C530 80 572 90 598 108 C572 132 520 142 430 144 L200 148 C130 148 86 140 70 112 Z" fill="url(#fuse)"/>
+      <path d="M78 108 C96 86 140 82 188 84 L430 86 C500 88 560 98 592 114 C560 118 500 116 430 114 L188 112 C140 112 98 114 78 108 Z" fill="#ffffff" opacity="0.55"/>
+      <ellipse cx="118" cy="98" rx="22" ry="12" fill="#9ec9ff"/>
+      <path d="M98 98 Q118 86 138 98 Q118 104 98 98 Z" fill="#cfe6ff"/>
+      <g fill="#1a334d">
+        <ellipse cx="186" cy="100" rx="5" ry="3.4"/>
+        <ellipse cx="214" cy="100" rx="5" ry="3.4"/>
+        <ellipse cx="242" cy="100" rx="5" ry="3.4"/>
+        <ellipse cx="270" cy="100" rx="5" ry="3.4"/>
+        <ellipse cx="298" cy="100" rx="5" ry="3.4"/>
+        <ellipse cx="326" cy="100" rx="5" ry="3.4"/>
+        <ellipse cx="354" cy="100" rx="5" ry="3.4"/>
+        <ellipse cx="382" cy="100" rx="5" ry="3.4"/>
+        <ellipse cx="410" cy="100" rx="5" ry="3.4"/>
+      </g>
+      <path d="M132 118 H500" stroke="#0b2a5c" stroke-width="2.4"/>
+      <path d="M132 122 H500" stroke="#e6a51a" stroke-width="1.6"/>
+      <path d="M268 120 L430 148 L390 168 L250 138 Z" fill="url(#wing)"/>
+      <g transform="translate(318 150)">
+        <ellipse cx="0" cy="18" rx="22" ry="20" fill="url(#eng)"/>
+        <ellipse cx="-14" cy="18" rx="7" ry="14" fill="#1b2430"/>
+      </g>
+      <path d="M520 86 L568 18 L592 22 L560 92 Z" fill="url(#tail)"/>
+      <path d="M528 78 L562 28" stroke="#ffd56a" stroke-width="4"/>
+      <path d="M530 100 L610 86 L618 98 L538 112 Z" fill="#c5d0de"/>
+    </g>
+  </g>
 </svg>
