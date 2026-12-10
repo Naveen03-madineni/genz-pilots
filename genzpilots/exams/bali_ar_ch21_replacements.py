@@ -50,8 +50,8 @@ CH21_REMOVED = [
 CH21_NEW = [
     item("When a State requires a general declaration, the information is limited to:", [
         "The elements set out in Annex 9, and it is accepted in electronic or paper form",
-        "Whatever extra fields the airport adds on the day",
-        "The passenger meal orders",
+        "Any extra cargo fields the operator adds",
+        "The passenger seating plan",
         "A free-text note only",
     ], 0, "The same limit applies on the occasions when a general declaration is required. A passenger manifest is not normally required."),
     item("If a State wants the cargo manifest on paper, it:", [
@@ -166,7 +166,7 @@ CH21_NEW = [
         "Not less than four working hours before the scheduled departure, so it can be examined",
         "After the aircraft has pushed back",
         "Only if the captain asks",
-        "At any time in the next week",
+        "Not later than 30 minutes before departure",
     ], 0, "It is presented far enough ahead for the examination before the flight it is booked on."),
     item("Controls on the issue of a crew member certificate include:", [
         "A background check and confirmation that the person is employed, before the certificate is issued",

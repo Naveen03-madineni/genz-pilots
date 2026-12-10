@@ -53,7 +53,7 @@ AR_EXTRA_QUESTIONS = [
     aq(
         "national-law",
         "The Aircraft Rules that carry most day-to-day licensing and flying rules in India are the:",
-        ["Aircraft Rules, 1937", "Motor Vehicles Rules", "Companies Act rules", "IT Rules"],
+        ["Aircraft Rules, 1937", "The Aircraft Act, 1934, by itself", "Annex 1, as if it issued the Indian licence", "A Civil Aviation Requirement with no rule behind it"],
         0,
         "The Aircraft Act, 1934 is the parent law. Detailed rules on licences, operations and aerodromes sit mainly in the Aircraft Rules, 1937, plus CARs issued by DGCA.",
     ),

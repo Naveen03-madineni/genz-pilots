@@ -72,7 +72,7 @@ BALI_AR_CH2_STUDIED = [
         [
             "The rules of the State of Registry only",
             "Those established under the Chicago Convention",
-            "Whatever the pilot chooses",
+            "The rules of the State of the operator only",
             "The rules of the nearest FIR, even when they differ from the Convention",
         ],
         1,

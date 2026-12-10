@@ -18,7 +18,30 @@ from exams.question_data import (
     ar_chapter,
 )
 
-BANK_REVISION = "2026-12-09-nav-syllabus"
+BANK_REVISION = "2026-12-10-related-options"
+
+
+def spread_correct_answers(questions):
+    """Put the keyed answer on A, B, C and D in turn. The correct text does not change."""
+    spread = []
+    slot = 0
+    for question in questions:
+        options = list(question.get("options") or [])
+        answer = question.get("answer")
+        if not isinstance(answer, int) or answer < 0 or answer >= len(options) or len(options) != 4:
+            spread.append(question)
+            continue
+        correct = options[answer]
+        others = [option for index, option in enumerate(options) if index != answer]
+        target = slot % 4
+        slot += 1
+        new_options = others[:]
+        new_options.insert(target, correct)
+        updated = dict(question)
+        updated["options"] = new_options
+        updated["answer"] = target
+        spread.append(updated)
+    return spread
 
 CHAPTER_TITLES = {
     c["id"]: c["name"]
@@ -69,7 +92,10 @@ class Command(BaseCommand):
             if is_new:
                 created_subjects += 1
             Question.objects.filter(subject=subject).delete()
-            for q in QUESTIONS.get(item["slug"], []):
+            rows = QUESTIONS.get(item["slug"], [])
+            if item["slug"] == "air-regulations":
+                rows = spread_correct_answers(rows)
+            for q in rows:
                 chapter_slug = q.get("chapter") or ""
                 chapter_title = q.get("chapter_title") or ""
                 if item["slug"] == "air-regulations" and not chapter_slug:

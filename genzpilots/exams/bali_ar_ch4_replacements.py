@@ -127,7 +127,7 @@ CH4_NEW = [
     ], 0, "An intended flight plan is filed at least 3 hours, and not more than 120 hours, before EOBT. A delay of 15 minutes or more is notified, and the old plan is amended or replaced."),
     item("A report of arrival is made, for a flight whose plan covered the flight to the destination:", [
         "In person, by radiotelephony or by data link, as soon as possible after landing, to the ATS unit at the arrival aerodrome",
-        "Only by post the next week",
+        "Within 30 minutes by telephone to the departure aerodrome only",
         "Only if the flight was VFR",
         "To the operator and not to ATS",
     ], 0, "If the fuel endurance or the number of persons on board, as given before departure, is wrong at departure, that is a significant change and must be reported."),

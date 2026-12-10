@@ -178,7 +178,7 @@ CH16_NEW = [
         "The certificate of airworthiness, or the special certificate, without a separate cancellation notice",
         "Only the registration mark",
         "The pilot's medical",
-        "The aerodrome licence",
+        "Only the certificate of registration",
     ], 0, "A major defect that would make a later flight unsafe does the same. So does work that was not done in the way the rules require."),
     item("A flight test can be required by the Director General:", [
         "As a condition of the certificate of airworthiness remaining in force, when he doubts the safety of the aircraft or of the type",

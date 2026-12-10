@@ -946,7 +946,7 @@ BALI_AR_EXPAND_A = [
             "30 cm high, the same minimum as a fuselage mark",
             "50 cm high",
             "10 cm high",
-            "Whatever height the pilot chooses",
+            "20 cm high",
         ],
         1,
         "Wings of a heavier-than-air aircraft are also at least 50 cm. The fuselage and vertical tail of a heavier-than-air aircraft are the surfaces with the 30 cm minimum. Unmanned free balloons are sized by the State of Registry.",
@@ -1595,7 +1595,7 @@ BALI_AR_EXPAND_A = [
         [
             "The aerodrome name, a letter designator, time, runway in use, wind, visibility or RVR, weather, cloud, temperature, dew point, QNH and significant aerodrome warnings",
             "A take-off clearance for every aircraft listening",
-            "Only the destination forecast for next week",
+            "Only the destination TAF, with no aerodrome observations",
             "The passenger load",
         ],
         0,

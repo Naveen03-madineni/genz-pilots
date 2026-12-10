@@ -547,8 +547,8 @@ def extra_chapter_questions(mq):
             [
                 "Net heating in the tropics and net cooling at higher latitudes",
                 "The daily sea breeze alone",
-                "Ice accretion on aircraft",
-                "A 22° halo",
+                "Friction at the surface alone",
+                "Latent heat released only above the tropopause",
             ],
             0,
             "The tropics receive more sun than they lose. Higher latitudes lose more than they receive. The cells and the jets carry that heat poleward.",
@@ -674,8 +674,8 @@ def extra_chapter_questions(mq):
             [
                 "Standing clouds in the crests, while the air flows through them",
                 "Thunderstorms moving with the gradient wind",
-                "Fog on the runway",
-                "A 22° halo",
+                "Fog sitting on the runway in the valley",
+                "Cloud that drifts downwind at the speed of the gradient wind",
             ],
             0,
             "The cloud forms where the wave lifts air to saturation and dissolves where the wave descends. The cloud stays over one place. The smooth lens shape is a sign of a wave, and of possible severe turbulence nearby.",
@@ -827,9 +827,9 @@ def extra_chapter_questions(mq):
             "Mountain-wave turbulence is reported to other pilots by:",
             [
                 "A PIREP or a SIGMET for severe turbulence",
-                "A 22° halo",
-                "The QFE on the ATIS only",
-                "A rainbow",
+                "A SPECI issued only for a ceiling change",
+                "A routine METAR from a valley aerodrome",
+                "An AIRMET for moderate icing",
             ],
             0,
             "Forecasts can warn that waves are likely. Aircraft reports confirm they are happening. Both belong in the pre-flight briefing when the route crosses a range.",
@@ -1475,8 +1475,8 @@ def extra_chapter_questions(mq):
             [
                 "Toward the direction the wind is blowing from",
                 "Toward the direction the wind is blowing to",
-                "Always north, whatever the wind",
-                "At the dew point, not the wind",
+                "Straight up from the circle on every station",
+                "From the circle toward the dew-point figure",
             ],
             0,
             "The staff is the direction the wind comes from. A staff pointing down from the circle means a north wind. Feathers sit on the staff and show the speed.",
@@ -1684,7 +1684,7 @@ def extra_chapter_questions(mq):
             "Wind feathers are drawn on the staff:",
             [
                 "On the side that points to lower pressure in the northern hemisphere",
-                "Always on the east side, whatever the wind",
+                "On the high-pressure side in the northern hemisphere",
                 "Inside the station circle",
                 "Only when the sky is overcast",
             ],
@@ -2233,7 +2233,7 @@ def extra_chapter_questions(mq):
             [
                 "Strong flow outward from a small point, toward and away from the radar",
                 "A uniform wind with no divergence",
-                "A 22° halo",
+                "A smooth area of no divergence beyond the storm",
                 "An empty screen in heavy rain",
             ],
             0,
@@ -2626,8 +2626,8 @@ def extra_chapter_questions(mq):
             "On a significant-weather chart the jet is drawn as:",
             [
                 "A thick line with feathers and pennants showing the core speed, and a flight level",
-                "A station circle",
-                "A 22° halo",
+                "A surface-station wind staff",
+                "A dotted line used only for moderate icing",
                 "An isobar of 1013 hPa only",
             ],
             0,
@@ -2766,7 +2766,7 @@ def extra_chapter_questions(mq):
             "With the correct QNH set, an altimeter on the aerodrome should read:",
             [
                 "The published elevation of the field",
-                "Zero, whatever the elevation",
+                "About zero, as it would with QFE set",
                 "The transition level",
                 "1013 ft",
             ],
@@ -4217,7 +4217,7 @@ def extra_chapter_questions(mq):
             [
                 "Warmer and less dense, which is why density altitude rises in the afternoon",
                 "Denser, because radiation packs the molecules",
-                "Saturated at once, whatever the dew point",
+                "Saturated at once, even when the dew point is much lower",
                 "Colder than the dawn temperature",
             ],
             0,

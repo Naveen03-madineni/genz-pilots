@@ -53,7 +53,7 @@ CH19_NEW = [
     item("243 MHz, paired with 121.5 MHz, is:", [
         "The international UHF distress frequency",
         "An ATIS frequency",
-        "A company operations frequency only",
+        "The VHF distress frequency itself, not the UHF pair",
         "The marker frequency",
     ], 0, "121.5 MHz is the international VHF distress frequency in that same pair. 2 182 kHz is the international MF distress frequency, and 500 kHz is the international maritime distress frequency."),
     item("The special-purpose transponder codes named with those distress frequencies are:", [
@@ -142,7 +142,7 @@ CH19_NEW = [
     ], 0, "That is the meaning printed against the abbreviation."),
     item("An emergency-locator transmission can be on:", [
         "121.5 MHz, 243 MHz and 406 MHz",
-        "The ATIS only",
+        "The aerodrome tower frequency only",
         "500 kHz only",
         "The company frequency only",
     ], 0, "121.5 and 243 MHz are also the international VHF and UHF distress frequencies. 406 MHz is the other locator frequency named here."),

@@ -179,7 +179,7 @@ CH22_NEW = [
     item("Code-sharing and other collaborative arrangements are covered in:", [
         "The later amendment of Annex 17, with the management of the response to unlawful interference",
         "Annex 9, as a customs form",
-        "The passenger manifest only",
+        "Annex 6, as an operations limitation only",
         "The airworthiness chapter",
     ], 0, "That amendment also extends provisions to domestic operations and to national quality control."),
     item("The Aircraft (Security) Rules that govern aircraft and airport security in India are the rules of:", [

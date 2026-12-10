@@ -402,7 +402,7 @@ CH9_NEW = [
         "±200 ft in RVSM airspace and ±300 ft elsewhere, and the criterion is not set tighter than ±200 ft",
         "±1 000 ft in every case",
         "±50 ft, including geometric height",
-        "Whatever the pilot estimates",
+        "Within ±500 ft in RVSM airspace",
     ], 0, "Geometric height is not used for separation. On first contact with a radar unit the pilot reports the level being maintained or passed, so the readout can be checked."),
     item("surveillance", T9, "If the Mode C or ADS-B level stays outside tolerance after the pilot has checked the pressure setting and confirmed the level, ATC may say:", [
         "STOP SQUAWK CHARLIE, WRONG INDICATION, or the equivalent stop for ADS-B altitude",

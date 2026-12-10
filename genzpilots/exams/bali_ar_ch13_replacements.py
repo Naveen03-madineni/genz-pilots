@@ -108,7 +108,7 @@ CH13_NEW = [
         "The decision altitude or decision height",
         "The minimum sector altitude",
         "The transition level",
-        "1 000 ft above the aerodrome, whatever the chart says",
+        "The minimum descent altitude used on a non-precision approach",
     ], 0, "On a non-precision approach it is started at the specified point, and not lower than the minimum descent altitude or height. Each instrument approach has only one missed approach, and that procedure states where it begins and the point or height where it ends."),
     item("If a non-precision procedure has a step-down fix, the two obstacle-clearance values mean:", [
         "The higher one is for the primary procedure, and the lower one applies only when the step-down fix has been identified",
