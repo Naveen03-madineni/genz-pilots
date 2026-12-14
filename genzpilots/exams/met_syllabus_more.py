@@ -9,9 +9,26 @@ Correct answers are placed on A, B, C and D in turn.
 def syllabus_more_questions(mq):
     rows = []
 
+    # Index of the correct option in each list below. The rotating key was
+    # pointing at a wrong choice on many items, so a right pick was marked wrong.
+    keys = [
+        0, 1, 2, 3, 0, 1, 2, 3, 2, 2,
+        3, 0, 1, 0, 2, 1, 2, 1, 2, 1,
+        1, 2, 2, 1, 1, 2, 3, 0, 1, 2,
+        0, 2, 2, 1, 1, 1, 1, 1, 1, 2,
+        2, 0, 1, 2, 1, 2, 1, 0, 1, 2,
+        0, 1, 1, 1, 1, 1, 1, 1, 1, 1,
+        0, 1, 1, 1, 1, 0, 3, 1, 1, 1,
+        1, 1, 1, 0, 1, 1, 1, 1, 1, 1,
+        1, 1, 1, 1, 1, 1, 1, 1, 1, 0,
+        1, 3, 1, 1, 1, 0, 1, 1, 1, 1,
+    ]
+    if len(keys) != 100:
+        raise RuntimeError("Meteorology answer keys are incomplete")
+
     def add(chapter, q, options, explain, difficulty, objective):
         rows.append(
-            mq(chapter, q, options, len(rows) % 4, explain, difficulty, objective)
+            mq(chapter, q, options, keys[len(rows)], explain, difficulty, objective)
         )
 
     # --- Atmosphere / ISA / altimetry ---
@@ -106,8 +123,8 @@ def syllabus_more_questions(mq):
     add(
         "atmosphere",
         "Ozone that absorbs much ultraviolet radiation is mainly in the:",
-        ["Lower troposphere", "Stratosphere", "Cabin only", "Ionosphere only"],
-        "The ozone layer sits in the stratosphere. It is not the gas that drives day-to-day weather.",
+        ["Stratosphere", "Troposphere", "Mesosphere", "Thermosphere"],
+        "The ozone layer sits in the stratosphere, with the greatest amount around 20–30 km. It is not the gas that drives day-to-day weather.",
         "easy",
         "1.1 Composition — ozone",
     )
@@ -122,8 +139,8 @@ def syllabus_more_questions(mq):
     add(
         "atmosphere",
         "A temperature inversion means temperature:",
-        ["Falls faster than DALR", "Stays at −56.5°C", "Increases with height", "Equals dew point at the surface only"],
-        "An inversion is a very stable layer. It caps haze, smoke and low cloud and resists vertical mixing.",
+        ["Increases with height", "Falls at about 2°C per 1000 ft", "Falls at the dry adiabatic lapse rate", "Stays constant with height"],
+        "An inversion means temperature rises with height. It is a very stable layer. It caps haze, smoke and low cloud and resists vertical mixing.",
         "easy",
         "1.1 Inversion",
     )

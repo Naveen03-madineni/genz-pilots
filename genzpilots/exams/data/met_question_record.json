@@ -2912,7 +2912,7 @@
       "source_note": "Original Genz Pilots practice. Objective mapped to DGCA CAR Section 7 Series B Part VI Aviation Meteorology (public syllabus). Independently written from general aviation meteorology. Not an official DGCA exam question. Not copied from I.C. Joshi or other copyrighted material. I.C. Joshi Aviation Meteorology is recommended reading for the same chapter topics only — these items are not from that book. Study-book chapter students often use (I.C. Joshi Aviation Meteorology): Altimetry. Question text is original. Syllabus heading: 1.1 Altimetry — temperature error.",
       "joshi_topic": "Altimetry",
       "question": "In air colder than ISA, for a given indicated altitude, true altitude is:",
-      "correct_option": "Higher than indicated",
+      "correct_option": "Lower than indicated",
       "official_exam_item": false,
       "copied_from_ic_joshi": false
     },
@@ -2925,7 +2925,7 @@
       "source_note": "Original Genz Pilots practice. Objective mapped to DGCA CAR Section 7 Series B Part VI Aviation Meteorology (public syllabus). Independently written from general aviation meteorology. Not an official DGCA exam question. Not copied from I.C. Joshi or other copyrighted material. I.C. Joshi Aviation Meteorology is recommended reading for the same chapter topics only — these items are not from that book. Study-book chapter students often use (I.C. Joshi Aviation Meteorology): Altimetry. Question text is original. Syllabus heading: 1.1 Pressure altitude.",
       "joshi_topic": "Altimetry",
       "question": "Pressure altitude is indicated when the subscale is set to:",
-      "correct_option": "QNH of the field",
+      "correct_option": "1013.25 hPa",
       "official_exam_item": false,
       "copied_from_ic_joshi": false
     },
@@ -2938,7 +2938,7 @@
       "source_note": "Original Genz Pilots practice. Objective mapped to DGCA CAR Section 7 Series B Part VI Aviation Meteorology (public syllabus). Independently written from general aviation meteorology. Not an official DGCA exam question. Not copied from I.C. Joshi or other copyrighted material. I.C. Joshi Aviation Meteorology is recommended reading for the same chapter topics only — these items are not from that book. Study-book chapter students often use (I.C. Joshi Aviation Meteorology): Altimetry. Question text is original. Syllabus heading: 1.1 Pressure–height.",
       "joshi_topic": "Altimetry",
       "question": "Near sea level, 1 hPa of pressure is roughly:",
-      "correct_option": "100 ft",
+      "correct_option": "about 27–30 ft",
       "official_exam_item": false,
       "copied_from_ic_joshi": false
     },
@@ -2951,7 +2951,7 @@
       "source_note": "Original Genz Pilots practice. Objective mapped to DGCA CAR Section 7 Series B Part VI Aviation Meteorology (public syllabus). Independently written from general aviation meteorology. Not an official DGCA exam question. Not copied from I.C. Joshi or other copyrighted material. I.C. Joshi Aviation Meteorology is recommended reading for the same chapter topics only — these items are not from that book. Study-book chapter students often use (I.C. Joshi Aviation Meteorology): The Atmosphere, Temperature and Pressure. Question text is original. Syllabus heading: 1.1 Composition — ozone.",
       "joshi_topic": "The Atmosphere, Temperature and Pressure",
       "question": "Ozone that absorbs much ultraviolet radiation is mainly in the:",
-      "correct_option": "Ionosphere only",
+      "correct_option": "Stratosphere",
       "official_exam_item": false,
       "copied_from_ic_joshi": false
     },
@@ -2964,7 +2964,7 @@
       "source_note": "Original Genz Pilots practice. Objective mapped to DGCA CAR Section 7 Series B Part VI Aviation Meteorology (public syllabus). Independently written from general aviation meteorology. Not an official DGCA exam question. Not copied from I.C. Joshi or other copyrighted material. I.C. Joshi Aviation Meteorology is recommended reading for the same chapter topics only — these items are not from that book. Study-book chapter students often use (I.C. Joshi Aviation Meteorology): Air Density and Humidity. Question text is original. Syllabus heading: 1.1 Water vapour.",
       "joshi_topic": "Air Density and Humidity",
       "question": "Water vapour in the atmosphere is important because it:",
-      "correct_option": "Is always 21% by volume",
+      "correct_option": "Can condense, release latent heat and form cloud",
       "official_exam_item": false,
       "copied_from_ic_joshi": false
     },
@@ -2977,7 +2977,7 @@
       "source_note": "Original Genz Pilots practice. Objective mapped to DGCA CAR Section 7 Series B Part VI Aviation Meteorology (public syllabus). Independently written from general aviation meteorology. Not an official DGCA exam question. Not copied from I.C. Joshi or other copyrighted material. I.C. Joshi Aviation Meteorology is recommended reading for the same chapter topics only — these items are not from that book. Study-book chapter students often use (I.C. Joshi Aviation Meteorology): The Atmosphere, Temperature and Pressure. Question text is original. Syllabus heading: 1.1 Inversion.",
       "joshi_topic": "The Atmosphere, Temperature and Pressure",
       "question": "A temperature inversion means temperature:",
-      "correct_option": "Stays at −56.5°C",
+      "correct_option": "Increases with height",
       "official_exam_item": false,
       "copied_from_ic_joshi": false
     },
@@ -3003,7 +3003,7 @@
       "source_note": "Original Genz Pilots practice. Objective mapped to DGCA CAR Section 7 Series B Part VI Aviation Meteorology (public syllabus). Independently written from general aviation meteorology. Not an official DGCA exam question. Not copied from I.C. Joshi or other copyrighted material. I.C. Joshi Aviation Meteorology is recommended reading for the same chapter topics only — these items are not from that book. Study-book chapter students often use (I.C. Joshi Aviation Meteorology): Wind and Turbulence. Question text is original. Syllabus heading: 1.2 Wind — Coriolis.",
       "joshi_topic": "Wind and Turbulence",
       "question": "Coriolis force in the northern hemisphere deflects moving air to the:",
-      "correct_option": "Towards the equator always",
+      "correct_option": "Right",
       "official_exam_item": false,
       "copied_from_ic_joshi": false
     },
@@ -3016,7 +3016,7 @@
       "source_note": "Original Genz Pilots practice. Objective mapped to DGCA CAR Section 7 Series B Part VI Aviation Meteorology (public syllabus). Independently written from general aviation meteorology. Not an official DGCA exam question. Not copied from I.C. Joshi or other copyrighted material. I.C. Joshi Aviation Meteorology is recommended reading for the same chapter topics only — these items are not from that book. Study-book chapter students often use (I.C. Joshi Aviation Meteorology): Wind and Turbulence. Question text is original. Syllabus heading: 1.2 Buys Ballot.",
       "joshi_topic": "Wind and Turbulence",
       "question": "Buys Ballot’s law in the northern hemisphere: stand with your back to the wind and the low pressure is:",
-      "correct_option": "On your right",
+      "correct_option": "On your left",
       "official_exam_item": false,
       "copied_from_ic_joshi": false
     },
@@ -3055,7 +3055,7 @@
       "source_note": "Original Genz Pilots practice. Objective mapped to DGCA CAR Section 7 Series B Part VI Aviation Meteorology (public syllabus). Independently written from general aviation meteorology. Not an official DGCA exam question. Not copied from I.C. Joshi or other copyrighted material. I.C. Joshi Aviation Meteorology is recommended reading for the same chapter topics only — these items are not from that book. Study-book chapter students often use (I.C. Joshi Aviation Meteorology): Wind and Turbulence. Question text is original. Syllabus heading: 1.2 Local winds — sea breeze.",
       "joshi_topic": "Wind and Turbulence",
       "question": "A sea breeze typically blows:",
-      "correct_option": "From sea to land at night",
+      "correct_option": "From sea to land by day",
       "official_exam_item": false,
       "copied_from_ic_joshi": false
     },
@@ -3068,7 +3068,7 @@
       "source_note": "Original Genz Pilots practice. Objective mapped to DGCA CAR Section 7 Series B Part VI Aviation Meteorology (public syllabus). Independently written from general aviation meteorology. Not an official DGCA exam question. Not copied from I.C. Joshi or other copyrighted material. I.C. Joshi Aviation Meteorology is recommended reading for the same chapter topics only — these items are not from that book. Study-book chapter students often use (I.C. Joshi Aviation Meteorology): Jet streams. Question text is original. Syllabus heading: 1.2 Jet stream — definition.",
       "joshi_topic": "Jet streams",
       "question": "A jet stream is a strong narrow current, commonly defined as at least about:",
-      "correct_option": "30 kt",
+      "correct_option": "60 kt",
       "official_exam_item": false,
       "copied_from_ic_joshi": false
     },
@@ -3094,7 +3094,7 @@
       "source_note": "Original Genz Pilots practice. Objective mapped to DGCA CAR Section 7 Series B Part VI Aviation Meteorology (public syllabus). Independently written from general aviation meteorology. Not an official DGCA exam question. Not copied from I.C. Joshi or other copyrighted material. I.C. Joshi Aviation Meteorology is recommended reading for the same chapter topics only — these items are not from that book. Study-book chapter students often use (I.C. Joshi Aviation Meteorology): Wind and Turbulence. Question text is original. Syllabus heading: 1.2 Friction.",
       "joshi_topic": "Wind and Turbulence",
       "question": "Surface friction makes the wind, compared with the wind aloft:",
-      "correct_option": "Independent of the isobars",
+      "correct_option": "Slower and turned toward lower pressure",
       "official_exam_item": false,
       "copied_from_ic_joshi": false
     },
@@ -3107,7 +3107,7 @@
       "source_note": "Original Genz Pilots practice. Objective mapped to DGCA CAR Section 7 Series B Part VI Aviation Meteorology (public syllabus). Independently written from general aviation meteorology. Not an official DGCA exam question. Not copied from I.C. Joshi or other copyrighted material. I.C. Joshi Aviation Meteorology is recommended reading for the same chapter topics only — these items are not from that book. Study-book chapter students often use (I.C. Joshi Aviation Meteorology): Wind and Turbulence. Question text is original. Syllabus heading: 1.2 Gust and squall.",
       "joshi_topic": "Wind and Turbulence",
       "question": "A gust is:",
-      "correct_option": "A lasting change of the mean wind for hours",
+      "correct_option": "A short-lived increase above the mean wind",
       "official_exam_item": false,
       "copied_from_ic_joshi": false
     },
@@ -3120,7 +3120,7 @@
       "source_note": "Original Genz Pilots practice. Objective mapped to DGCA CAR Section 7 Series B Part VI Aviation Meteorology (public syllabus). Independently written from general aviation meteorology. Not an official DGCA exam question. Not copied from I.C. Joshi or other copyrighted material. I.C. Joshi Aviation Meteorology is recommended reading for the same chapter topics only — these items are not from that book. Study-book chapter students often use (I.C. Joshi Aviation Meteorology): Wind and Turbulence. Question text is original. Syllabus heading: 1.2 Wind reporting.",
       "joshi_topic": "Wind and Turbulence",
       "question": "Wind direction in a METAR is:",
-      "correct_option": "True, toward which it blows",
+      "correct_option": "True, from which it blows",
       "official_exam_item": false,
       "copied_from_ic_joshi": false
     },
@@ -3133,7 +3133,7 @@
       "source_note": "Original Genz Pilots practice. Objective mapped to DGCA CAR Section 7 Series B Part VI Aviation Meteorology (public syllabus). Independently written from general aviation meteorology. Not an official DGCA exam question. Not copied from I.C. Joshi or other copyrighted material. I.C. Joshi Aviation Meteorology is recommended reading for the same chapter topics only — these items are not from that book. Study-book chapter students often use (I.C. Joshi Aviation Meteorology): Jet streams. Question text is original. Syllabus heading: 1.2 Subtropical jet.",
       "joshi_topic": "Jet streams",
       "question": "The subtropical jet is typically found:",
-      "correct_option": "On the winter pole",
+      "correct_option": "In the upper troposphere on the poleward side of the Hadley cell",
       "official_exam_item": false,
       "copied_from_ic_joshi": false
     },
@@ -3146,7 +3146,7 @@
       "source_note": "Original Genz Pilots practice. Objective mapped to DGCA CAR Section 7 Series B Part VI Aviation Meteorology (public syllabus). Independently written from general aviation meteorology. Not an official DGCA exam question. Not copied from I.C. Joshi or other copyrighted material. I.C. Joshi Aviation Meteorology is recommended reading for the same chapter topics only — these items are not from that book. Study-book chapter students often use (I.C. Joshi Aviation Meteorology): Humidity, Density and Adiabatic Processes. Question text is original. Syllabus heading: 1.3 Humidity — saturation.",
       "joshi_topic": "Humidity, Density and Adiabatic Processes",
       "question": "Relative humidity is 100% when:",
-      "correct_option": "QNH is 1013",
+      "correct_option": "Temperature equals dew point",
       "official_exam_item": false,
       "copied_from_ic_joshi": false
     },
@@ -3159,7 +3159,7 @@
       "source_note": "Original Genz Pilots practice. Objective mapped to DGCA CAR Section 7 Series B Part VI Aviation Meteorology (public syllabus). Independently written from general aviation meteorology. Not an official DGCA exam question. Not copied from I.C. Joshi or other copyrighted material. I.C. Joshi Aviation Meteorology is recommended reading for the same chapter topics only — these items are not from that book. Study-book chapter students often use (I.C. Joshi Aviation Meteorology): Humidity, Density and Adiabatic Processes. Question text is original. Syllabus heading: 1.3 Dew point.",
       "joshi_topic": "Humidity, Density and Adiabatic Processes",
       "question": "Dew point is the temperature at which:",
-      "correct_option": "ISA lapse stops",
+      "correct_option": "Air becomes saturated if cooled at constant pressure",
       "official_exam_item": false,
       "copied_from_ic_joshi": false
     },
@@ -3172,7 +3172,7 @@
       "source_note": "Original Genz Pilots practice. Objective mapped to DGCA CAR Section 7 Series B Part VI Aviation Meteorology (public syllabus). Independently written from general aviation meteorology. Not an official DGCA exam question. Not copied from I.C. Joshi or other copyrighted material. I.C. Joshi Aviation Meteorology is recommended reading for the same chapter topics only — these items are not from that book. Study-book chapter students often use (I.C. Joshi Aviation Meteorology): Humidity, Density and Adiabatic Processes. Question text is original. Syllabus heading: 1.3 DALR.",
       "joshi_topic": "Humidity, Density and Adiabatic Processes",
       "question": "The dry adiabatic lapse rate is about:",
-      "correct_option": "1.5°C / 1000 ft",
+      "correct_option": "3°C / 1000 ft",
       "official_exam_item": false,
       "copied_from_ic_joshi": false
     },
@@ -3185,7 +3185,7 @@
       "source_note": "Original Genz Pilots practice. Objective mapped to DGCA CAR Section 7 Series B Part VI Aviation Meteorology (public syllabus). Independently written from general aviation meteorology. Not an official DGCA exam question. Not copied from I.C. Joshi or other copyrighted material. I.C. Joshi Aviation Meteorology is recommended reading for the same chapter topics only — these items are not from that book. Study-book chapter students often use (I.C. Joshi Aviation Meteorology): Humidity, Density and Adiabatic Processes. Question text is original. Syllabus heading: 1.3 SALR.",
       "joshi_topic": "Humidity, Density and Adiabatic Processes",
       "question": "The saturated adiabatic lapse rate is less than the DALR because:",
-      "correct_option": "Pressure always rises in cloud",
+      "correct_option": "Latent heat is released by condensation",
       "official_exam_item": false,
       "copied_from_ic_joshi": false
     },
@@ -3198,7 +3198,7 @@
       "source_note": "Original Genz Pilots practice. Objective mapped to DGCA CAR Section 7 Series B Part VI Aviation Meteorology (public syllabus). Independently written from general aviation meteorology. Not an official DGCA exam question. Not copied from I.C. Joshi or other copyrighted material. I.C. Joshi Aviation Meteorology is recommended reading for the same chapter topics only — these items are not from that book. Study-book chapter students often use (I.C. Joshi Aviation Meteorology): Humidity, Density and Adiabatic Processes. Question text is original. Syllabus heading: 1.3 Conditional instability.",
       "joshi_topic": "Humidity, Density and Adiabatic Processes",
       "question": "Conditional instability means the environmental lapse rate is:",
-      "correct_option": "Greater than the DALR",
+      "correct_option": "Between the SALR and the DALR",
       "official_exam_item": false,
       "copied_from_ic_joshi": false
     },
@@ -3224,7 +3224,7 @@
       "source_note": "Original Genz Pilots practice. Objective mapped to DGCA CAR Section 7 Series B Part VI Aviation Meteorology (public syllabus). Independently written from general aviation meteorology. Not an official DGCA exam question. Not copied from I.C. Joshi or other copyrighted material. I.C. Joshi Aviation Meteorology is recommended reading for the same chapter topics only — these items are not from that book. Study-book chapter students often use (I.C. Joshi Aviation Meteorology): Humidity, Density and Adiabatic Processes. Question text is original. Syllabus heading: 1.3 Latent heat.",
       "joshi_topic": "Humidity, Density and Adiabatic Processes",
       "question": "Latent heat is absorbed from the air when:",
-      "correct_option": "Air descends dry",
+      "correct_option": "Water evaporates or ice melts",
       "official_exam_item": false,
       "copied_from_ic_joshi": false
     },
@@ -3237,7 +3237,7 @@
       "source_note": "Original Genz Pilots practice. Objective mapped to DGCA CAR Section 7 Series B Part VI Aviation Meteorology (public syllabus). Independently written from general aviation meteorology. Not an official DGCA exam question. Not copied from I.C. Joshi or other copyrighted material. I.C. Joshi Aviation Meteorology is recommended reading for the same chapter topics only — these items are not from that book. Study-book chapter students often use (I.C. Joshi Aviation Meteorology): Humidity, Density and Adiabatic Processes. Question text is original. Syllabus heading: 1.3 Condensation level.",
       "joshi_topic": "Humidity, Density and Adiabatic Processes",
       "question": "A rising unsaturated parcel cools at the DALR until it reaches:",
-      "correct_option": "The ozone layer",
+      "correct_option": "The condensation level, then the SALR",
       "official_exam_item": false,
       "copied_from_ic_joshi": false
     },
@@ -3250,7 +3250,7 @@
       "source_note": "Original Genz Pilots practice. Objective mapped to DGCA CAR Section 7 Series B Part VI Aviation Meteorology (public syllabus). Independently written from general aviation meteorology. Not an official DGCA exam question. Not copied from I.C. Joshi or other copyrighted material. I.C. Joshi Aviation Meteorology is recommended reading for the same chapter topics only — these items are not from that book. Study-book chapter students often use (I.C. Joshi Aviation Meteorology): Humidity, Density and Adiabatic Processes. Question text is original. Syllabus heading: 1.3 Moisture measures.",
       "joshi_topic": "Humidity, Density and Adiabatic Processes",
       "question": "Absolute humidity and mixing ratio both describe:",
-      "correct_option": "Only wind speed",
+      "correct_option": "How much water vapour is in the air",
       "official_exam_item": false,
       "copied_from_ic_joshi": false
     },
@@ -3276,7 +3276,7 @@
       "source_note": "Original Genz Pilots practice. Objective mapped to DGCA CAR Section 7 Series B Part VI Aviation Meteorology (public syllabus). Independently written from general aviation meteorology. Not an official DGCA exam question. Not copied from I.C. Joshi or other copyrighted material. I.C. Joshi Aviation Meteorology is recommended reading for the same chapter topics only — these items are not from that book. Study-book chapter students often use (I.C. Joshi Aviation Meteorology): Clouds, Fog, Mist, Haze and Visibility. Question text is original. Syllabus heading: 1.4 Cloud genera.",
       "joshi_topic": "Clouds, Fog, Mist, Haze and Visibility",
       "question": "Cumulus and cumulonimbus are:",
-      "correct_option": "Layered sheet clouds only",
+      "correct_option": "Heap / convective clouds",
       "official_exam_item": false,
       "copied_from_ic_joshi": false
     },
@@ -3289,7 +3289,7 @@
       "source_note": "Original Genz Pilots practice. Objective mapped to DGCA CAR Section 7 Series B Part VI Aviation Meteorology (public syllabus). Independently written from general aviation meteorology. Not an official DGCA exam question. Not copied from I.C. Joshi or other copyrighted material. I.C. Joshi Aviation Meteorology is recommended reading for the same chapter topics only — these items are not from that book. Study-book chapter students often use (I.C. Joshi Aviation Meteorology): Clouds, Fog, Mist, Haze and Visibility. Question text is original. Syllabus heading: 1.4 High cloud.",
       "joshi_topic": "Clouds, Fog, Mist, Haze and Visibility",
       "question": "Cirrus cloud is typically:",
-      "correct_option": "Fog on the runway",
+      "correct_option": "High, made of ice crystals",
       "official_exam_item": false,
       "copied_from_ic_joshi": false
     },
@@ -3302,7 +3302,7 @@
       "source_note": "Original Genz Pilots practice. Objective mapped to DGCA CAR Section 7 Series B Part VI Aviation Meteorology (public syllabus). Independently written from general aviation meteorology. Not an official DGCA exam question. Not copied from I.C. Joshi or other copyrighted material. I.C. Joshi Aviation Meteorology is recommended reading for the same chapter topics only — these items are not from that book. Study-book chapter students often use (I.C. Joshi Aviation Meteorology): Clouds, Fog, Mist, Haze and Visibility. Question text is original. Syllabus heading: 1.4 Radiation fog.",
       "joshi_topic": "Clouds, Fog, Mist, Haze and Visibility",
       "question": "Radiation fog is most likely:",
-      "correct_option": "On a windy sunny afternoon",
+      "correct_option": "On a clear, calm night with moist air",
       "official_exam_item": false,
       "copied_from_ic_joshi": false
     },
@@ -3315,7 +3315,7 @@
       "source_note": "Original Genz Pilots practice. Objective mapped to DGCA CAR Section 7 Series B Part VI Aviation Meteorology (public syllabus). Independently written from general aviation meteorology. Not an official DGCA exam question. Not copied from I.C. Joshi or other copyrighted material. I.C. Joshi Aviation Meteorology is recommended reading for the same chapter topics only — these items are not from that book. Study-book chapter students often use (I.C. Joshi Aviation Meteorology): Clouds, Fog, Mist, Haze and Visibility. Question text is original. Syllabus heading: 1.4 Steam fog.",
       "joshi_topic": "Clouds, Fog, Mist, Haze and Visibility",
       "question": "Steam fog (arctic sea smoke) forms when:",
-      "correct_option": "A warm front approaches",
+      "correct_option": "Very cold air lies over warmer water",
       "official_exam_item": false,
       "copied_from_ic_joshi": false
     },
@@ -3328,7 +3328,7 @@
       "source_note": "Original Genz Pilots practice. Objective mapped to DGCA CAR Section 7 Series B Part VI Aviation Meteorology (public syllabus). Independently written from general aviation meteorology. Not an official DGCA exam question. Not copied from I.C. Joshi or other copyrighted material. I.C. Joshi Aviation Meteorology is recommended reading for the same chapter topics only — these items are not from that book. Study-book chapter students often use (I.C. Joshi Aviation Meteorology): Clouds, Fog, Mist, Haze and Visibility. Question text is original. Syllabus heading: 1.4 Hill fog.",
       "joshi_topic": "Clouds, Fog, Mist, Haze and Visibility",
       "question": "Hill fog is essentially:",
-      "correct_option": "A dust storm",
+      "correct_option": "Cloud sitting on high ground",
       "official_exam_item": false,
       "copied_from_ic_joshi": false
     },
@@ -3341,7 +3341,7 @@
       "source_note": "Original Genz Pilots practice. Objective mapped to DGCA CAR Section 7 Series B Part VI Aviation Meteorology (public syllabus). Independently written from general aviation meteorology. Not an official DGCA exam question. Not copied from I.C. Joshi or other copyrighted material. I.C. Joshi Aviation Meteorology is recommended reading for the same chapter topics only — these items are not from that book. Study-book chapter students often use (I.C. Joshi Aviation Meteorology): Clouds, Fog, Mist, Haze and Visibility. Question text is original. Syllabus heading: 1.4 Mist and fog.",
       "joshi_topic": "Clouds, Fog, Mist, Haze and Visibility",
       "question": "Visibility in mist, in the usual METAR sense, is:",
-      "correct_option": "Less than 1000 m",
+      "correct_option": "1000 m or more, but less than 5000 m",
       "official_exam_item": false,
       "copied_from_ic_joshi": false
     },
@@ -3354,7 +3354,7 @@
       "source_note": "Original Genz Pilots practice. Objective mapped to DGCA CAR Section 7 Series B Part VI Aviation Meteorology (public syllabus). Independently written from general aviation meteorology. Not an official DGCA exam question. Not copied from I.C. Joshi or other copyrighted material. I.C. Joshi Aviation Meteorology is recommended reading for the same chapter topics only — these items are not from that book. Study-book chapter students often use (I.C. Joshi Aviation Meteorology): Clouds, Fog, Mist, Haze and Visibility. Question text is original. Syllabus heading: 1.4 Optical signs.",
       "joshi_topic": "Clouds, Fog, Mist, Haze and Visibility",
       "question": "A halo around the sun or moon usually indicates:",
-      "correct_option": "Cumulonimbus overhead",
+      "correct_option": "Cirrostratus ice crystals",
       "official_exam_item": false,
       "copied_from_ic_joshi": false
     },
@@ -3367,7 +3367,7 @@
       "source_note": "Original Genz Pilots practice. Objective mapped to DGCA CAR Section 7 Series B Part VI Aviation Meteorology (public syllabus). Independently written from general aviation meteorology. Not an official DGCA exam question. Not copied from I.C. Joshi or other copyrighted material. I.C. Joshi Aviation Meteorology is recommended reading for the same chapter topics only — these items are not from that book. Study-book chapter students often use (I.C. Joshi Aviation Meteorology): Clouds, Fog, Mist, Haze and Visibility. Question text is original. Syllabus heading: 1.4 Mountain wave.",
       "joshi_topic": "Clouds, Fog, Mist, Haze and Visibility",
       "question": "Lenticular cloud downwind of a ridge suggests:",
-      "correct_option": "Radiation fog",
+      "correct_option": "Mountain waves and possible turbulence",
       "official_exam_item": false,
       "copied_from_ic_joshi": false
     },
@@ -3380,7 +3380,7 @@
       "source_note": "Original Genz Pilots practice. Objective mapped to DGCA CAR Section 7 Series B Part VI Aviation Meteorology (public syllabus). Independently written from general aviation meteorology. Not an official DGCA exam question. Not copied from I.C. Joshi or other copyrighted material. I.C. Joshi Aviation Meteorology is recommended reading for the same chapter topics only — these items are not from that book. Study-book chapter students often use (I.C. Joshi Aviation Meteorology): Precipitation. Question text is original. Syllabus heading: 1.5 Virga.",
       "joshi_topic": "Precipitation",
       "question": "Rain that evaporates before reaching the ground is called:",
-      "correct_option": "Rime",
+      "correct_option": "Virga",
       "official_exam_item": false,
       "copied_from_ic_joshi": false
     },
@@ -3393,7 +3393,7 @@
       "source_note": "Original Genz Pilots practice. Objective mapped to DGCA CAR Section 7 Series B Part VI Aviation Meteorology (public syllabus). Independently written from general aviation meteorology. Not an official DGCA exam question. Not copied from I.C. Joshi or other copyrighted material. I.C. Joshi Aviation Meteorology is recommended reading for the same chapter topics only — these items are not from that book. Study-book chapter students often use (I.C. Joshi Aviation Meteorology): Precipitation. Question text is original. Syllabus heading: 1.5 Drizzle.",
       "joshi_topic": "Precipitation",
       "question": "Drizzle usually falls from:",
-      "correct_option": "Cumulonimbus",
+      "correct_option": "Thick stratus or stratocumulus",
       "official_exam_item": false,
       "copied_from_ic_joshi": false
     },
@@ -3406,7 +3406,7 @@
       "source_note": "Original Genz Pilots practice. Objective mapped to DGCA CAR Section 7 Series B Part VI Aviation Meteorology (public syllabus). Independently written from general aviation meteorology. Not an official DGCA exam question. Not copied from I.C. Joshi or other copyrighted material. I.C. Joshi Aviation Meteorology is recommended reading for the same chapter topics only — these items are not from that book. Study-book chapter students often use (I.C. Joshi Aviation Meteorology): Precipitation. Question text is original. Syllabus heading: 1.5 Hail.",
       "joshi_topic": "Precipitation",
       "question": "Hail is formed in:",
-      "correct_option": "Radiation fog",
+      "correct_option": "Strong cumulonimbus updraughts",
       "official_exam_item": false,
       "copied_from_ic_joshi": false
     },
@@ -3419,7 +3419,7 @@
       "source_note": "Original Genz Pilots practice. Objective mapped to DGCA CAR Section 7 Series B Part VI Aviation Meteorology (public syllabus). Independently written from general aviation meteorology. Not an official DGCA exam question. Not copied from I.C. Joshi or other copyrighted material. I.C. Joshi Aviation Meteorology is recommended reading for the same chapter topics only — these items are not from that book. Study-book chapter students often use (I.C. Joshi Aviation Meteorology): Precipitation. Question text is original. Syllabus heading: 1.5 Snow.",
       "joshi_topic": "Precipitation",
       "question": "Snow reaches the ground when:",
-      "correct_option": "Only if QNH is 1013",
+      "correct_option": "The freezing level is at the surface or the layer below is below 0°C",
       "official_exam_item": false,
       "copied_from_ic_joshi": false
     },
@@ -3432,7 +3432,7 @@
       "source_note": "Original Genz Pilots practice. Objective mapped to DGCA CAR Section 7 Series B Part VI Aviation Meteorology (public syllabus). Independently written from general aviation meteorology. Not an official DGCA exam question. Not copied from I.C. Joshi or other copyrighted material. I.C. Joshi Aviation Meteorology is recommended reading for the same chapter topics only — these items are not from that book. Study-book chapter students often use (I.C. Joshi Aviation Meteorology): Precipitation. Question text is original. Syllabus heading: 1.5 Freezing rain.",
       "joshi_topic": "Precipitation",
       "question": "Freezing rain is dangerous because it:",
-      "correct_option": "Cannot exist below 0°C",
+      "correct_option": "Freezes on contact with a sub-zero airframe",
       "official_exam_item": false,
       "copied_from_ic_joshi": false
     },
@@ -3445,7 +3445,7 @@
       "source_note": "Original Genz Pilots practice. Objective mapped to DGCA CAR Section 7 Series B Part VI Aviation Meteorology (public syllabus). Independently written from general aviation meteorology. Not an official DGCA exam question. Not copied from I.C. Joshi or other copyrighted material. I.C. Joshi Aviation Meteorology is recommended reading for the same chapter topics only — these items are not from that book. Study-book chapter students often use (I.C. Joshi Aviation Meteorology): Precipitation. Question text is original. Syllabus heading: 1.5 Showers.",
       "joshi_topic": "Precipitation",
       "question": "A shower, as opposed to continuous rain, comes mainly from:",
-      "correct_option": "Thin stratus",
+      "correct_option": "Convective cloud",
       "official_exam_item": false,
       "copied_from_ic_joshi": false
     },
@@ -3471,7 +3471,7 @@
       "source_note": "Original Genz Pilots practice. Objective mapped to DGCA CAR Section 7 Series B Part VI Aviation Meteorology (public syllabus). Independently written from general aviation meteorology. Not an official DGCA exam question. Not copied from I.C. Joshi or other copyrighted material. I.C. Joshi Aviation Meteorology is recommended reading for the same chapter topics only — these items are not from that book. Study-book chapter students often use (I.C. Joshi Aviation Meteorology): Precipitation. Question text is original. Syllabus heading: 1.5 Coalescence.",
       "joshi_topic": "Precipitation",
       "question": "Large raindrops in a cumulonimbus grow mainly by:",
-      "correct_option": "Katabatic drainage",
+      "correct_option": "Collision and coalescence in the updraught",
       "official_exam_item": false,
       "copied_from_ic_joshi": false
     },
@@ -3484,7 +3484,7 @@
       "source_note": "Original Genz Pilots practice. Objective mapped to DGCA CAR Section 7 Series B Part VI Aviation Meteorology (public syllabus). Independently written from general aviation meteorology. Not an official DGCA exam question. Not copied from I.C. Joshi or other copyrighted material. I.C. Joshi Aviation Meteorology is recommended reading for the same chapter topics only — these items are not from that book. Study-book chapter students often use (I.C. Joshi Aviation Meteorology): Air Masses and Fronts. Question text is original. Syllabus heading: 1.6 Cold front.",
       "joshi_topic": "Air Masses and Fronts",
       "question": "A cold front usually has a slope that is:",
-      "correct_option": "The same as a warm front",
+      "correct_option": "Steeper than a warm front",
       "official_exam_item": false,
       "copied_from_ic_joshi": false
     },
@@ -3497,7 +3497,7 @@
       "source_note": "Original Genz Pilots practice. Objective mapped to DGCA CAR Section 7 Series B Part VI Aviation Meteorology (public syllabus). Independently written from general aviation meteorology. Not an official DGCA exam question. Not copied from I.C. Joshi or other copyrighted material. I.C. Joshi Aviation Meteorology is recommended reading for the same chapter topics only — these items are not from that book. Study-book chapter students often use (I.C. Joshi Aviation Meteorology): Air Masses and Fronts. Question text is original. Syllabus heading: 1.6 Warm front sequence.",
       "joshi_topic": "Air Masses and Fronts",
       "question": "Ahead of an active warm front you often see, in order:",
-      "correct_option": "CB then clear sky",
+      "correct_option": "Cirrus, then lowering layered cloud and rain",
       "official_exam_item": false,
       "copied_from_ic_joshi": false
     },
@@ -3523,7 +3523,7 @@
       "source_note": "Original Genz Pilots practice. Objective mapped to DGCA CAR Section 7 Series B Part VI Aviation Meteorology (public syllabus). Independently written from general aviation meteorology. Not an official DGCA exam question. Not copied from I.C. Joshi or other copyrighted material. I.C. Joshi Aviation Meteorology is recommended reading for the same chapter topics only — these items are not from that book. Study-book chapter students often use (I.C. Joshi Aviation Meteorology): Air Masses and Fronts. Question text is original. Syllabus heading: 1.6 Warm sector.",
       "joshi_topic": "Air Masses and Fronts",
       "question": "A warm sector is the region:",
-      "correct_option": "Inside the eye of a cyclone",
+      "correct_option": "Between the warm front and the cold front",
       "official_exam_item": false,
       "copied_from_ic_joshi": false
     },
@@ -3562,7 +3562,7 @@
       "source_note": "Original Genz Pilots practice. Objective mapped to DGCA CAR Section 7 Series B Part VI Aviation Meteorology (public syllabus). Independently written from general aviation meteorology. Not an official DGCA exam question. Not copied from I.C. Joshi or other copyrighted material. I.C. Joshi Aviation Meteorology is recommended reading for the same chapter topics only — these items are not from that book. Study-book chapter students often use (I.C. Joshi Aviation Meteorology): Air Masses and Fronts. Question text is original. Syllabus heading: 1.6 Air-mass storms.",
       "joshi_topic": "Air Masses and Fronts",
       "question": "Air-mass thunderstorms differ from frontal ones because they are:",
-      "correct_option": "Only over the poles",
+      "correct_option": "Scattered in a warm, unstable air mass, often by afternoon",
       "official_exam_item": false,
       "copied_from_ic_joshi": false
     },
@@ -3575,7 +3575,7 @@
       "source_note": "Original Genz Pilots practice. Objective mapped to DGCA CAR Section 7 Series B Part VI Aviation Meteorology (public syllabus). Independently written from general aviation meteorology. Not an official DGCA exam question. Not copied from I.C. Joshi or other copyrighted material. I.C. Joshi Aviation Meteorology is recommended reading for the same chapter topics only — these items are not from that book. Study-book chapter students often use (I.C. Joshi Aviation Meteorology): Pressure Systems and Tropical Cyclones. Question text is original. Syllabus heading: 1.7 Low — circulation.",
       "joshi_topic": "Pressure Systems and Tropical Cyclones",
       "question": "Around a low in the northern hemisphere, the surface wind circulates:",
-      "correct_option": "Clockwise and inward",
+      "correct_option": "Anticlockwise and inward",
       "official_exam_item": false,
       "copied_from_ic_joshi": false
     },
@@ -3588,7 +3588,7 @@
       "source_note": "Original Genz Pilots practice. Objective mapped to DGCA CAR Section 7 Series B Part VI Aviation Meteorology (public syllabus). Independently written from general aviation meteorology. Not an official DGCA exam question. Not copied from I.C. Joshi or other copyrighted material. I.C. Joshi Aviation Meteorology is recommended reading for the same chapter topics only — these items are not from that book. Study-book chapter students often use (I.C. Joshi Aviation Meteorology): Pressure Systems and Tropical Cyclones. Question text is original. Syllabus heading: 1.7 Ridge.",
       "joshi_topic": "Pressure Systems and Tropical Cyclones",
       "question": "A ridge is:",
-      "correct_option": "An elongated area of low pressure",
+      "correct_option": "An elongated area of high pressure",
       "official_exam_item": false,
       "copied_from_ic_joshi": false
     },
@@ -3601,7 +3601,7 @@
       "source_note": "Original Genz Pilots practice. Objective mapped to DGCA CAR Section 7 Series B Part VI Aviation Meteorology (public syllabus). Independently written from general aviation meteorology. Not an official DGCA exam question. Not copied from I.C. Joshi or other copyrighted material. I.C. Joshi Aviation Meteorology is recommended reading for the same chapter topics only — these items are not from that book. Study-book chapter students often use (I.C. Joshi Aviation Meteorology): Pressure Systems and Tropical Cyclones. Question text is original. Syllabus heading: 1.7 Col.",
       "joshi_topic": "Pressure Systems and Tropical Cyclones",
       "question": "A col is the region:",
-      "correct_option": "Inside a CB",
+      "correct_option": "Between two highs and two lows, with light variable wind",
       "official_exam_item": false,
       "copied_from_ic_joshi": false
     },
@@ -3614,7 +3614,7 @@
       "source_note": "Original Genz Pilots practice. Objective mapped to DGCA CAR Section 7 Series B Part VI Aviation Meteorology (public syllabus). Independently written from general aviation meteorology. Not an official DGCA exam question. Not copied from I.C. Joshi or other copyrighted material. I.C. Joshi Aviation Meteorology is recommended reading for the same chapter topics only — these items are not from that book. Study-book chapter students often use (I.C. Joshi Aviation Meteorology): Pressure Systems and Tropical Cyclones. Question text is original. Syllabus heading: 1.7 Tropical cyclone — sea temperature.",
       "joshi_topic": "Pressure Systems and Tropical Cyclones",
       "question": "Tropical revolving storms need, among other things, sea temperature roughly above:",
-      "correct_option": "15°C",
+      "correct_option": "26°C",
       "official_exam_item": false,
       "copied_from_ic_joshi": false
     },
@@ -3627,7 +3627,7 @@
       "source_note": "Original Genz Pilots practice. Objective mapped to DGCA CAR Section 7 Series B Part VI Aviation Meteorology (public syllabus). Independently written from general aviation meteorology. Not an official DGCA exam question. Not copied from I.C. Joshi or other copyrighted material. I.C. Joshi Aviation Meteorology is recommended reading for the same chapter topics only — these items are not from that book. Study-book chapter students often use (I.C. Joshi Aviation Meteorology): Pressure Systems and Tropical Cyclones. Question text is original. Syllabus heading: 1.7 Cyclone — Coriolis.",
       "joshi_topic": "Pressure Systems and Tropical Cyclones",
       "question": "Tropical cyclones do not form on the equator because:",
-      "correct_option": "The sea is too cold",
+      "correct_option": "Coriolis is too weak to start rotation",
       "official_exam_item": false,
       "copied_from_ic_joshi": false
     },
@@ -3653,7 +3653,7 @@
       "source_note": "Original Genz Pilots practice. Objective mapped to DGCA CAR Section 7 Series B Part VI Aviation Meteorology (public syllabus). Independently written from general aviation meteorology. Not an official DGCA exam question. Not copied from I.C. Joshi or other copyrighted material. I.C. Joshi Aviation Meteorology is recommended reading for the same chapter topics only — these items are not from that book. Study-book chapter students often use (I.C. Joshi Aviation Meteorology): Pressure Systems and Tropical Cyclones. Question text is original. Syllabus heading: 1.7 Trough.",
       "joshi_topic": "Pressure Systems and Tropical Cyclones",
       "question": "A trough on a surface chart is shown by:",
-      "correct_option": "Only a single closed high",
+      "correct_option": "Isobars bulging out from a low toward lower latitude or along the front",
       "official_exam_item": false,
       "copied_from_ic_joshi": false
     },
@@ -3666,7 +3666,7 @@
       "source_note": "Original Genz Pilots practice. Objective mapped to DGCA CAR Section 7 Series B Part VI Aviation Meteorology (public syllabus). Independently written from general aviation meteorology. Not an official DGCA exam question. Not copied from I.C. Joshi or other copyrighted material. I.C. Joshi Aviation Meteorology is recommended reading for the same chapter topics only — these items are not from that book. Study-book chapter students often use (I.C. Joshi Aviation Meteorology): Climatology and Weather over India. Question text is original. Syllabus heading: 1.8 SW monsoon.",
       "joshi_topic": "Climatology and Weather over India",
       "question": "The Indian south-west monsoon is driven largely by:",
-      "correct_option": "The polar high",
+      "correct_option": "Summer heating and a low over north-west India",
       "official_exam_item": false,
       "copied_from_ic_joshi": false
     },
@@ -3679,7 +3679,7 @@
       "source_note": "Original Genz Pilots practice. Objective mapped to DGCA CAR Section 7 Series B Part VI Aviation Meteorology (public syllabus). Independently written from general aviation meteorology. Not an official DGCA exam question. Not copied from I.C. Joshi or other copyrighted material. I.C. Joshi Aviation Meteorology is recommended reading for the same chapter topics only — these items are not from that book. Study-book chapter students often use (I.C. Joshi Aviation Meteorology): Climatology and Weather over India. Question text is original. Syllabus heading: 1.8 NE monsoon.",
       "joshi_topic": "Climatology and Weather over India",
       "question": "The north-east monsoon (winter) affects mainly:",
-      "correct_option": "The whole of Rajasthan with heavy snow",
+      "correct_option": "The south-east coast, especially Tamil Nadu",
       "official_exam_item": false,
       "copied_from_ic_joshi": false
     },
@@ -3692,7 +3692,7 @@
       "source_note": "Original Genz Pilots practice. Objective mapped to DGCA CAR Section 7 Series B Part VI Aviation Meteorology (public syllabus). Independently written from general aviation meteorology. Not an official DGCA exam question. Not copied from I.C. Joshi or other copyrighted material. I.C. Joshi Aviation Meteorology is recommended reading for the same chapter topics only — these items are not from that book. Study-book chapter students often use (I.C. Joshi Aviation Meteorology): Climatology and Weather over India. Question text is original. Syllabus heading: 1.8 Western disturbances.",
       "joshi_topic": "Climatology and Weather over India",
       "question": "Western disturbances in winter mainly affect:",
-      "correct_option": "Only Kerala",
+      "correct_option": "North and north-west India with cloud and rain or snow",
       "official_exam_item": false,
       "copied_from_ic_joshi": false
     },
@@ -3705,7 +3705,7 @@
       "source_note": "Original Genz Pilots practice. Objective mapped to DGCA CAR Section 7 Series B Part VI Aviation Meteorology (public syllabus). Independently written from general aviation meteorology. Not an official DGCA exam question. Not copied from I.C. Joshi or other copyrighted material. I.C. Joshi Aviation Meteorology is recommended reading for the same chapter topics only — these items are not from that book. Study-book chapter students often use (I.C. Joshi Aviation Meteorology): Climatology and Weather over India. Question text is original. Syllabus heading: 1.8 ITCZ.",
       "joshi_topic": "Climatology and Weather over India",
       "question": "The ITCZ is:",
-      "correct_option": "A permanent high on the equator",
+      "correct_option": "The meeting zone of the trade winds, with rising moist air",
       "official_exam_item": false,
       "copied_from_ic_joshi": false
     },
@@ -3718,7 +3718,7 @@
       "source_note": "Original Genz Pilots practice. Objective mapped to DGCA CAR Section 7 Series B Part VI Aviation Meteorology (public syllabus). Independently written from general aviation meteorology. Not an official DGCA exam question. Not copied from I.C. Joshi or other copyrighted material. I.C. Joshi Aviation Meteorology is recommended reading for the same chapter topics only — these items are not from that book. Study-book chapter students often use (I.C. Joshi Aviation Meteorology): Climatology and Weather over India. Question text is original. Syllabus heading: 1.8 Pre-monsoon storms.",
       "joshi_topic": "Climatology and Weather over India",
       "question": "Pre-monsoon thunderstorms over India (Nor’westers and similar) are most active in:",
-      "correct_option": "Mid-winter nights only",
+      "correct_option": "March to May",
       "official_exam_item": false,
       "copied_from_ic_joshi": false
     },
@@ -3731,7 +3731,7 @@
       "source_note": "Original Genz Pilots practice. Objective mapped to DGCA CAR Section 7 Series B Part VI Aviation Meteorology (public syllabus). Independently written from general aviation meteorology. Not an official DGCA exam question. Not copied from I.C. Joshi or other copyrighted material. I.C. Joshi Aviation Meteorology is recommended reading for the same chapter topics only — these items are not from that book. Study-book chapter students often use (I.C. Joshi Aviation Meteorology): Climatology and Weather over India. Question text is original. Syllabus heading: 1.8 Heat low.",
       "joshi_topic": "Climatology and Weather over India",
       "question": "A heat low over north-west India in summer is:",
-      "correct_option": "A deep cold-core cyclone",
+      "correct_option": "A shallow thermal low from intense heating",
       "official_exam_item": false,
       "copied_from_ic_joshi": false
     },
@@ -3757,7 +3757,7 @@
       "source_note": "Original Genz Pilots practice. Objective mapped to DGCA CAR Section 7 Series B Part VI Aviation Meteorology (public syllabus). Independently written from general aviation meteorology. Not an official DGCA exam question. Not copied from I.C. Joshi or other copyrighted material. I.C. Joshi Aviation Meteorology is recommended reading for the same chapter topics only — these items are not from that book. Study-book chapter students often use (I.C. Joshi Aviation Meteorology): Climatology and Weather over India. Question text is original. Syllabus heading: 1.8 Withdrawal.",
       "joshi_topic": "Climatology and Weather over India",
       "question": "The retreating monsoon is associated with:",
-      "correct_option": "Permanent snow over the Deccan",
+      "correct_option": "Withdrawal of SW flow and, later, NE monsoon rain in the south-east",
       "official_exam_item": false,
       "copied_from_ic_joshi": false
     },
@@ -3770,7 +3770,7 @@
       "source_note": "Original Genz Pilots practice. Objective mapped to DGCA CAR Section 7 Series B Part VI Aviation Meteorology (public syllabus). Independently written from general aviation meteorology. Not an official DGCA exam question. Not copied from I.C. Joshi or other copyrighted material. I.C. Joshi Aviation Meteorology is recommended reading for the same chapter topics only — these items are not from that book. Study-book chapter students often use (I.C. Joshi Aviation Meteorology): Thunderstorms, Icing and other Flight Hazards. Question text is original. Syllabus heading: 1.9 Microburst.",
       "joshi_topic": "Thunderstorms, Icing and other Flight Hazards",
       "question": "A microburst is hazardous mainly because of:",
-      "correct_option": "A slow rise of QNH",
+      "correct_option": "Strong wind shear and a downdraught near the ground",
       "official_exam_item": false,
       "copied_from_ic_joshi": false
     },
@@ -3783,7 +3783,7 @@
       "source_note": "Original Genz Pilots practice. Objective mapped to DGCA CAR Section 7 Series B Part VI Aviation Meteorology (public syllabus). Independently written from general aviation meteorology. Not an official DGCA exam question. Not copied from I.C. Joshi or other copyrighted material. I.C. Joshi Aviation Meteorology is recommended reading for the same chapter topics only — these items are not from that book. Study-book chapter students often use (I.C. Joshi Aviation Meteorology): Thunderstorms, Icing and other Flight Hazards. Question text is original. Syllabus heading: 1.9 Rime ice.",
       "joshi_topic": "Thunderstorms, Icing and other Flight Hazards",
       "question": "Rime ice on an airframe is typically:",
-      "correct_option": "Clear, smooth and heavy",
+      "correct_option": "White, brittle and trapping air",
       "official_exam_item": false,
       "copied_from_ic_joshi": false
     },
@@ -3809,7 +3809,7 @@
       "source_note": "Original Genz Pilots practice. Objective mapped to DGCA CAR Section 7 Series B Part VI Aviation Meteorology (public syllabus). Independently written from general aviation meteorology. Not an official DGCA exam question. Not copied from I.C. Joshi or other copyrighted material. I.C. Joshi Aviation Meteorology is recommended reading for the same chapter topics only — these items are not from that book. Study-book chapter students often use (I.C. Joshi Aviation Meteorology): Thunderstorms, Icing and other Flight Hazards. Question text is original. Syllabus heading: 1.9 CB stages.",
       "joshi_topic": "Thunderstorms, Icing and other Flight Hazards",
       "question": "The mature stage of a thunderstorm cell has:",
-      "correct_option": "Only anvil cirrus and no wind",
+      "correct_option": "Both updraught and downdraught, with heavy rain",
       "official_exam_item": false,
       "copied_from_ic_joshi": false
     },
@@ -3822,7 +3822,7 @@
       "source_note": "Original Genz Pilots practice. Objective mapped to DGCA CAR Section 7 Series B Part VI Aviation Meteorology (public syllabus). Independently written from general aviation meteorology. Not an official DGCA exam question. Not copied from I.C. Joshi or other copyrighted material. I.C. Joshi Aviation Meteorology is recommended reading for the same chapter topics only — these items are not from that book. Study-book chapter students often use (I.C. Joshi Aviation Meteorology): Thunderstorms, Icing and other Flight Hazards. Question text is original. Syllabus heading: 1.9 Lightning.",
       "joshi_topic": "Thunderstorms, Icing and other Flight Hazards",
       "question": "Lightning is most likely in:",
-      "correct_option": "Radiation fog",
+      "correct_option": "Cumulonimbus",
       "official_exam_item": false,
       "copied_from_ic_joshi": false
     },
@@ -3835,7 +3835,7 @@
       "source_note": "Original Genz Pilots practice. Objective mapped to DGCA CAR Section 7 Series B Part VI Aviation Meteorology (public syllabus). Independently written from general aviation meteorology. Not an official DGCA exam question. Not copied from I.C. Joshi or other copyrighted material. I.C. Joshi Aviation Meteorology is recommended reading for the same chapter topics only — these items are not from that book. Study-book chapter students often use (I.C. Joshi Aviation Meteorology): Thunderstorms, Icing and other Flight Hazards. Question text is original. Syllabus heading: 1.9 Carburettor ice.",
       "joshi_topic": "Thunderstorms, Icing and other Flight Hazards",
       "question": "Carburettor icing can occur:",
-      "correct_option": "Only below −40°C",
+      "correct_option": "In moist air even with outside air above 0°C, because of venturi cooling",
       "official_exam_item": false,
       "copied_from_ic_joshi": false
     },
@@ -3861,7 +3861,7 @@
       "source_note": "Original Genz Pilots practice. Objective mapped to DGCA CAR Section 7 Series B Part VI Aviation Meteorology (public syllabus). Independently written from general aviation meteorology. Not an official DGCA exam question. Not copied from I.C. Joshi or other copyrighted material. I.C. Joshi Aviation Meteorology is recommended reading for the same chapter topics only — these items are not from that book. Study-book chapter students often use (I.C. Joshi Aviation Meteorology): Thunderstorms, Icing and other Flight Hazards. Question text is original. Syllabus heading: 1.9 Volcanic ash.",
       "joshi_topic": "Thunderstorms, Icing and other Flight Hazards",
       "question": "Volcanic ash is dangerous because it:",
-      "correct_option": "Improves visibility",
+      "correct_option": "Can melt in the engine and flame out, and sandblasts the airframe",
       "official_exam_item": false,
       "copied_from_ic_joshi": false
     },
@@ -3874,7 +3874,7 @@
       "source_note": "Original Genz Pilots practice. Objective mapped to DGCA CAR Section 7 Series B Part VI Aviation Meteorology (public syllabus). Independently written from general aviation meteorology. Not an official DGCA exam question. Not copied from I.C. Joshi or other copyrighted material. I.C. Joshi Aviation Meteorology is recommended reading for the same chapter topics only — these items are not from that book. Study-book chapter students often use (I.C. Joshi Aviation Meteorology): Thunderstorms, Icing and other Flight Hazards. Question text is original. Syllabus heading: 1.9 Weather radar.",
       "joshi_topic": "Thunderstorms, Icing and other Flight Hazards",
       "question": "The recommended way to use airborne weather radar near a CB is to:",
-      "correct_option": "Switch it off in cloud",
+      "correct_option": "Deviate well clear of strong echoes and do not fly under the anvil",
       "official_exam_item": false,
       "copied_from_ic_joshi": false
     },
@@ -3887,7 +3887,7 @@
       "source_note": "Original Genz Pilots practice. Objective mapped to DGCA CAR Section 7 Series B Part VI Aviation Meteorology (public syllabus). Independently written from general aviation meteorology. Not an official DGCA exam question. Not copied from I.C. Joshi or other copyrighted material. I.C. Joshi Aviation Meteorology is recommended reading for the same chapter topics only — these items are not from that book. Study-book chapter students often use (I.C. Joshi Aviation Meteorology): Meteorological Services, METAR, TAF and Charts. Question text is original. Syllabus heading: 1.10 METAR.",
       "joshi_topic": "Meteorological Services, METAR, TAF and Charts",
       "question": "A METAR is:",
-      "correct_option": "A forecast for 24 hours",
+      "correct_option": "A routine actual weather report",
       "official_exam_item": false,
       "copied_from_ic_joshi": false
     },
@@ -3900,7 +3900,7 @@
       "source_note": "Original Genz Pilots practice. Objective mapped to DGCA CAR Section 7 Series B Part VI Aviation Meteorology (public syllabus). Independently written from general aviation meteorology. Not an official DGCA exam question. Not copied from I.C. Joshi or other copyrighted material. I.C. Joshi Aviation Meteorology is recommended reading for the same chapter topics only — these items are not from that book. Study-book chapter students often use (I.C. Joshi Aviation Meteorology): Meteorological Services, METAR, TAF and Charts. Question text is original. Syllabus heading: 1.10 TAF.",
       "joshi_topic": "Meteorological Services, METAR, TAF and Charts",
       "question": "TAF means:",
-      "correct_option": "True Airspeed Figure",
+      "correct_option": "Terminal Aerodrome Forecast",
       "official_exam_item": false,
       "copied_from_ic_joshi": false
     },
@@ -3913,7 +3913,7 @@
       "source_note": "Original Genz Pilots practice. Objective mapped to DGCA CAR Section 7 Series B Part VI Aviation Meteorology (public syllabus). Independently written from general aviation meteorology. Not an official DGCA exam question. Not copied from I.C. Joshi or other copyrighted material. I.C. Joshi Aviation Meteorology is recommended reading for the same chapter topics only — these items are not from that book. Study-book chapter students often use (I.C. Joshi Aviation Meteorology): Meteorological Services, METAR, TAF and Charts. Question text is original. Syllabus heading: 1.10 BECMG and TEMPO.",
       "joshi_topic": "Meteorological Services, METAR, TAF and Charts",
       "question": "In a TAF, BECMG means:",
-      "correct_option": "Probability 30% only",
+      "correct_option": "A lasting change during the stated period",
       "official_exam_item": false,
       "copied_from_ic_joshi": false
     },
@@ -3952,7 +3952,7 @@
       "source_note": "Original Genz Pilots practice. Objective mapped to DGCA CAR Section 7 Series B Part VI Aviation Meteorology (public syllabus). Independently written from general aviation meteorology. Not an official DGCA exam question. Not copied from I.C. Joshi or other copyrighted material. I.C. Joshi Aviation Meteorology is recommended reading for the same chapter topics only — these items are not from that book. Study-book chapter students often use (I.C. Joshi Aviation Meteorology): Meteorological Services, METAR, TAF and Charts. Question text is original. Syllabus heading: 1.10 NOSIG.",
       "joshi_topic": "Meteorological Services, METAR, TAF and Charts",
       "question": "NOSIG at the end of a trend forecast means:",
-      "correct_option": "QNH is missing",
+      "correct_option": "No significant change expected in the trend period",
       "official_exam_item": false,
       "copied_from_ic_joshi": false
     },
@@ -3965,7 +3965,7 @@
       "source_note": "Original Genz Pilots practice. Objective mapped to DGCA CAR Section 7 Series B Part VI Aviation Meteorology (public syllabus). Independently written from general aviation meteorology. Not an official DGCA exam question. Not copied from I.C. Joshi or other copyrighted material. I.C. Joshi Aviation Meteorology is recommended reading for the same chapter topics only — these items are not from that book. Study-book chapter students often use (I.C. Joshi Aviation Meteorology): Meteorological Services, METAR, TAF and Charts. Question text is original. Syllabus heading: 1.10 VOLMET.",
       "joshi_topic": "Meteorological Services, METAR, TAF and Charts",
       "question": "A VOLMET broadcast provides:",
-      "correct_option": "Only ATC clearances",
+      "correct_option": "Meteorological information for aircraft in flight",
       "official_exam_item": false,
       "copied_from_ic_joshi": false
     },
@@ -3991,7 +3991,7 @@
       "source_note": "Original Genz Pilots practice. Objective mapped to DGCA CAR Section 7 Series B Part VI Aviation Meteorology (public syllabus). Independently written from general aviation meteorology. Not an official DGCA exam question. Not copied from I.C. Joshi or other copyrighted material. I.C. Joshi Aviation Meteorology is recommended reading for the same chapter topics only — these items are not from that book. Study-book chapter students often use (I.C. Joshi Aviation Meteorology): Meteorological Services, METAR, TAF and Charts. Question text is original. Syllabus heading: 1.10 METAR wind decode.",
       "joshi_topic": "Meteorological Services, METAR, TAF and Charts",
       "question": "Wind in a METAR of 24015G28KT means:",
-      "correct_option": "Wind toward 240 at 28 kt",
+      "correct_option": "240° true, 15 kt, gusting 28",
       "official_exam_item": false,
       "copied_from_ic_joshi": false
     },
