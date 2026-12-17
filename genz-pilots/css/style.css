@@ -2142,9 +2142,24 @@ body:has(#screen-quiz.active) .q-num {
 body:has(#screen-quiz.active) .exam-status,
 body:has(#screen-quiz.active) .exam-note,
 body:has(#screen-quiz.active) .legend,
-body:has(#screen-quiz.active) .legend-title,
-body:has(#screen-quiz.active) .q-text {
+body:has(#screen-quiz.active) .legend-title {
   color: #e8f2f8;
+}
+
+body:has(#screen-quiz.active) .q-text {
+  color: #ffffff;
+  font-weight: 800;
+  font-size: 26px;
+  line-height: 1.28;
+  letter-spacing: -0.03em;
+  margin: 2px 0 18px;
+}
+
+body:has(#screen-quiz.active) .exam-clock {
+  background: #143044;
+  color: #d7f6ff;
+  border-color: #2f7f99;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.28);
 }
 
 body:has(#screen-quiz.active) .bar {
@@ -2157,6 +2172,8 @@ body:has(#screen-quiz.active) .option {
   border: 1px solid #d5e4ee;
   box-shadow: 0 8px 18px rgba(0, 0, 0, 0.28);
   margin-bottom: 12px;
+  font-weight: 700;
+  font-size: 16px;
 }
 
 body:has(#screen-quiz.active) .option.selected {

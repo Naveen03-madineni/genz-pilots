@@ -1,4 +1,4 @@
-const CACHE = "genz-pilots-v69";
+const CACHE = "genz-pilots-v70";
 const ASSETS = [
   "./",
   "./index.html",
