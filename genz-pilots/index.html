@@ -12,7 +12,7 @@
   <link rel="icon" href="icons/icon.svg?v=62" />
   <link rel="apple-touch-icon" href="icons/icon-192.png?v=62" />
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,700;9..144,800&family=Manrope:wght@400;600;700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="css/style.css?v=70" />
+  <link rel="stylesheet" href="css/style.css?v=71" />
 </head>
 <body>
   <header class="site-header" id="siteHeader">
@@ -243,6 +243,8 @@
         </div>
         <div class="exam-clock" id="quizClock">02:00:00</div>
       </div>
+      <div class="palette" id="quizPalette" aria-label="Question numbers"></div>
+      <p class="legend-title">Swipe the yellow numbers. The dark ring is the open question.</p>
       <div class="bar"><span id="quizBar"></span></div>
       <p class="q-num" id="quizIndex">Question 1</p>
       <p class="q-text" id="quizQuestion"></p>
@@ -256,14 +258,6 @@
         <button class="btn btn-primary" id="quizSubmit" type="button">Submit paper</button>
         <button class="btn btn-ghost" id="quizHome" type="button">Leave paper</button>
       </nav>
-      <p class="legend-title">Question palette</p>
-      <div class="palette" id="quizPalette"></div>
-      <ul class="legend">
-        <li><i class="swatch empty"></i>Not answered</li>
-        <li><i class="swatch done"></i>Answered</li>
-        <li><i class="swatch review"></i>Marked</li>
-        <li><i class="swatch both"></i>Answered and marked</li>
-      </ul>
       <div class="lesson-card hidden" id="quizLesson">
         <p class="lesson-kicker" id="lessonHeadline">Explanation video</p>
         <div class="lesson-video">
@@ -395,6 +389,6 @@
 
   <script src="js/questions.js?v=53"></script>
   <script src="js/concept-videos.js?v=49"></script>
-  <script src="js/app.js?v=64"></script>
+  <script src="js/app.js?v=71"></script>
 </body>
 </html>

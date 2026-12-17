@@ -700,6 +700,8 @@ function renderQuiz() {
       return `<button class="${classes.filter(Boolean).join(" ")}" data-jump="${i}" type="button">${i + 1}</button>`;
     })
     .join("");
+  const currentPal = document.querySelector("#quizPalette .current");
+  if (currentPal) currentPal.scrollIntoView({ inline: "center", block: "nearest" });
   const lesson = document.getElementById("quizLesson");
   if (lesson) lesson.classList.add("hidden");
 }
