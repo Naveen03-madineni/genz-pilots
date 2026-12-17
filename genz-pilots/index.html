@@ -12,7 +12,7 @@
   <link rel="icon" href="icons/icon.svg?v=62" />
   <link rel="apple-touch-icon" href="icons/icon-192.png?v=62" />
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,700;9..144,800&family=Manrope:wght@400;600;700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="css/style.css?v=72" />
+  <link rel="stylesheet" href="css/style.css?v=75" />
 </head>
 <body>
   <header class="site-header" id="siteHeader">
@@ -244,7 +244,7 @@
         <div class="exam-clock" id="quizClock">02:00:00</div>
       </div>
       <div class="palette" id="quizPalette" aria-label="Question numbers"></div>
-      <p class="legend-title">Grey: not answered. Yellow: chosen, not saved. Green: saved.</p>
+      <p class="legend-title">Grey: not answered. Blue ring: chosen, not saved. Green: saved.</p>
       <div class="bar"><span id="quizBar"></span></div>
       <article class="q-card">
         <div class="q-head">
@@ -257,7 +257,7 @@
       <nav class="quiz-menu" aria-label="Exam controls">
         <button class="btn btn-ghost" id="quizClear" type="button">Clear response</button>
         <button class="btn btn-ghost" id="quizPrev" type="button">Previous</button>
-        <button class="btn btn-ghost" id="quizMark" type="button">Mark for review &amp; next</button>
+        <button class="btn btn-ghost" id="quizView" type="button">View answer</button>
         <button class="btn btn-primary" id="quizSave" type="button">Save &amp; next</button>
         <button class="btn btn-primary" id="quizSubmit" type="button">Submit paper</button>
         <button class="btn btn-ghost" id="quizHome" type="button">Leave paper</button>
@@ -393,6 +393,6 @@
 
   <script src="js/questions.js?v=53"></script>
   <script src="js/concept-videos.js?v=49"></script>
-  <script src="js/app.js?v=72"></script>
+  <script src="js/app.js?v=75"></script>
 </body>
 </html>

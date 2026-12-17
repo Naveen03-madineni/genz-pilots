@@ -2060,25 +2060,24 @@ input:focus,
 }
 
 .palette {
-  display: flex;
-  flex-wrap: nowrap;
-  gap: 8px;
+  display: grid;
+  grid-template-columns: repeat(15, minmax(0, 1fr));
+  gap: 6px;
   margin: 0 0 12px;
-  padding: 4px 2px 8px;
-  overflow-x: auto;
-  scrollbar-width: thin;
+  padding: 4px 0 8px;
 }
 
 .pal {
-  flex: 0 0 36px;
-  width: 36px;
-  height: 36px;
+  width: min(34px, 100%);
+  aspect-ratio: 1;
+  height: auto;
+  justify-self: center;
   border-radius: 50%;
   border: 1px solid #d5dee6;
   background: #e7edf3;
   color: #5c6b7a;
   font-weight: 800;
-  font-size: 13px;
+  font-size: clamp(9px, 2.2vw, 13px);
   padding: 0;
 }
 
@@ -2089,9 +2088,9 @@ input:focus,
 }
 
 .pal.hold {
-  background: #f5c518;
-  border-color: #e2b000;
-  color: #1a1403;
+  background: #e7edf3;
+  border: 2px solid #1a9bb8;
+  color: #0e4a5c;
 }
 
 .pal.saved {
@@ -2165,8 +2164,8 @@ body:has(#screen-quiz.active) .exam-note {
 
 .q-badge {
   flex: 0 0 auto;
-  background: #f5c518;
-  color: #1a1403;
+  background: #c5eef8;
+  color: #0e4a5c;
   font-weight: 800;
   border-radius: 999px;
   padding: 6px 12px;
@@ -2215,22 +2214,44 @@ body:has(#screen-quiz.active) .option::before {
   width: 32px;
   height: 32px;
   border-radius: 50%;
-  background: #f5c518;
-  color: #1a1403;
+  background: #c5eef8;
+  color: #0e4a5c;
 }
 
 body:has(#screen-quiz.active) .option.selected {
   background: #fff;
-  border-color: #e2b000;
-  box-shadow: 0 0 0 1px #e2b000;
+  border-color: #1a9bb8;
+  box-shadow: 0 0 0 1px #1a9bb8;
+}
+
+body:has(#screen-quiz.active) .option.correct {
+  background: #e7f8ee;
+  border-color: #2faf62;
+  box-shadow: none;
+}
+
+body:has(#screen-quiz.active) .option.correct::before {
+  background: #2faf62;
+  color: #fff;
+}
+
+body:has(#screen-quiz.active) .option.wrong {
+  background: #fdecee;
+  border-color: #e15b6a;
+  box-shadow: none;
+}
+
+body:has(#screen-quiz.active) .option.wrong::before {
+  background: #e15b6a;
+  color: #fff;
 }
 
 body:has(#screen-quiz.active) #quizSave,
 body:has(#screen-quiz.active) #quizSubmit,
 body:has(#screen-quiz.active) #quizPrev {
-  background: #f5c518;
-  color: #1a1403;
-  border: 0;
+  background: #c5eef8;
+  color: #0e4a5c;
+  border: 1px solid #9ad7e8;
   border-radius: 999px;
 }
 

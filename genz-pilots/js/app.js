@@ -508,6 +508,7 @@ function startQuiz(paper) {
     questions: paper.questions,
     answers: Array(total).fill(null),
     pending: Array(total).fill(undefined),
+    revealed: Array(total).fill(false),
     marked: Array(total).fill(false),
     visited: Array(total).fill(false),
     index: 0,
@@ -681,6 +682,7 @@ function renderQuiz() {
   const q = quiz.questions[quiz.index];
   const total = quiz.questions.length;
   const chosen = shownChoice(quiz.index);
+  const revealed = Boolean(quiz.revealed[quiz.index]);
   quiz.visited[quiz.index] = true;
   const saved = quiz.answers.filter((a) => a != null).length;
   document.getElementById("quizSubject").textContent = quiz.title;
@@ -693,8 +695,10 @@ function renderQuiz() {
   document.getElementById("quizOptions").innerHTML = q.options
     .map((opt, i) => {
       const classes = ["option"];
-      if (chosen === i) classes.push("selected");
-      return `<button class="${classes.join(" ")}" data-opt="${i}" type="button" aria-pressed="${chosen === i}">${escapeHtml(opt)}</button>`;
+      if (revealed && q.answer === i) classes.push("correct");
+      else if (revealed && chosen === i) classes.push("wrong");
+      else if (chosen === i) classes.push("selected");
+      return `<button class="${classes.join(" ")}" data-opt="${i}" type="button" aria-pressed="${chosen === i}" ${revealed ? "disabled" : ""}>${escapeHtml(opt)}</button>`;
     })
     .join("");
   document.getElementById("quizPrev").disabled = quiz.index === 0;
@@ -706,8 +710,6 @@ function renderQuiz() {
       return `<button class="${classes.filter(Boolean).join(" ")}" data-jump="${i}" type="button">${i + 1}</button>`;
     })
     .join("");
-  const currentPal = document.querySelector("#quizPalette .current");
-  if (currentPal) currentPal.scrollIntoView({ inline: "center", block: "nearest" });
   const lesson = document.getElementById("quizLesson");
   if (lesson) lesson.classList.add("hidden");
 }
@@ -832,29 +834,25 @@ function playExplanationVideo() {
   // Explanation videos are removed.
 }
 
-async function showQuizAnswer(opts = {}) {
-  if (!quiz || quiz.answers[quiz.index] == null) {
-    window.alert("Select an option first, then tap Explain.");
-    return;
-  }
+async function showQuizAnswer() {
+  if (!quiz) return;
   const q = quiz.questions[quiz.index];
+  const chosen = shownChoice(quiz.index);
   if (!quiz.revealed[quiz.index]) {
     try {
-      const chosen = quiz.answers[quiz.index];
-      const data = await api(`questions/${q.id}/reveal/?chosen=${encodeURIComponent(chosen)}`);
-      Object.assign(q, data);
+      const query = chosen == null ? "" : `?chosen=${encodeURIComponent(chosen)}`;
+      const data = await api(`questions/${q.id}/reveal/${query}`);
+      q.answer = data.answer;
       quiz.revealed[quiz.index] = true;
-      renderQuiz({ keepLesson: true });
     } catch (err) {
       window.alert(err.message);
       return;
     }
-  } else {
-    renderQuiz({ keepLesson: true });
   }
-  const box = document.getElementById("quizLesson");
-  box.classList.remove("hidden");
-  box.scrollIntoView({ behavior: "smooth", block: "start" });
+  if (chosen == null) quiz.note = "The correct option is green.";
+  else if (chosen === q.answer) quiz.note = "Correct.";
+  else quiz.note = "Wrong. The correct option is green.";
+  renderQuiz();
 }
 
 async function finishQuiz() {
@@ -1129,7 +1127,7 @@ document.getElementById("briefBack").addEventListener("click", () => {
 
 document.getElementById("quizOptions").addEventListener("click", (e) => {
   const btn = e.target.closest("[data-opt]");
-  if (!btn || !quiz) return;
+  if (!btn || !quiz || quiz.revealed[quiz.index]) return;
   quiz.pending[quiz.index] = Number(btn.dataset.opt);
   quiz.note = "Chosen. Tap Save & next to keep it.";
   renderQuiz();
@@ -1159,11 +1157,8 @@ document.getElementById("quizSave").addEventListener("click", () => {
   goNext(last ? "Saved. Submit the paper when you are ready." : "");
 });
 
-document.getElementById("quizMark").addEventListener("click", () => {
-  if (!quiz) return;
-  quiz.marked[quiz.index] = true;
-  const last = quiz.index === quiz.questions.length - 1;
-  goNext(last ? "Marked for review. Submit the paper when you are ready." : "");
+document.getElementById("quizView").addEventListener("click", () => {
+  showQuizAnswer();
 });
 
 document.getElementById("quizSubmit").addEventListener("click", () => {
@@ -1173,7 +1168,7 @@ document.getElementById("quizSubmit").addEventListener("click", () => {
   const unsaved = quiz.questions.filter((_, i) => isDirty(i) && shownChoice(i) != null).length;
   const blank = quiz.questions.filter((_, i) => shownChoice(i) == null).length;
   const ok = window.confirm(
-    `Submit this paper?\n\nSaved: ${saved}\nChosen, not saved yet: ${unsaved}\nNot answered: ${blank}\n\nA choice you can see is counted, even if it is still yellow. Grey questions score zero. Pass mark is ${quiz.passPercent}%.`
+    `Submit this paper?\n\nSaved: ${saved}\nChosen, not saved yet: ${unsaved}\nNot answered: ${blank}\n\nA choice you can see is counted, even if its circle only has a coloured border. Grey questions score zero. Pass mark is ${quiz.passPercent}%.`
   );
   if (ok) finishQuiz();
 });
