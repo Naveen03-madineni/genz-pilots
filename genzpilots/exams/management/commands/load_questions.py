@@ -18,7 +18,7 @@ from exams.question_data import (
     ar_chapter,
 )
 
-BANK_REVISION = "2026-12-14-met-ch1-keys"
+BANK_REVISION = "2026-12-17-met-pdf-bank"
 
 
 def spread_correct_answers(questions):

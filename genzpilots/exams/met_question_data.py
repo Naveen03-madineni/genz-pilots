@@ -1298,3 +1298,8 @@ def _spread_answer_keys(items):
 
 
 MET_QUESTIONS = _spread_answer_keys(_drop_duplicate_stems(MET_QUESTIONS))
+
+from exams.met_pdf_bank import PDF_CHAPTERS, load_pdf_questions
+
+MET_CHAPTERS = PDF_CHAPTERS
+MET_QUESTIONS = load_pdf_questions()
