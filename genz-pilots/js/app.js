@@ -6,6 +6,7 @@ const screens = {
   chapters: document.getElementById("screen-chapters"),
   chapterSets: document.getElementById("screen-chapter-sets"),
   mocks: document.getElementById("screen-mocks"),
+  brief: document.getElementById("screen-brief"),
   quiz: document.getElementById("screen-quiz"),
   result: document.getElementById("screen-result"),
   answers: document.getElementById("screen-answers"),
@@ -232,14 +233,14 @@ async function renderHome() {
   const atpl = currentUser.track === "atpl";
   document.getElementById("practiceTitle").textContent = atpl ? "ATPL practice" : "CPL practice";
   document.getElementById("practiceNote").textContent = atpl
-    ? "ATPL chapters — deeper than the CPL bank. Tap a subject."
-    : "CPL chapters and verified Q&A — tap a subject to practise";
+    ? "ATPL chapters use the same computer-exam controls. Pass mark 70%. No negative marking."
+    : "Open a subject for the DGCA paper or a chapter. Timer, options and palette follow the computer exam.";
   document.getElementById("mixedTitle").textContent = atpl
     ? "ATPL syllabus · 10 sets"
     : "Full syllabus · 10 sets";
   document.getElementById("mixedBlurb").textContent = atpl
-    ? "50 questions from the ATPL bank · 50 min"
-    : "50 questions from the CPL syllabus · 50 min";
+    ? "50 questions · about 75 min · pass 70% · no negative marking"
+    : "50 questions · about 75 min · practice mix, not one DGCA subject paper";
 
   const data = await api("subjects/");
   subjects = data.subjects || [];
@@ -475,24 +476,56 @@ function escapeHtml(str) {
     .replace(/>/g, "&gt;");
 }
 
+function formatMinutes(mins) {
+  const n = Number(mins) || 0;
+  if (n < 60) return `${n} min`;
+  const h = Math.floor(n / 60);
+  const m = n % 60;
+  return m ? `${h} h ${m} min` : `${h} h`;
+}
+
+let pendingPaper = null;
+let briefReturn = "home";
+
+function showBrief(paper) {
+  const active = document.querySelector(".screen.active");
+  if (active && active.id !== "screen-brief") briefReturn = active.id.replace("screen-", "");
+  pendingPaper = paper;
+  document.getElementById("briefTitle").textContent = paper.title;
+  document.getElementById("briefBody").textContent =
+    paper.instructions ||
+    `${paper.questions.length} questions · ${paper.duration} minutes. Pass 70%. No negative marking.`;
+  showScreen("brief");
+}
+
 function startQuiz(paper) {
   clearInterval(timerId);
   finishing = false;
+  const total = paper.questions.length;
   quiz = {
     title: paper.title,
     subjectId: paper.subjectId,
     questions: paper.questions,
-    answers: Array(paper.questions.length).fill(null),
-    revealed: Array(paper.questions.length).fill(false),
+    answers: Array(total).fill(null),
+    marked: Array(total).fill(false),
+    visited: Array(total).fill(false),
     index: 0,
     seconds: paper.duration * 60,
+    marksEach: paper.marksEach || 1,
+    passPercent: paper.passPercent || 70,
+    timedOut: false,
     lastAttempt: null,
+    note: "",
   };
-  renderQuiz({ speak: true });
+  quiz.visited[0] = true;
+  renderQuiz();
   showScreen("quiz");
   timerId = setInterval(() => {
+    if (!quiz) return;
     quiz.seconds -= 1;
     if (quiz.seconds <= 0) {
+      quiz.seconds = 0;
+      quiz.timedOut = true;
       finishQuiz();
       return;
     }
@@ -517,7 +550,7 @@ async function loadPaper(paperKey) {
   if (!paper.questions || !paper.questions.length) {
     throw new Error("No questions in this paper yet.");
   }
-  startQuiz(paper);
+  showBrief(paper);
 }
 
 async function openSubject(slug) {
@@ -547,7 +580,7 @@ async function openSubject(slug) {
         <span class="badge">${ch.count}</span>
         <span>
           <strong>${escapeHtml(ch.name)}</strong>
-          <p>${ch.count} questions · ${ch.verifiedCount ?? 0} verified · ${ch.duration} min practice${ch.joshi ? ` · ${escapeHtml(ch.joshi)}` : ""}</p>
+          <p>${ch.count} questions · ${formatMinutes(ch.duration)} · same option rules as the exam</p>
         </span>
         <span class="chev">›</span>
       </button>`);
@@ -556,10 +589,10 @@ async function openSubject(slug) {
   if (!onlyAll) {
     rows.push(`
     <button class="subject featured" data-paper="${slug}" type="button">
-      <span class="badge">${data.combinedCount ?? 0}</span>
+      <span class="badge">${data.paperQuestions ?? data.combinedCount ?? 0}</span>
       <span>
-        <strong>Combined paper</strong>
-        <p>${data.combinedCount ?? 0} questions · ${data.combinedVerified ?? 0} verified · ${data.combinedDuration} min mix</p>
+        <strong>${data.paperQuestions ? "DGCA paper" : "Full paper"}</strong>
+        <p>${data.paperQuestions ?? data.combinedCount ?? 0} questions · ${formatMinutes(data.combinedDuration)} · pass ${data.passPercent || 70}% · no negative marking</p>
       </span>
       <span class="chev">›</span>
     </button>`);
@@ -583,10 +616,11 @@ function openChapterSets(chapterId, chapterName, setSize, checkedSize, setCount,
     const start = (n - 1) * size;
     const count = Math.max(0, Math.min(size, total - start));
     const end = start + count;
-    let note = `${count} questions · ${count} min`;
-    if (end <= checked) note = `${count} questions that match the chapter · ${count} min`;
-    else if (start >= checked) note = `${count} questions not found on the chapter pages · ${count} min`;
-    else note = `${count} questions · matching ones first, then the ones not on the chapter pages · ${count} min`;
+    const mins = formatMinutes(Math.max(1, Math.ceil(count * 120 / 50)));
+    let note = `${count} questions · ${mins} · 2 marks each`;
+    if (end <= checked) note = `${count} questions that match the chapter · ${mins}`;
+    else if (start >= checked) note = `${count} questions not found on the chapter pages · ${mins}`;
+    else note = `${count} questions · matching ones first · ${mins}`;
     return `
       <button class="subject" data-paper="air-regulations:${chapterId}:set-${n}" type="button">
         <span class="badge">${String(n).padStart(2, "0")}</span>
@@ -609,7 +643,7 @@ function openMocks() {
         <span class="badge">${String(n).padStart(2, "0")}</span>
         <span>
           <strong>Set ${n}</strong>
-          <p>50 questions from overall syllabus · 50 min</p>
+          <p>50 questions · about 75 min · pass 70% · no negative marking</p>
         </span>
         <span class="chev">›</span>
       </button>`;
@@ -618,39 +652,65 @@ function openMocks() {
 }
 
 function updateClock() {
-  const m = Math.floor(Math.max(quiz.seconds, 0) / 60);
-  const s = Math.max(quiz.seconds, 0) % 60;
-  document.getElementById("quizClock").textContent = `${String(m).padStart(2, "0")}:${String(s).padStart(2, "0")}`;
+  const left = Math.max(quiz.seconds, 0);
+  const h = Math.floor(left / 3600);
+  const m = Math.floor((left % 3600) / 60);
+  const s = left % 60;
+  const clock = document.getElementById("quizClock");
+  clock.textContent = `${String(h).padStart(2, "0")}:${String(m).padStart(2, "0")}:${String(s).padStart(2, "0")}`;
+  clock.classList.toggle("warn", left > 0 && left <= 300);
 }
 
-function renderQuiz(opts = {}) {
-  if (!opts.keepLesson) stopLessonVideo();
+function paletteClass(i) {
+  const chosen = quiz.answers[i] != null;
+  const marked = quiz.marked[i];
+  if (marked && chosen) return "both";
+  if (marked) return "review";
+  if (chosen) return "done";
+  if (quiz.visited[i]) return "empty";
+  return "";
+}
+
+function renderQuiz() {
   const q = quiz.questions[quiz.index];
   const total = quiz.questions.length;
   const chosen = quiz.answers[quiz.index];
-  const revealed = quiz.revealed[quiz.index];
-  document.getElementById("quizSubject").textContent = `${quiz.title} · Q${quiz.index + 1}/${total}`;
-  document.getElementById("quizBar").style.width = `${((quiz.index + 1) / total) * 100}%`;
+  quiz.visited[quiz.index] = true;
+  const answered = quiz.answers.filter((a) => a != null).length;
+  document.getElementById("quizSubject").textContent = quiz.title;
+  document.getElementById("quizStatus").textContent = `Answered ${answered} · Not answered ${total - answered} · Q${quiz.index + 1}/${total}`;
+  document.getElementById("quizBar").style.width = `${(answered / total) * 100}%`;
+  document.getElementById("quizIndex").textContent = `Question ${quiz.index + 1} of ${total}`;
   document.getElementById("quizQuestion").textContent = q.q;
+  document.getElementById("quizNote").textContent = quiz.note || "";
   updateClock();
   document.getElementById("quizOptions").innerHTML = q.options
     .map((opt, i) => {
       const classes = ["option"];
       if (chosen === i) classes.push("selected");
-      if (revealed && q.answer === i) classes.push("correct");
-      if (revealed && chosen === i && chosen !== q.answer) classes.push("wrong");
-      return `<button class="${classes.join(" ")}" data-opt="${i}" type="button" ${revealed ? "disabled" : ""}>${escapeHtml(opt)}</button>`;
+      return `<button class="${classes.join(" ")}" data-opt="${i}" type="button" aria-pressed="${chosen === i}">${escapeHtml(opt)}</button>`;
     })
     .join("");
-  fillLessonCard(q, chosen, revealed);
   document.getElementById("quizPrev").disabled = quiz.index === 0;
-  document.getElementById("quizNext").textContent = quiz.index === total - 1 ? "Submit" : "Next";
-  const viewBtn = document.getElementById("quizViewAnswer");
-  const explainBtn = document.getElementById("quizExplainBtn");
-  viewBtn.disabled = chosen == null;
-  viewBtn.textContent = revealed ? "Answer shown" : "View answer";
-  explainBtn.disabled = chosen == null;
-  explainBtn.textContent = "Explain";
+  document.getElementById("quizClear").disabled = chosen == null;
+  document.getElementById("quizPalette").innerHTML = quiz.questions
+    .map((_, i) => {
+      const classes = ["pal", paletteClass(i)];
+      if (i === quiz.index) classes.push("current");
+      return `<button class="${classes.filter(Boolean).join(" ")}" data-jump="${i}" type="button">${i + 1}</button>`;
+    })
+    .join("");
+  const lesson = document.getElementById("quizLesson");
+  if (lesson) lesson.classList.add("hidden");
+}
+
+function goNext(note) {
+  quiz.note = note || "";
+  if (quiz.index < quiz.questions.length - 1) {
+    quiz.index += 1;
+    quiz.visited[quiz.index] = true;
+  }
+  renderQuiz();
 }
 
 function questionConcept(q) {
@@ -814,10 +874,18 @@ async function finishQuiz() {
 }
 
 function showResult(attempt) {
-  document.getElementById("resultTitle").textContent = attempt.percent >= 70 ? "Solid pass range" : "Keep practising";
+  const passAt = (quiz && quiz.passPercent) || 70;
+  const each = (quiz && quiz.marksEach) || 1;
+  const marks = attempt.score * each;
+  const outOf = attempt.total * each;
+  const passed = attempt.percent >= passAt;
+  document.getElementById("resultTitle").textContent = quiz && quiz.timedOut
+    ? (passed ? "Time is up · Pass" : "Time is up · Below pass mark")
+    : (passed ? "Pass" : "Below pass mark");
   document.getElementById("scorePct").textContent = `${attempt.percent}%`;
   document.getElementById("scoreRing").style.setProperty("--pct", `${attempt.percent * 3.6}deg`);
-  document.getElementById("resultMeta").textContent = `${attempt.score} / ${attempt.total} correct · ${attempt.title}`;
+  document.getElementById("resultMeta").textContent = `${marks} / ${outOf} marks · ${attempt.score} / ${attempt.total} correct · ${attempt.title}`;
+  document.getElementById("resultRule").textContent = `Pass mark is ${passAt}%. No negative marking, so an unanswered question scores the same as a wrong one: zero. Open View answers to see the correct option.`;
   showScreen("result");
 }
 
@@ -1040,15 +1108,67 @@ document.getElementById("mocksAvatar").addEventListener("click", () => {
   showScreen("profile");
 });
 
+document.getElementById("briefStart").addEventListener("click", () => {
+  if (!pendingPaper) return;
+  const paper = pendingPaper;
+  pendingPaper = null;
+  startQuiz(paper);
+});
+document.getElementById("briefBack").addEventListener("click", () => {
+  pendingPaper = null;
+  showScreen(briefReturn || "home");
+});
+
 document.getElementById("quizOptions").addEventListener("click", (e) => {
   const btn = e.target.closest("[data-opt]");
-  if (!btn || quiz.revealed[quiz.index]) return;
+  if (!btn || !quiz) return;
   quiz.answers[quiz.index] = Number(btn.dataset.opt);
+  quiz.note = "";
   renderQuiz();
 });
 
+document.getElementById("quizPalette").addEventListener("click", (e) => {
+  const btn = e.target.closest("[data-jump]");
+  if (!btn || !quiz) return;
+  quiz.index = Number(btn.dataset.jump);
+  quiz.visited[quiz.index] = true;
+  quiz.note = "";
+  renderQuiz();
+});
+
+document.getElementById("quizClear").addEventListener("click", () => {
+  if (!quiz) return;
+  quiz.answers[quiz.index] = null;
+  quiz.note = "Response cleared.";
+  renderQuiz();
+});
+
+document.getElementById("quizSave").addEventListener("click", () => {
+  if (!quiz) return;
+  const last = quiz.index === quiz.questions.length - 1;
+  goNext(last ? "Response saved. Submit the paper when you are ready." : "");
+});
+
+document.getElementById("quizMark").addEventListener("click", () => {
+  if (!quiz) return;
+  quiz.marked[quiz.index] = true;
+  const last = quiz.index === quiz.questions.length - 1;
+  goNext(last ? "Marked for review. Submit the paper when you are ready." : "");
+});
+
+document.getElementById("quizSubmit").addEventListener("click", () => {
+  if (!quiz) return;
+  const total = quiz.questions.length;
+  const answered = quiz.answers.filter((a) => a != null).length;
+  const marked = quiz.marked.filter(Boolean).length;
+  const ok = window.confirm(
+    `Submit this paper?\n\nAnswered: ${answered}\nNot answered: ${total - answered}\nMarked for review: ${marked}\n\nNo negative marking. Unanswered questions score zero. Pass mark is ${quiz.passPercent}%.`
+  );
+  if (ok) finishQuiz();
+});
+
 async function leaveQuizToHome() {
-  if (!window.confirm("Leave this test and go Home? Answers will not be saved.")) return;
+  if (!window.confirm("Leave this paper? It will not be submitted and the score will not be saved.")) return;
   stopSpeak();
   clearInterval(timerId);
   finishing = false;
@@ -1058,31 +1178,15 @@ async function leaveQuizToHome() {
 }
 
 document.getElementById("quizPrev").addEventListener("click", () => {
-  if (quiz.index > 0) {
+  if (quiz && quiz.index > 0) {
     quiz.index -= 1;
-    renderQuiz({ speak: true });
+    quiz.note = "";
+    renderQuiz();
   }
 });
 
 document.getElementById("quizHome").addEventListener("click", () => {
   leaveQuizToHome();
-});
-document.getElementById("quizHomeTop").addEventListener("click", () => {
-  leaveQuizToHome();
-});
-
-document.getElementById("quizViewAnswer").addEventListener("click", () => {
-  showQuizAnswer({ playVideo: true });
-});
-document.getElementById("quizExplainBtn").addEventListener("click", () => {
-  showQuizAnswer({ playVideo: true });
-});
-document.getElementById("lessonPlay").addEventListener("click", () => {
-  if (!quiz || !quiz.revealed[quiz.index]) {
-    showQuizAnswer({ playVideo: true });
-    return;
-  }
-  playExplanationVideo();
 });
 document.getElementById("answersList").addEventListener("click", (e) => {
   const btn = e.target.closest("[data-toggle-explain]");
@@ -1100,14 +1204,6 @@ document.getElementById("answersList").addEventListener("click", (e) => {
   }
 });
 
-document.getElementById("quizNext").addEventListener("click", () => {
-  if (quiz.index === quiz.questions.length - 1) {
-    finishQuiz();
-  } else {
-    quiz.index += 1;
-    renderQuiz({ speak: true });
-  }
-});
 
 document.getElementById("viewAnswers").addEventListener("click", () => {
   if (quiz && quiz.lastAttempt) showAnswers(quiz.lastAttempt, "result");

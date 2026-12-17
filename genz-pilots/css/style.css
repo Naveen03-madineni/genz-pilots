@@ -2006,6 +2006,135 @@ input:focus,
   border-color: #f0d7a2;
 }
 
+.exam-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 12px;
+  margin-bottom: 10px;
+}
+
+.exam-status,
+.exam-note,
+.legend-title {
+  margin: 0;
+  color: var(--muted);
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.q-num {
+  margin: 0 0 6px;
+  font-size: 13px;
+  font-weight: 800;
+  color: #0f6e8c;
+}
+
+.exam-clock {
+  font-variant-numeric: tabular-nums;
+  font-weight: 800;
+  font-size: 18px;
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 8px 10px;
+  color: #0f6e8c;
+  white-space: nowrap;
+}
+
+.exam-clock.warn {
+  color: #c43d55;
+  border-color: #c43d55;
+  background: #fff5f6;
+}
+
+.exam-note {
+  min-height: 1.2em;
+  margin-top: 4px;
+}
+
+#quizSubmit,
+#quizHome {
+  grid-column: 1 / -1;
+}
+
+.palette {
+  display: grid;
+  grid-template-columns: repeat(8, 1fr);
+  gap: 6px;
+  margin-top: 8px;
+}
+
+.pal {
+  height: 34px;
+  border-radius: 8px;
+  border: 1px solid #d5e0ea;
+  background: #fff;
+  color: #142033;
+  font-weight: 800;
+  font-size: 12px;
+  padding: 0;
+}
+
+.pal.current {
+  outline: 2px solid #0f6e8c;
+}
+
+.pal.empty {
+  background: #fde8ec;
+  border-color: #e7a8b4;
+  color: #8d2438;
+}
+
+.pal.done {
+  background: #e5f6ee;
+  border-color: #8dcfb0;
+  color: #0d6b48;
+}
+
+.pal.review,
+.pal.both {
+  background: #efe8fb;
+  border-color: #c4b0e6;
+  color: #5b3d91;
+}
+
+.pal.both {
+  box-shadow: inset 0 -3px 0 #0f8a5f;
+}
+
+.legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 12px;
+  margin: 10px 0 0;
+  padding: 0;
+  list-style: none;
+  color: var(--muted);
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.swatch {
+  display: inline-block;
+  width: 10px;
+  height: 10px;
+  border-radius: 3px;
+  margin-right: 4px;
+  vertical-align: -1px;
+  border: 1px solid #d5e0ea;
+  background: #fff;
+}
+
+.swatch.empty { background: #fde8ec; border-color: #e7a8b4; }
+.swatch.done { background: #e5f6ee; border-color: #8dcfb0; }
+.swatch.review { background: #efe8fb; border-color: #c4b0e6; }
+.swatch.both { background: #efe8fb; border-color: #0f8a5f; }
+
+.legend-title {
+  margin-top: 16px;
+}
+
 @media (min-width: 760px) {
   body {
     background: #c5dcf0;

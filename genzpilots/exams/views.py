@@ -472,7 +472,7 @@ def subjects(request):
                 "name": s.name,
                 "code": s.code,
                 "duration": s.duration,
-                "blurb": s.blurb,
+                "blurb": dgca_blurb(s.slug, s.blurb),
                 "questionCount": qcount,
                 "verifiedCount": verified_by_subject.get(s.id, 0),
             }
@@ -661,6 +661,79 @@ def tutor_speak(request):
     return HttpResponse(audio, content_type="audio/mpeg")
 
 
+# Published CPL computer-paper sitting used by DGCA training schools.
+# Pass mark is in CAR Section 7 Series B Part I (70%). These papers are practice, not official DGCA questions.
+DGCA_FULL = {
+    "air-navigation": {"questions": 100, "minutes": 180, "marks": 1},
+    "meteorology": {"questions": 50, "minutes": 120, "marks": 2},
+    "air-regulations": {"questions": 50, "minutes": 120, "marks": 2},
+}
+
+
+def dgca_blurb(slug, fallback):
+    spec = DGCA_FULL.get(slug)
+    if not spec:
+        return fallback
+    mark = "1 mark each" if spec["marks"] == 1 else f"{spec['marks']} marks each"
+    hours, mins = divmod(spec["minutes"], 60)
+    clock = f"{hours} hours" if not mins else f"{hours} h {mins} min"
+    return (
+        f"DGCA paper: {spec['questions']} questions, {clock}, {mark}. "
+        "Pass 70%. No negative marking."
+    )
+
+
+def exam_meta(slug, available, *, full=False, subject_duration=60):
+    """Timer and marks for one sitting. Chapter time uses the same minutes-per-question as the full paper."""
+    spec = DGCA_FULL.get(slug)
+    available = max(0, available)
+    if spec and full:
+        count = min(spec["questions"], available)
+        if available >= spec["questions"]:
+            minutes = spec["minutes"]
+        else:
+            minutes = max(1, math.ceil(count * spec["minutes"] / spec["questions"])) if count else spec["minutes"]
+        marks = spec["marks"]
+        kind = "dgca"
+    elif spec:
+        count = available
+        minutes = max(1, math.ceil(count * spec["minutes"] / spec["questions"])) if count else 1
+        marks = spec["marks"]
+        kind = "chapter"
+    else:
+        count = available
+        paced = max(1, math.ceil(count * 1.5)) if count else 1
+        minutes = max(subject_duration, paced) if full else paced
+        marks = 1
+        kind = "practice"
+    total_marks = count * marks
+    pass_marks = math.ceil(total_marks * 70 / 100) if total_marks else 0
+    if kind == "dgca":
+        pace = "This uses the CPL computer-paper length."
+    elif kind == "chapter":
+        pace = "Chapter practice uses the same time per question as that DGCA paper."
+    else:
+        pace = "Practice sitting. Pass mark is still 70%, with no negative marking."
+    mark_word = "mark" if marks == 1 else "marks"
+    instructions = (
+        f"{count} questions · {minutes} minutes · {marks} {mark_word} each · {total_marks} marks. "
+        f"Pass mark {pass_marks} (70%). No negative marking. "
+        "Four options, one correct. Tap an option to select it. Clear response removes it. "
+        "Save & next keeps it and moves on. Mark for review flags the question. "
+        f"The paper submits itself when the clock reaches zero. {pace} "
+        "This is Genz Pilots practice, not an official DGCA paper."
+    )
+    return {
+        "questionCount": count,
+        "duration": minutes,
+        "marksEach": marks,
+        "passPercent": 70,
+        "negativeMarking": False,
+        "paperKind": kind,
+        "instructions": instructions,
+    }
+
+
 @require_GET
 @login_required_json
 def chapters(request, slug):
@@ -698,13 +771,14 @@ def chapters(request, slug):
                     "setDuration": 30,
                     "checkedSetSize": checked,
                 }
-            duration = max(10, min(50, count or 10))
+            sitting = exam_meta(slug, count, full=False)
             rows.append(
                 {
                     **item,
                     "count": count,
                     "verifiedCount": verified,
-                    "duration": duration,
+                    "duration": sitting["duration"],
+                    "marksEach": sitting["marksEach"],
                     **extra,
                 }
             )
@@ -738,6 +812,7 @@ def chapters(request, slug):
                 "Practice this subject here. Question counts are from the live bank. "
                 "Verified = audit passed."
             )
+        full = exam_meta(slug, total, full=True, subject_duration=subject.duration)
         return JsonResponse(
             {
                 "subject": subject.name,
@@ -745,7 +820,10 @@ def chapters(request, slug):
                 "chapters": rows,
                 "combinedCount": total,
                 "combinedVerified": total_verified,
-                "combinedDuration": subject.duration,
+                "combinedDuration": full["duration"],
+                "paperQuestions": full["questionCount"],
+                "marksEach": full["marksEach"],
+                "passPercent": full["passPercent"],
                 "hint": hint,
             }
         )
@@ -758,7 +836,8 @@ def chapters(request, slug):
             "chapters": [],
             "combinedCount": total,
             "combinedVerified": total_verified,
-            "combinedDuration": subject.duration,
+            "combinedDuration": exam_meta(slug, total, full=True, subject_duration=subject.duration)["duration"],
+            "paperQuestions": exam_meta(slug, total, full=True, subject_duration=subject.duration)["questionCount"],
             "hint": (
                 "Practice this subject here. Question counts are from the live bank. "
                 "Verified = audit passed."
@@ -777,11 +856,17 @@ def paper(request, slug):
             pool.extend(list(subject.questions.all()))
         random.shuffle(pool)
         questions = pool[:12]
+        sitting = exam_meta("", len(questions), full=False)
         return JsonResponse(
             {
                 "title": "Full DGCA mix",
                 "subjectId": "mixed",
-                "duration": 20,
+                "duration": sitting["duration"],
+                "marksEach": sitting["marksEach"],
+                "passPercent": sitting["passPercent"],
+                "negativeMarking": False,
+                "paperKind": "practice",
+                "instructions": sitting["instructions"],
                 "questions": serialize_questions(questions),
             }
         )
@@ -789,7 +874,6 @@ def paper(request, slug):
     chapter = request.GET.get("chapter") or ""
     questions = subject.questions.all()
     title = subject.name
-    duration = subject.duration
     if chapter and chapter != "_all":
         questions = questions.filter(chapter_slug=chapter)
         match = chapter_meta(subject.slug, chapter)
@@ -803,21 +887,24 @@ def paper(request, slug):
                 )
             ).order_by("match_rank", "id")
         )
-        duration = max(20, min(50, len(questions)))
+        sitting = exam_meta(slug, len(questions), full=False)
     else:
         pool = list(questions)
-        if slug in ("air-regulations", "meteorology", "air-navigation") and len(pool) > 50:
-            questions = random.sample(pool, 50)
-            duration = 50
-        else:
-            questions = pool
-            if slug in ("air-regulations", "meteorology"):
-                duration = max(subject.duration, min(90, max(duration, 20)))
+        sitting = exam_meta(slug, len(pool), full=True, subject_duration=subject.duration)
+        take = sitting["questionCount"]
+        questions = random.sample(pool, take) if take and take < len(pool) else pool
+        if slug in DGCA_FULL:
+            title = f"{subject.name} · DGCA paper"
     return JsonResponse(
         {
             "title": title,
             "subjectId": f"{subject.slug}:{chapter}" if chapter else subject.slug,
-            "duration": duration,
+            "duration": sitting["duration"],
+            "marksEach": sitting["marksEach"],
+            "passPercent": sitting["passPercent"],
+            "negativeMarking": sitting["negativeMarking"],
+            "paperKind": sitting["paperKind"],
+            "instructions": sitting["instructions"],
             "questions": serialize_questions(questions),
         }
     )
@@ -840,11 +927,17 @@ def chapter_set(request, chapter, num):
     picked = ordered[start : start + size]
     match = next((c for c in AR_CHAPTERS if c["id"] == chapter), None)
     chapter_name = match["name"] if match else "Rules of the air"
+    sitting = exam_meta("air-regulations", len(picked), full=False)
     return JsonResponse(
         {
             "title": f"{chapter_name} · Set {num}",
             "subjectId": f"air-regulations:{chapter}:set-{num}",
-            "duration": len(picked),
+            "duration": sitting["duration"],
+            "marksEach": sitting["marksEach"],
+            "passPercent": sitting["passPercent"],
+            "negativeMarking": sitting["negativeMarking"],
+            "paperKind": sitting["paperKind"],
+            "instructions": sitting["instructions"],
             "questions": serialize_questions(picked),
         }
     )
@@ -863,11 +956,17 @@ def mock_paper(request, num):
     picked = pool[:50]
     if not picked:
         return error("No questions loaded yet. Run: python manage.py load_questions")
+    sitting = exam_meta("", len(picked), full=False)
     return JsonResponse(
         {
             "title": f"Full syllabus set {num}",
             "subjectId": f"mock-{num}",
-            "duration": 50,
+            "duration": sitting["duration"],
+            "marksEach": sitting["marksEach"],
+            "passPercent": sitting["passPercent"],
+            "negativeMarking": sitting["negativeMarking"],
+            "paperKind": "practice",
+            "instructions": sitting["instructions"],
             "questions": serialize_questions(picked),
         }
     )

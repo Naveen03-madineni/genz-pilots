@@ -12,7 +12,7 @@
   <link rel="icon" href="icons/icon.svg?v=62" />
   <link rel="apple-touch-icon" href="icons/icon-192.png?v=62" />
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,700;9..144,800&family=Manrope:wght@400;600;700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="css/style.css?v=61" />
+  <link rel="stylesheet" href="css/style.css?v=64" />
 </head>
 <body>
   <header class="site-header" id="siteHeader">
@@ -227,18 +227,43 @@
       <div id="mockList"></div>
     </section>
 
+    <section class="screen" id="screen-brief">
+      <p class="kicker">DGCA computer paper</p>
+      <h2 class="hero-title" id="briefTitle" style="font-size:28px">Paper</h2>
+      <p class="hero-sub" id="briefBody" style="text-align:left"></p>
+      <button class="btn btn-primary" id="briefStart" type="button">Start paper</button>
+      <button class="btn btn-ghost" id="briefBack" type="button">Back</button>
+    </section>
+
     <section class="screen" id="screen-quiz">
-      <div class="quiz-top">
-        <button class="btn btn-ghost back-link" id="quizHomeTop" type="button">Home</button>
-        <div class="quiz-top-actions">
-          <span id="quizClock">20:00</span>
+      <div class="exam-head">
+        <div>
+          <p class="kicker" id="quizSubject">Air Regulations</p>
+          <p class="exam-status" id="quizStatus">Answered 0 · Not answered 0</p>
         </div>
-      </div>
-      <div class="progress-row">
-        <span id="quizSubject">Air Regulations</span>
+        <div class="exam-clock" id="quizClock">02:00:00</div>
       </div>
       <div class="bar"><span id="quizBar"></span></div>
+      <p class="q-num" id="quizIndex">Question 1</p>
       <p class="q-text" id="quizQuestion"></p>
+      <div id="quizOptions"></div>
+      <p class="exam-note" id="quizNote"></p>
+      <nav class="quiz-menu" aria-label="Exam controls">
+        <button class="btn btn-ghost" id="quizClear" type="button">Clear response</button>
+        <button class="btn btn-ghost" id="quizPrev" type="button">Previous</button>
+        <button class="btn btn-ghost" id="quizMark" type="button">Mark for review &amp; next</button>
+        <button class="btn btn-primary" id="quizSave" type="button">Save &amp; next</button>
+        <button class="btn btn-primary" id="quizSubmit" type="button">Submit paper</button>
+        <button class="btn btn-ghost" id="quizHome" type="button">Leave paper</button>
+      </nav>
+      <p class="legend-title">Question palette</p>
+      <div class="palette" id="quizPalette"></div>
+      <ul class="legend">
+        <li><i class="swatch empty"></i>Not answered</li>
+        <li><i class="swatch done"></i>Answered</li>
+        <li><i class="swatch review"></i>Marked</li>
+        <li><i class="swatch both"></i>Answered and marked</li>
+      </ul>
       <div class="lesson-card hidden" id="quizLesson">
         <p class="lesson-kicker" id="lessonHeadline">Explanation video</p>
         <div class="lesson-video">
@@ -269,14 +294,6 @@
           <iframe id="lessonYoutube" title="Topic video" allowfullscreen loading="lazy"></iframe>
         </div>
       </div>
-      <div id="quizOptions"></div>
-      <nav class="quiz-menu" aria-label="Quiz menu">
-        <button class="btn btn-ghost" id="quizPrev" type="button">Previous</button>
-        <button class="btn btn-ghost" id="quizHome" type="button">Home</button>
-        <button class="btn btn-primary" id="quizNext" type="button">Next</button>
-        <button class="btn btn-ghost" id="quizViewAnswer" type="button">View answer</button>
-        <button class="btn btn-primary hidden" id="quizExplainBtn" type="button" hidden style="display:none">Explain</button>
-      </nav>
     </section>
 
     <section class="screen" id="screen-result">
@@ -286,6 +303,7 @@
         <div class="score-inner" id="scorePct">0%</div>
       </div>
       <p class="hero-sub" id="resultMeta">0 / 0 correct</p>
+      <p class="hero-sub" id="resultRule" style="text-align:left">No negative marking. Pass mark is 70%.</p>
       <button class="btn btn-primary" id="viewAnswers" type="button">View answers</button>
       <button class="btn btn-ghost" id="retakeTest" type="button">Retake test</button>
       <button class="btn btn-ghost" id="resultHome" type="button">Back to home</button>
@@ -377,6 +395,6 @@
 
   <script src="js/questions.js?v=53"></script>
   <script src="js/concept-videos.js?v=49"></script>
-  <script src="js/app.js?v=60"></script>
+  <script src="js/app.js?v=64"></script>
 </body>
 </html>
