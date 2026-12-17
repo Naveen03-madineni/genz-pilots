@@ -2120,13 +2120,13 @@ input:focus,
 }
 
 #screen-quiz.active {
-  background: linear-gradient(180deg, #163e66 0%, #2a6796 92px, #e7f0f6 210px);
+  background: #102433;
   border-radius: 0;
-  color: #142033;
+  color: #e8f2f8;
 }
 
 body:has(#screen-quiz.active) .app {
-  background: linear-gradient(180deg, #163e66 0%, #245784 34%, #d5e4ef 100%);
+  background: #0b1b28;
 }
 
 body:has(#screen-quiz.active) .sun,
@@ -2135,9 +2135,34 @@ body:has(#screen-quiz.active) .sky-scene {
 }
 
 body:has(#screen-quiz.active) #quizSubject,
-body:has(#screen-quiz.active) .exam-status,
 body:has(#screen-quiz.active) .q-num {
-  color: #e7f3fb;
+  color: #8fd4ea;
+}
+
+body:has(#screen-quiz.active) .exam-status,
+body:has(#screen-quiz.active) .exam-note,
+body:has(#screen-quiz.active) .legend,
+body:has(#screen-quiz.active) .legend-title,
+body:has(#screen-quiz.active) .q-text {
+  color: #e8f2f8;
+}
+
+body:has(#screen-quiz.active) .bar {
+  background: #1c3a4e;
+}
+
+body:has(#screen-quiz.active) .option {
+  background: #f7fbfd;
+  color: #142033;
+  border: 1px solid #d5e4ee;
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.28);
+  margin-bottom: 12px;
+}
+
+body:has(#screen-quiz.active) .option.selected {
+  background: #e5f6fb;
+  border-color: #1490b8;
+  box-shadow: 0 0 0 2px rgba(20, 144, 184, 0.45), 0 8px 18px rgba(0, 0, 0, 0.28);
 }
 
 .swatch {
