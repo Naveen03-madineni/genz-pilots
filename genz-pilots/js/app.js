@@ -507,6 +507,7 @@ function startQuiz(paper) {
     subjectId: paper.subjectId,
     questions: paper.questions,
     answers: Array(total).fill(null),
+    pending: Array(total).fill(undefined),
     marked: Array(total).fill(false),
     visited: Array(total).fill(false),
     index: 0,
@@ -661,26 +662,31 @@ function updateClock() {
   clock.classList.toggle("warn", left > 0 && left <= 300);
 }
 
+function shownChoice(i) {
+  if (quiz.pending[i] !== undefined) return quiz.pending[i];
+  return quiz.answers[i];
+}
+
+function isDirty(i) {
+  return quiz.pending[i] !== undefined && quiz.pending[i] !== quiz.answers[i];
+}
+
 function paletteClass(i) {
-  const chosen = quiz.answers[i] != null;
-  const marked = quiz.marked[i];
-  if (marked && chosen) return "both";
-  if (marked) return "review";
-  if (chosen) return "done";
-  if (quiz.visited[i]) return "empty";
-  return "";
+  if (isDirty(i)) return "hold";
+  if (quiz.answers[i] != null) return "saved";
+  return "open";
 }
 
 function renderQuiz() {
   const q = quiz.questions[quiz.index];
   const total = quiz.questions.length;
-  const chosen = quiz.answers[quiz.index];
+  const chosen = shownChoice(quiz.index);
   quiz.visited[quiz.index] = true;
-  const answered = quiz.answers.filter((a) => a != null).length;
+  const saved = quiz.answers.filter((a) => a != null).length;
   document.getElementById("quizSubject").textContent = quiz.title;
-  document.getElementById("quizStatus").textContent = `Answered ${answered} · Not answered ${total - answered} · Q${quiz.index + 1}/${total}`;
-  document.getElementById("quizBar").style.width = `${(answered / total) * 100}%`;
-  document.getElementById("quizIndex").textContent = `Question ${quiz.index + 1} of ${total}`;
+  document.getElementById("quizStatus").textContent = `Saved ${saved} · Question ${quiz.index + 1} of ${total}`;
+  document.getElementById("quizBar").style.width = `${(saved / total) * 100}%`;
+  document.getElementById("quizIndex").textContent = `Q${quiz.index + 1}`;
   document.getElementById("quizQuestion").textContent = q.q;
   document.getElementById("quizNote").textContent = quiz.note || "";
   updateClock();
@@ -861,7 +867,7 @@ async function finishQuiz() {
       method: "POST",
       body: JSON.stringify({
         subjectId: quiz.subjectId,
-        answers: quiz.questions.map((q, i) => ({ questionId: q.id, chosen: quiz.answers[i] })),
+        answers: quiz.questions.map((q, i) => ({ questionId: q.id, chosen: shownChoice(i) })),
       }),
     });
     quiz.lastAttempt = attempt;
@@ -1124,8 +1130,8 @@ document.getElementById("briefBack").addEventListener("click", () => {
 document.getElementById("quizOptions").addEventListener("click", (e) => {
   const btn = e.target.closest("[data-opt]");
   if (!btn || !quiz) return;
-  quiz.answers[quiz.index] = Number(btn.dataset.opt);
-  quiz.note = "";
+  quiz.pending[quiz.index] = Number(btn.dataset.opt);
+  quiz.note = "Chosen. Tap Save & next to keep it.";
   renderQuiz();
 });
 
@@ -1140,15 +1146,17 @@ document.getElementById("quizPalette").addEventListener("click", (e) => {
 
 document.getElementById("quizClear").addEventListener("click", () => {
   if (!quiz) return;
-  quiz.answers[quiz.index] = null;
-  quiz.note = "Response cleared.";
+  quiz.pending[quiz.index] = null;
+  quiz.note = "Cleared. Tap Save & next to keep this.";
   renderQuiz();
 });
 
 document.getElementById("quizSave").addEventListener("click", () => {
   if (!quiz) return;
+  quiz.answers[quiz.index] = shownChoice(quiz.index);
+  quiz.pending[quiz.index] = undefined;
   const last = quiz.index === quiz.questions.length - 1;
-  goNext(last ? "Response saved. Submit the paper when you are ready." : "");
+  goNext(last ? "Saved. Submit the paper when you are ready." : "");
 });
 
 document.getElementById("quizMark").addEventListener("click", () => {
@@ -1161,10 +1169,11 @@ document.getElementById("quizMark").addEventListener("click", () => {
 document.getElementById("quizSubmit").addEventListener("click", () => {
   if (!quiz) return;
   const total = quiz.questions.length;
-  const answered = quiz.answers.filter((a) => a != null).length;
-  const marked = quiz.marked.filter(Boolean).length;
+  const saved = quiz.answers.filter((a) => a != null).length;
+  const unsaved = quiz.questions.filter((_, i) => isDirty(i) && shownChoice(i) != null).length;
+  const blank = quiz.questions.filter((_, i) => shownChoice(i) == null).length;
   const ok = window.confirm(
-    `Submit this paper?\n\nAnswered: ${answered}\nNot answered: ${total - answered}\nMarked for review: ${marked}\n\nNo negative marking. Unanswered questions score zero. Pass mark is ${quiz.passPercent}%.`
+    `Submit this paper?\n\nSaved: ${saved}\nChosen, not saved yet: ${unsaved}\nNot answered: ${blank}\n\nA choice you can see is counted, even if it is still yellow. Grey questions score zero. Pass mark is ${quiz.passPercent}%.`
   );
   if (ok) finishQuiz();
 });
