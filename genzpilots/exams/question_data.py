@@ -11,7 +11,7 @@ SUBJECTS = [
         "name": "Air Navigation",
         "code": "NAV",
         "duration": 60,
-        "blurb": "Original practice on R.K. Bali Air Navigation contents headings (7th ed. 2025). Not copied from the book.",
+        "blurb": "General Navigation, Aircraft Instruments and Radio Navigation. Original practice, not official papers.",
     },
     {
         "slug": "meteorology",
@@ -99,22 +99,40 @@ RAI_CHAPTERS = [
 
 # CAR Series B Part VI, 16 June 2011 — Air Navigation syllabus headings.
 NAV_CHAPTERS = [
-    {"id": "basics", "name": "1a · Basics of navigation"},
-    {"id": "compasses", "name": "1b · Magnetism and compasses"},
-    {"id": "charts", "name": "1c · Charts"},
-    {"id": "dr", "name": "1d · Dead reckoning"},
-    {"id": "inflight", "name": "1e · In-flight navigation"},
-    {"id": "efis", "name": "1f · EFIS"},
-    {"id": "fms", "name": "1g · Flight management system"},
-    {"id": "gpws", "name": "1h · GPWS"},
-    {"id": "tcas", "name": "1i · TCAS"},
-    {"id": "mass-balance", "name": "2 · Mass and balance"},
-    {"id": "takeoff", "name": "3 · Take-off and accelerate-stop"},
-    {"id": "climb-cruise", "name": "3 · Climb and cruise"},
-    {"id": "descent", "name": "3 · Descent and landing"},
-    {"id": "flight-plan", "name": "4 · Flight planning and monitoring"},
-    {"id": "radio-aids", "name": "4 · Radio navigation aids"},
-    {"id": "jet-plan", "name": "4 · Jet planning, PET, PSR and ETOPS"},
+    {"id": "basics", "name": "1a · Basics of navigation", "part": "general"},
+    {"id": "compasses", "name": "1b · Magnetism and compasses", "part": "instruments"},
+    {"id": "charts", "name": "1c · Charts", "part": "general"},
+    {"id": "dr", "name": "1d · Dead reckoning", "part": "general"},
+    {"id": "inflight", "name": "1e · In-flight navigation", "part": "general"},
+    {"id": "efis", "name": "1f · EFIS", "part": "instruments"},
+    {"id": "fms", "name": "1g · Flight management system", "part": "instruments"},
+    {"id": "gpws", "name": "1h · GPWS", "part": "instruments"},
+    {"id": "tcas", "name": "1i · TCAS", "part": "instruments"},
+    {"id": "mass-balance", "name": "2 · Mass and balance", "part": "general"},
+    {"id": "takeoff", "name": "3 · Take-off and accelerate-stop", "part": "general"},
+    {"id": "climb-cruise", "name": "3 · Climb and cruise", "part": "general"},
+    {"id": "descent", "name": "3 · Descent and landing", "part": "general"},
+    {"id": "flight-plan", "name": "4 · Flight planning and monitoring", "part": "general"},
+    {"id": "radio-aids", "name": "4 · Radio navigation aids", "part": "radio"},
+    {"id": "jet-plan", "name": "4 · Jet planning, PET, PSR and ETOPS", "part": "general"},
+]
+
+NAV_PARTS = [
+    {
+        "id": "general",
+        "name": "General Navigation",
+        "blurb": "Earth, charts, dead reckoning, performance and flight planning",
+    },
+    {
+        "id": "instruments",
+        "name": "Aircraft Instruments",
+        "blurb": "Air data, altimeter, ASI, VSI, gyros, displays and calculations",
+    },
+    {
+        "id": "radio",
+        "name": "Radio Navigation",
+        "blurb": "Radio aids, VOR, ADF, ILS, DME, radar and GNSS",
+    },
 ]
 
 NAV_SLUG_REMAP = {
@@ -2780,6 +2798,11 @@ QUESTIONS["air-navigation"].extend(BALI_NAV_QUESTIONS)
 QUESTIONS["air-navigation"].extend(NAV_EXTRA_QUESTIONS)
 QUESTIONS["air-navigation"].extend(NAV_DGCA_QUESTIONS)
 QUESTIONS["radio-aids"].extend(RAI_EXTRA_QUESTIONS)
+
+from exams.inst_question_data import INST_CHAPTERS, INST_QUESTIONS
+
+NAV_CHAPTERS.extend(INST_CHAPTERS)
+QUESTIONS["air-navigation"].extend(INST_QUESTIONS)
 
 from exams.atpl_question_data import ATPL_CHAPTERS, ATPL_QUESTIONS, ATPL_SUBJECTS
 

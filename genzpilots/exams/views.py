@@ -18,7 +18,7 @@ from django.views.decorators.http import require_GET, require_http_methods, requ
 from exams.lesson import explanation_payload
 from exams.met_question_data import MET_CHAPTERS
 from exams.atpl_question_data import ATPL_CHAPTERS
-from exams.question_data import AR_CHAPTERS, NAV_CHAPTERS, RAI_CHAPTERS, TG_CHAPTERS
+from exams.question_data import AR_CHAPTERS, NAV_CHAPTERS, NAV_PARTS, RAI_CHAPTERS, TG_CHAPTERS
 
 CHAPTERS_BY_SUBJECT = {
     "air-regulations": AR_CHAPTERS,
@@ -799,8 +799,8 @@ def chapters(request, slug):
             )
         elif slug == "air-navigation":
             hint = (
-                "Practice Nav chapter by chapter from the DGCA CAR Series B Part VI syllabus. "
-                "Original questions — not official papers and not copied from a textbook. Verified = audit passed."
+                "Air Navigation has three DGCA parts: General Navigation, Aircraft Instruments and Radio Navigation. "
+                "Open Aircraft Instruments for the instrument chapters and the separate Calculations set."
             )
         elif slug == "radio-aids":
             hint = (
@@ -813,20 +813,30 @@ def chapters(request, slug):
                 "Verified = audit passed."
             )
         full = exam_meta(slug, total, full=True, subject_duration=subject.duration)
-        return JsonResponse(
-            {
-                "subject": subject.name,
-                "subjectId": subject.slug,
-                "chapters": rows,
-                "combinedCount": total,
-                "combinedVerified": total_verified,
-                "combinedDuration": full["duration"],
-                "paperQuestions": full["questionCount"],
-                "marksEach": full["marksEach"],
-                "passPercent": full["passPercent"],
-                "hint": hint,
-            }
-        )
+        payload = {
+            "subject": subject.name,
+            "subjectId": subject.slug,
+            "chapters": rows,
+            "combinedCount": total,
+            "combinedVerified": total_verified,
+            "combinedDuration": full["duration"],
+            "paperQuestions": full["questionCount"],
+            "marksEach": full["marksEach"],
+            "passPercent": full["passPercent"],
+            "hint": hint,
+        }
+        if slug == "air-navigation":
+            radio_subject = Subject.objects.filter(slug="radio-aids").first()
+            radio_count = radio_subject.questions.count() if radio_subject else 0
+            parts = []
+            for part in NAV_PARTS:
+                count = sum(row["count"] for row in rows if row.get("part") == part["id"])
+                if part["id"] == "radio":
+                    count += radio_count
+                parts.append({**part, "count": count})
+            payload["parts"] = parts
+            payload["radioSubjectId"] = "radio-aids"
+        return JsonResponse(payload)
     total = subject.questions.count()
     total_verified = subject.questions.filter(audit_results__status=AuditResult.STATUS_VERIFIED).distinct().count()
     return JsonResponse(

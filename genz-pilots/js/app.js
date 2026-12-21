@@ -26,6 +26,8 @@ let answersAttempt = null;
 let finishing = false;
 let auditFilter = { status: "", subject: "" };
 let chapterSetsParent = "air-regulations";
+let navBrowse = null;
+let navCatalog = null;
 let lessonTimer = null;
 let lessonPlaying = false;
 
@@ -555,8 +557,115 @@ async function loadPaper(paperKey) {
   showBrief(paper);
 }
 
+function chapterCard(slug, ch) {
+  if (ch.sets) {
+    return `
+      <button class="subject" data-open-sets="${ch.id}" data-set-name="${escapeHtml(ch.name)}" data-set-size="${ch.setSize}" data-sets="${ch.sets}" data-checked-size="${ch.checkedSetSize || 0}" data-total="${ch.count}" type="button">
+        <span class="badge">${ch.count}</span>
+        <span>
+          <strong>${escapeHtml(ch.name)}</strong>
+          <p>${ch.checkedSetSize || 0} questions that match the chapter come first. The other ${Math.max(ch.count - (ch.checkedSetSize || 0), 0)} come last.</p>
+        </span>
+        <span class="chev">›</span>
+      </button>`;
+  }
+  const featured = ch.featured ? " featured" : "";
+  const note = ch.featured
+    ? `${ch.count} mathematical calculations · ${formatMinutes(ch.duration)} · worked answers after submit`
+    : `${ch.count} questions · ${formatMinutes(ch.duration)} · same option rules as the exam`;
+  return `
+      <button class="subject${featured}" data-paper="${slug}:${ch.id}" type="button">
+        <span class="badge">${ch.count}</span>
+        <span>
+          <strong>${escapeHtml(ch.name)}</strong>
+          <p>${note}</p>
+        </span>
+        <span class="chev">›</span>
+      </button>`;
+}
+
+function renderNavParts(data) {
+  navBrowse = "parts";
+  navCatalog = data;
+  document.getElementById("chaptersBack").textContent = "‹ Home";
+  document.getElementById("chaptersKicker").textContent = data.subject;
+  document.getElementById("chaptersTitle").textContent = "Navigation";
+  document.getElementById("chaptersAvatar").textContent = initials(currentUser.name);
+  document.getElementById("chaptersHint").textContent =
+    "Choose one of the three DGCA Air Navigation parts.";
+  const rows = (data.parts || []).map(
+    (part) => `
+      <button class="subject" data-nav-part="${part.id}" type="button">
+        <span class="badge">${part.count ?? 0}</span>
+        <span>
+          <strong>${escapeHtml(part.name)}</strong>
+          <p>${part.count ?? 0} questions · ${escapeHtml(part.blurb || "")}</p>
+        </span>
+        <span class="chev">›</span>
+      </button>`
+  );
+  rows.push(`
+    <button class="subject featured" data-paper="air-navigation" type="button">
+      <span class="badge">${data.paperQuestions ?? data.combinedCount ?? 0}</span>
+      <span>
+        <strong>DGCA paper</strong>
+        <p>${data.paperQuestions ?? data.combinedCount ?? 0} questions · ${formatMinutes(data.combinedDuration)} · pass ${data.passPercent || 70}% · no negative marking</p>
+      </span>
+      <span class="chev">›</span>
+    </button>`);
+  document.getElementById("chapterList").innerHTML = rows.join("");
+  showScreen("chapters");
+}
+
+async function openNavPart(partId) {
+  const data = navCatalog || (await api("subjects/air-navigation/chapters/"));
+  navCatalog = data;
+  navBrowse = partId;
+  const part = (data.parts || []).find((item) => item.id === partId);
+  document.getElementById("chaptersBack").textContent = "‹ Navigation";
+  document.getElementById("chaptersKicker").textContent = "Air Navigation";
+  document.getElementById("chaptersTitle").textContent = part ? part.name : "Navigation";
+  document.getElementById("chaptersAvatar").textContent = initials(currentUser.name);
+  const rows = [];
+  if (partId === "instruments") {
+    document.getElementById("chaptersHint").textContent =
+      "Calculations is a separate set of mathematical questions. The instrument chapters follow.";
+    const chapters = (data.chapters || []).filter((ch) => ch.part === "instruments");
+    const calculations = chapters.filter((ch) => ch.id === "inst-calculations");
+    const topics = chapters.filter((ch) => ch.id !== "inst-calculations");
+    calculations.forEach((ch) => rows.push(chapterCard("air-navigation", { ...ch, featured: true })));
+    topics.forEach((ch) => rows.push(chapterCard("air-navigation", ch)));
+  } else if (partId === "radio") {
+    document.getElementById("chaptersHint").textContent =
+      "Radio Navigation chapters, including the radio-aids bank.";
+    const radio = await api("subjects/radio-aids/chapters/");
+    (data.chapters || [])
+      .filter((ch) => ch.part === "radio")
+      .forEach((ch) => rows.push(chapterCard("air-navigation", ch)));
+    (radio.chapters || [])
+      .filter((ch) => ch.id !== "_all")
+      .forEach((ch) => rows.push(chapterCard("radio-aids", ch)));
+  } else {
+    document.getElementById("chaptersHint").textContent =
+      "General Navigation chapters from the DGCA syllabus.";
+    (data.chapters || [])
+      .filter((ch) => ch.part === "general")
+      .forEach((ch) => rows.push(chapterCard("air-navigation", ch)));
+  }
+  document.getElementById("chapterList").innerHTML = rows.join("");
+  showScreen("chapters");
+}
+
 async function openSubject(slug) {
   const data = await api(`subjects/${slug}/chapters/`);
+  if (slug === "air-navigation" && data.parts && data.parts.length) {
+    renderNavParts(data);
+    return;
+  }
+  navBrowse = null;
+  navCatalog = null;
+  document.getElementById("chaptersBack").textContent = "‹ Home";
+  document.getElementById("chaptersTitle").textContent = "Chapter practice";
   document.getElementById("chaptersKicker").textContent = data.subject;
   document.getElementById("chaptersAvatar").textContent = initials(currentUser.name);
   document.getElementById("chaptersHint").textContent =
@@ -1045,6 +1154,15 @@ document.getElementById("mixedTest").addEventListener("click", () => {
 });
 
 document.getElementById("chapterList").addEventListener("click", async (e) => {
+  const partBtn = e.target.closest("[data-nav-part]");
+  if (partBtn) {
+    try {
+      await openNavPart(partBtn.dataset.navPart);
+    } catch (err) {
+      window.alert(err.message);
+    }
+    return;
+  }
   const setsBtn = e.target.closest("[data-open-sets]");
   if (setsBtn) {
     openChapterSets(
@@ -1087,6 +1205,12 @@ document.getElementById("mockList").addEventListener("click", async (e) => {
 });
 
 document.getElementById("chaptersBack").addEventListener("click", async () => {
+  if (navBrowse && navBrowse !== "parts" && navCatalog) {
+    renderNavParts(navCatalog);
+    return;
+  }
+  navBrowse = null;
+  navCatalog = null;
   await renderHome();
   showScreen("home");
 });

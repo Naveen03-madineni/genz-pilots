@@ -1,0 +1,5562 @@
+{
+  "theory": [
+    {
+      "chapter": "inst-air-data",
+      "title": "1 · Air data systems",
+      "questions": [
+        {
+          "n": 1,
+          "q": "Which pressure is sensed by the aircraft static system?",
+          "options": [
+            "Ambient atmospheric pressure",
+            "Pitot (total) pressure",
+            "Dynamic pressure",
+            "Cabin differential pressure"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 2,
+          "q": "Pitot pressure is ideally the sum of:",
+          "options": [
+            "Static and dynamic pressure",
+            "Static pressure only",
+            "Dynamic pressure only",
+            "Cabin pressure plus manifold pressure"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 3,
+          "q": "The pitot tube opening should normally face:",
+          "options": [
+            "The relative airflow",
+            "The direction of the aircraft tail",
+            "Perpendicular to the relative airflow",
+            "Towards the static port"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 4,
+          "q": "A blocked pitot opening with the drain hole clear will usually cause the ASI to:",
+          "options": [
+            "Read zero",
+            "Indicate the current pressure altitude",
+            "Indicate the rate of climb",
+            "Continue to indicate normal airspeed"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 5,
+          "q": "A blocked static source affects which instruments in a conventional system?",
+          "options": [
+            "ASI, altimeter and VSI",
+            "Only the attitude indicator and turn coordinator",
+            "Only the engine tachometer and oil gauge",
+            "Only the magnetic compass"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 6,
+          "q": "The purpose of a pitot drain hole is to:",
+          "options": [
+            "Allow moisture to drain",
+            "Probe icing",
+            "Pitot inlet blockage",
+            "Instrument calibration error"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 7,
+          "q": "The static pressure source should be located where pressure is:",
+          "options": [
+            "As representative of free-stream ambient pressure as practical",
+            "Total pressure",
+            "Dynamic pressure",
+            "Ambient static pressure"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 8,
+          "q": "A pitot-static leak is most likely to cause:",
+          "options": [
+            "Erroneous pressure-instrument indications",
+            "Pressure-line leakage",
+            "Static-source blockage",
+            "Instrument calibration error"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 9,
+          "q": "Impact pressure is commonly represented by:",
+          "options": [
+            "Total pressure minus static pressure",
+            "Pitot drain pressure",
+            "Impact pressure",
+            "Total pressure"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 10,
+          "q": "In a pitot-static system, total pressure is sensed by the:",
+          "options": [
+            "Pitot opening",
+            "Ram pressure",
+            "Static pressure",
+            "Total pressure"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 11,
+          "q": "The static port senses:",
+          "options": [
+            "Ambient static pressure",
+            "Cabin pressure",
+            "Dynamic pressure",
+            "Static-source pressure error"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 12,
+          "q": "A pair of static ports on opposite sides of the fuselage can help reduce errors caused by:",
+          "options": [
+            "Sideslip",
+            "Ambient static pressure",
+            "Pressure altitude",
+            "Dynamic pressure"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 13,
+          "q": "The alternate static source in many light aircraft is commonly:",
+          "options": [
+            "Cabin air",
+            "Ambient static pressure",
+            "Pressure altitude",
+            "Dynamic pressure"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 14,
+          "q": "Selecting cabin air as an alternate static source may cause the altimeter to:",
+          "options": [
+            "Indicate a different altitude due to cabin pressure difference",
+            "Ambient static pressure",
+            "Pressure altitude",
+            "Dynamic pressure"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 15,
+          "q": "If static pressure decreases, a pressure altimeter generally indicates:",
+          "options": [
+            "An increase in altitude",
+            "Total pressure",
+            "Ambient static pressure",
+            "Static-source pressure error"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 16,
+          "q": "If total pressure and static pressure are equal, ideal dynamic pressure is:",
+          "options": [
+            "Zero",
+            "Impact pressure",
+            "Ram pressure",
+            "Total pressure"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 17,
+          "q": "The primary function of a pitot heater is to:",
+          "options": [
+            "Prevent ice blockage",
+            "Static pressure",
+            "Ram pressure",
+            "Total pressure"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 18,
+          "q": "A pitot tube blocked by ice can be especially hazardous because it may:",
+          "options": [
+            "Cause unreliable airspeed indications",
+            "Instrument calibration error",
+            "Pitot drain blockage",
+            "Pitot inlet blockage"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 19,
+          "q": "Static-system water contamination can:",
+          "options": [
+            "Obstruct pressure transmission",
+            "Probe icing",
+            "Position error",
+            "Pitot drain blockage"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 20,
+          "q": "A pressure leak in the static line generally makes connected instruments:",
+          "options": [
+            "Indicate inaccurately",
+            "Pitot inlet blockage",
+            "Static-source blockage",
+            "Position error"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 21,
+          "q": "The air data computer receives inputs primarily from:",
+          "options": [
+            "Pitot-static pressure and temperature sensors",
+            "Differential pressure sensor",
+            "Static pressure sensor",
+            "Temperature probe"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 22,
+          "q": "An air data computer can calculate:",
+          "options": [
+            "Indicated airspeed, altitude and vertical speed",
+            "Static pressure sensor",
+            "Temperature probe",
+            "Air data computer"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 23,
+          "q": "The term 'static pressure' refers to:",
+          "options": [
+            "The local atmospheric pressure of the undisturbed airflow",
+            "Pressure altitude",
+            "Differential pressure",
+            "Dynamic pressure"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 24,
+          "q": "The term 'dynamic pressure' is related to:",
+          "options": [
+            "Air density and the square of true airspeed",
+            "Ram pressure",
+            "Pitot drain pressure",
+            "Impact pressure"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 25,
+          "q": "At a given density, doubling true airspeed makes dynamic pressure:",
+          "options": [
+            "Four times as great",
+            "Pitot-static pressure difference",
+            "Ram pressure",
+            "Dynamic pressure"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 26,
+          "q": "A pitot-static system leak check is important after:",
+          "options": [
+            "Maintenance that disturbs the system",
+            "Pressure-line leakage",
+            "Probe icing",
+            "Position error"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 27,
+          "q": "The pressure line to an altimeter should be:",
+          "options": [
+            "Free of leaks, restrictions and moisture",
+            "Pressure altitude",
+            "Air data computer",
+            "Total pressure"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 28,
+          "q": "A blocked static port during a climb will generally make the altimeter:",
+          "options": [
+            "Under-read the actual altitude",
+            "Position error",
+            "Pitot inlet blockage",
+            "Pressure-line leakage"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 29,
+          "q": "A blocked static port during a descent will generally make the altimeter:",
+          "options": [
+            "Over-read the actual altitude",
+            "Pressure-line leakage",
+            "Probe icing",
+            "Position error"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 30,
+          "q": "With the pitot inlet blocked and drain open, the ASI senses:",
+          "options": [
+            "No sustained pitot pressure; it tends towards zero",
+            "Static-source blockage",
+            "Instrument calibration error",
+            "Position error"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 31,
+          "q": "With both pitot inlet and drain blocked, trapped pitot pressure can make the ASI behave somewhat like:",
+          "options": [
+            "An altimeter",
+            "Position error",
+            "Instrument calibration error",
+            "Pressure-line leakage"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 32,
+          "q": "The main purpose of an instrument static source is to provide:",
+          "options": [
+            "A pressure reference",
+            "Differential pressure",
+            "Total pressure",
+            "Ambient static pressure"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 33,
+          "q": "An ice-protection inspection of the pitot-static system should include:",
+          "options": [
+            "Condition and security of ports and heater",
+            "Pitot drain pressure",
+            "Ram pressure",
+            "Static pressure"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 34,
+          "q": "A flush static port is designed to minimise:",
+          "options": [
+            "Local airflow pressure error",
+            "Ambient static pressure",
+            "Static-source pressure error",
+            "Cabin pressure"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 35,
+          "q": "Position error in a pitot-static system arises mainly from:",
+          "options": [
+            "Local airflow effects around the aircraft",
+            "Ram pressure",
+            "Total pressure",
+            "Dynamic pressure"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 36,
+          "q": "Instrument error may be introduced by:",
+          "options": [
+            "Mechanical or calibration imperfections",
+            "Total pressure",
+            "Pressure transducer",
+            "Static pressure"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 37,
+          "q": "Which pressure instrument uses both pitot and static pressure?",
+          "options": [
+            "Airspeed indicator",
+            "Impact pressure",
+            "Static pressure",
+            "Total pressure"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 38,
+          "q": "Which pressure instrument uses static pressure only in its basic form?",
+          "options": [
+            "Altimeter",
+            "Static-source pressure error",
+            "Total pressure",
+            "Cabin pressure"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 39,
+          "q": "A conventional VSI uses static pressure and a:",
+          "options": [
+            "Calibrated leak",
+            "Dynamic pressure",
+            "Differential pressure",
+            "Pressure altitude"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 40,
+          "q": "The pressure capsule in an air data system responds to:",
+          "options": [
+            "Pressure changes",
+            "Dynamic pressure",
+            "Static pressure",
+            "Air data computer"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 41,
+          "q": "A differential pressure sensor measures:",
+          "options": [
+            "The difference between two pressures",
+            "Air data computer",
+            "Aneroid capsule",
+            "Pressure transducer"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 42,
+          "q": "An absolute pressure sensor measures pressure relative to:",
+          "options": [
+            "A sealed vacuum reference",
+            "Static pressure sensor",
+            "Absolute pressure sensor",
+            "Air data computer"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 43,
+          "q": "A pressure transducer commonly converts pressure into:",
+          "options": [
+            "An electrical signal",
+            "Air data computer",
+            "Static pressure sensor",
+            "Aneroid capsule"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 44,
+          "q": "The air data system's temperature input may be used to calculate:",
+          "options": [
+            "True airspeed and temperature-related corrections",
+            "Static air temperature",
+            "Recovery temperature",
+            "Air density"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 45,
+          "q": "A total air temperature probe measures air temperature affected by:",
+          "options": [
+            "Recovery of kinetic energy",
+            "Air density",
+            "Temperature probe output",
+            "Static air temperature"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 46,
+          "q": "A probe's anti-ice function is intended to maintain:",
+          "options": [
+            "Reliable sensing by preventing ice accretion",
+            "Mach number",
+            "Total air temperature",
+            "Temperature probe output"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 47,
+          "q": "A pitot cover left installed before flight can cause:",
+          "options": [
+            "Incorrect or absent airspeed indication",
+            "Static-source blockage",
+            "Instrument calibration error",
+            "Pressure-line leakage"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 48,
+          "q": "The best response to an unexpected disagreement among pitot-static instruments is to:",
+          "options": [
+            "Use the approved checklist and cross-check other indications",
+            "Dynamic pressure",
+            "Static pressure",
+            "Ram pressure"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 49,
+          "q": "Pressure altitude is the altitude indicated when the altimeter is set to:",
+          "options": [
+            "1013.25 hPa (29.92 inHg)",
+            "Air data computer",
+            "Static pressure",
+            "Dynamic pressure"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 50,
+          "q": "The purpose of a standby air data source or instrument is to:",
+          "options": [
+            "Provide an independent backup indication",
+            "Total pressure",
+            "Static pressure",
+            "Pressure transducer"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "chapter": "inst-altimeter",
+      "title": "2 · Altimeter",
+      "questions": [
+        {
+          "n": 1,
+          "q": "A pressure altimeter measures altitude by sensing changes in:",
+          "options": [
+            "Static pressure",
+            "Height above ground",
+            "Flight level",
+            "Indicated altitude"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 2,
+          "q": "As an aircraft climbs, ambient static pressure normally:",
+          "options": [
+            "Decreases",
+            "Increases",
+            "Remains approximately constant",
+            "Becomes independent of altitude"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 3,
+          "q": "The altimeter setting QNH makes the altimeter indicate:",
+          "options": [
+            "Altitude above mean sea level when on the ground at the reference aerodrome",
+            "Transition altitude",
+            "QFE",
+            "Pressure altitude"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 4,
+          "q": "QFE setting makes the altimeter read approximately:",
+          "options": [
+            "Aerodrome elevation datum (often zero) on the ground",
+            "Pressure altitude",
+            "Barometric subscale",
+            "Flight level"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 5,
+          "q": "With 1013.25 hPa set, the altimeter indicates:",
+          "options": [
+            "Pressure altitude",
+            "1013.25 hPa",
+            "QNH",
+            "QFE"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 6,
+          "q": "A flight level is a surface of constant pressure based on:",
+          "options": [
+            "1013.25 hPa",
+            "Barometric subscale",
+            "QFE",
+            "Flight level"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 7,
+          "q": "The standard pressure setting is:",
+          "options": [
+            "1013.25 hPa",
+            "Barometric subscale",
+            "Transition altitude",
+            "Flight level"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 8,
+          "q": "The approximate pressure change near sea level per 1,000 ft is:",
+          "options": [
+            "About 1 hPa per 27 ft (rough approximation)",
+            "Barometric setting",
+            "Pressure altitude",
+            "Static pressure"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 9,
+          "q": "If the altimeter setting is higher than the actual setting, the altimeter will generally:",
+          "options": [
+            "Over-read",
+            "Under-read",
+            "Remain unchanged",
+            "Indicate airspeed"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 10,
+          "q": "If flying from high pressure to low pressure without resetting the altimeter, true altitude is:",
+          "options": [
+            "Lower than indicated",
+            "1013.25 hPa",
+            "QFE",
+            "Barometric subscale"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 11,
+          "q": "The mnemonic 'high to low, look out below' refers to:",
+          "options": [
+            "True altitude being lower than indicated when pressure falls",
+            "QNH",
+            "Barometric setting",
+            "Static pressure"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 12,
+          "q": "A temperature lower than ISA makes true altitude, for a given indicated altitude, generally:",
+          "options": [
+            "Lower",
+            "Instrument error",
+            "Scale error",
+            "Hysteresis"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 13,
+          "q": "The altimeter's aneroid capsules are:",
+          "options": [
+            "Evacuated or partially evacuated pressure-sensitive capsules",
+            "Pressure sensor",
+            "Static line",
+            "Servo mechanism"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 14,
+          "q": "A barometric subscale is used to set:",
+          "options": [
+            "The reference pressure",
+            "Static line",
+            "Pointer mechanism",
+            "Servo mechanism"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 15,
+          "q": "The Kollsman window displays:",
+          "options": [
+            "The selected barometric setting",
+            "Servo mechanism",
+            "Pressure sensor",
+            "Static line"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 16,
+          "q": "A sensitive altimeter typically has:",
+          "options": [
+            "Multiple pointers or a counter display for altitude",
+            "Barometric setting",
+            "Static pressure",
+            "QNH"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 17,
+          "q": "The altimeter should be checked before flight against:",
+          "options": [
+            "Known aerodrome elevation and current setting",
+            "True altitude",
+            "Density altitude",
+            "Barometric setting"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 18,
+          "q": "An altimeter that reads 80 ft high on the ground at a known elevation has:",
+          "options": [
+            "A possible instrument or setting error requiring investigation",
+            "QFE",
+            "Density altitude",
+            "Barometric setting"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 19,
+          "q": "The pressure altitude is used in performance calculations because it:",
+          "options": [
+            "Provides a standardised pressure reference",
+            "Flight level",
+            "True altitude",
+            "Height above ground"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 20,
+          "q": "Density altitude is pressure altitude corrected for:",
+          "options": [
+            "Non-standard temperature",
+            "Flight level",
+            "True altitude",
+            "Indicated altitude"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 21,
+          "q": "A higher-than-standard temperature at a given pressure altitude generally produces:",
+          "options": [
+            "Higher density altitude",
+            "Position error",
+            "Instrument error",
+            "Static-source error"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 22,
+          "q": "The altimeter setting should be changed when:",
+          "options": [
+            "Required by the applicable procedures and transition rules",
+            "Barometric subscale",
+            "Flight level",
+            "QFE"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 23,
+          "q": "On a standard altimeter, one pointer revolution commonly represents:",
+          "options": [
+            "1,000 ft",
+            "Servo mechanism",
+            "Pointer mechanism",
+            "Aneroid capsule"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 24,
+          "q": "A three-pointer altimeter's longest pointer commonly indicates:",
+          "options": [
+            "Hundreds of feet",
+            "Pressure sensor",
+            "Pointer mechanism",
+            "Static line"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 25,
+          "q": "A rapid change in static pressure is transmitted to the altimeter through:",
+          "options": [
+            "The static line",
+            "Static pressure",
+            "Pressure altitude",
+            "QNH"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 26,
+          "q": "A blocked static source causes the altimeter to:",
+          "options": [
+            "Remain near the altitude at which blockage occurred",
+            "Continue responding normally to altitude changes",
+            "Indicate airspeed",
+            "Indicate vertical speed only"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 27,
+          "q": "The altimeter setting QNH is normally expressed in:",
+          "options": [
+            "Hectopascals or inches of mercury",
+            "Barometric subscale",
+            "Transition altitude",
+            "Pressure altitude"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 28,
+          "q": "The difference between indicated altitude and true altitude can be caused by:",
+          "options": [
+            "Pressure and temperature departures from standard",
+            "Height above ground",
+            "Density altitude",
+            "Aerodrome elevation"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 29,
+          "q": "The term 'height' generally means vertical distance above:",
+          "options": [
+            "A specified datum, often ground or aerodrome level",
+            "Indicated altitude",
+            "Density altitude",
+            "Pressure altitude"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 30,
+          "q": "The term 'altitude' in aviation commonly refers to vertical distance above:",
+          "options": [
+            "Mean sea level",
+            "Pressure altitude",
+            "Height above ground",
+            "Flight level"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 31,
+          "q": "A radio altimeter measures height by using:",
+          "options": [
+            "Radio waves reflected from the surface below",
+            "Radio altitude",
+            "Terrain clearance",
+            "Decision height"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 32,
+          "q": "A radio altimeter is particularly useful for:",
+          "options": [
+            "Height above terrain at low altitude",
+            "Barometric altitude",
+            "Radar return time",
+            "Radio altitude"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 33,
+          "q": "A radio altimeter normally indicates:",
+          "options": [
+            "Height above the surface directly below",
+            "Barometric altitude",
+            "Terrain clearance",
+            "Height above terrain"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 34,
+          "q": "A barometric altimeter may be subject to hysteresis due to:",
+          "options": [
+            "Mechanical properties of the capsules and linkage",
+            "Pressure-setting error",
+            "Instrument error",
+            "Position error"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 35,
+          "q": "A sensitive altimeter's setting mechanism changes:",
+          "options": [
+            "The reference pressure applied to the instrument",
+            "Pressure altitude",
+            "Transition altitude",
+            "Barometric subscale"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 36,
+          "q": "If QNH is set correctly, an aircraft parked at an aerodrome should indicate approximately:",
+          "options": [
+            "The aerodrome elevation",
+            "Transition altitude",
+            "1013.25 hPa",
+            "Flight level"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 37,
+          "q": "An altimeter error caused by a leak in the static line may be:",
+          "options": [
+            "Unpredictable and dependent on leak conditions",
+            "Temperature error",
+            "Hysteresis",
+            "Position error"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 38,
+          "q": "When descending from cold air into warmer air, true altitude relative to indicated altitude generally:",
+          "options": [
+            "Increases",
+            "Pressure-setting error",
+            "Scale error",
+            "Hysteresis"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 39,
+          "q": "When descending from warm air into colder air, true altitude relative to indicated altitude generally:",
+          "options": [
+            "Decreases",
+            "Static-source error",
+            "Pressure-setting error",
+            "Scale error"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 40,
+          "q": "The transition altitude is the altitude at or below which vertical position is normally expressed as:",
+          "options": [
+            "Altitudes using local altimeter setting",
+            "1013.25 hPa",
+            "Transition altitude",
+            "QFE"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 41,
+          "q": "The transition level is the lowest usable flight level above the:",
+          "options": [
+            "Transition altitude",
+            "Flight level",
+            "Barometric subscale",
+            "QNH"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 42,
+          "q": "A barometric setting error of 1 hPa corresponds approximately to:",
+          "options": [
+            "27 ft near sea level",
+            "Flight level",
+            "Pressure altitude",
+            "QFE"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 43,
+          "q": "If QNH decreases and the pilot does not reset the altimeter, the indicated altitude will:",
+          "options": [
+            "Be lower than it would be with the correct setting",
+            "Transition altitude",
+            "QNH",
+            "1013.25 hPa"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 44,
+          "q": "The altimeter's instrument error is checked during:",
+          "options": [
+            "Calibration or maintenance checks",
+            "Temperature error",
+            "Instrument error",
+            "Hysteresis"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 45,
+          "q": "The altimeter's position error is associated with:",
+          "options": [
+            "Pressure at the static source differing from free-stream static pressure",
+            "Position error",
+            "Temperature error",
+            "Scale error"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 46,
+          "q": "A servo-driven altimeter receives its pressure information from:",
+          "options": [
+            "Pressure sensors or an air data system",
+            "Static line",
+            "Servo mechanism",
+            "Barometric subscale"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 47,
+          "q": "A digital altitude display may present altitude in:",
+          "options": [
+            "Numerals on an electronic display",
+            "Aerodrome elevation",
+            "Flight level",
+            "Density altitude"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 48,
+          "q": "A warning flag on an altimeter display generally indicates:",
+          "options": [
+            "A fault or invalid data condition as defined by the system",
+            "True altitude",
+            "Pressure altitude",
+            "Static pressure"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 49,
+          "q": "A pressure altimeter's indication is based on the relationship between atmospheric pressure and:",
+          "options": [
+            "Altitude in the standard atmosphere",
+            "Barometric setting",
+            "True altitude",
+            "Density altitude"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 50,
+          "q": "If the altimeter subscale is accidentally set too low, the indicated altitude will generally be:",
+          "options": [
+            "Lower than the indication with the correct setting",
+            "Pressure sensor",
+            "Static line",
+            "Servo mechanism"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "chapter": "inst-asi",
+      "title": "3 · Airspeed indicator",
+      "questions": [
+        {
+          "n": 1,
+          "q": "An ASI operates by comparing:",
+          "options": [
+            "Pitot (total) pressure with static pressure",
+            "Static pressure with cabin pressure",
+            "Pitot pressure with cabin pressure",
+            "Two static pressure sources"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 2,
+          "q": "The pressure difference used by an ASI is:",
+          "options": [
+            "Dynamic pressure",
+            "Pitot pressure",
+            "Static pressure",
+            "Pressure differential"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 3,
+          "q": "The ASI normally indicates:",
+          "options": [
+            "Indicated airspeed",
+            "Dynamic pressure",
+            "True airspeed",
+            "Pitot pressure"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 4,
+          "q": "The ASI diaphragm is connected to:",
+          "options": [
+            "Pitot pressure",
+            "Dynamic pressure",
+            "Static pressure",
+            "Static port"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 5,
+          "q": "The ASI case is connected to:",
+          "options": [
+            "Static pressure",
+            "Groundspeed",
+            "True airspeed",
+            "Pitot pressure"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 6,
+          "q": "At constant IAS, true airspeed generally increases as:",
+          "options": [
+            "Altitude increases in the usual subsonic regime",
+            "Calibrated airspeed",
+            "Equivalent airspeed",
+            "Mach number"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 7,
+          "q": "Calibrated airspeed is indicated airspeed corrected for:",
+          "options": [
+            "Instrument and position errors",
+            "Dynamic pressure",
+            "Groundspeed",
+            "Mach number"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 8,
+          "q": "Equivalent airspeed is calibrated airspeed corrected for:",
+          "options": [
+            "Compressibility effects",
+            "Mach number",
+            "Calibrated airspeed",
+            "Groundspeed"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 9,
+          "q": "True airspeed is equivalent airspeed corrected for:",
+          "options": [
+            "Air density",
+            "Dynamic pressure",
+            "True airspeed",
+            "Groundspeed"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 10,
+          "q": "Groundspeed is true airspeed corrected for:",
+          "options": [
+            "Wind component along the flight path",
+            "Mach number",
+            "Indicated airspeed",
+            "Calibrated airspeed"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 11,
+          "q": "The white arc on many ASIs indicates the:",
+          "options": [
+            "Flap operating range",
+            "Green arc",
+            "Yellow arc",
+            "VFE"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 12,
+          "q": "The green arc on many ASIs indicates the:",
+          "options": [
+            "Normal operating range",
+            "White arc",
+            "Yellow arc",
+            "Red radial line"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 13,
+          "q": "The yellow arc generally indicates:",
+          "options": [
+            "Caution range, subject to smooth air and specified limitations",
+            "Yellow arc",
+            "VNO",
+            "VNE"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 14,
+          "q": "The red radial line commonly marks:",
+          "options": [
+            "Never-exceed speed (VNE)",
+            "VNO",
+            "VSO",
+            "VNE"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 15,
+          "q": "The lower end of the green arc commonly represents:",
+          "options": [
+            "VS1",
+            "VNE",
+            "Green arc",
+            "Yellow arc"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 16,
+          "q": "The upper end of the green arc commonly represents:",
+          "options": [
+            "VNO",
+            "White arc",
+            "VFE",
+            "Red radial line"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 17,
+          "q": "The lower end of the white arc commonly represents:",
+          "options": [
+            "VS0",
+            "VNE",
+            "VFE",
+            "Yellow arc"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 18,
+          "q": "The upper end of the white arc commonly represents:",
+          "options": [
+            "VFE",
+            "Red radial line",
+            "VNE",
+            "Yellow arc"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 19,
+          "q": "An ASI with a blocked pitot and clear static drain will generally:",
+          "options": [
+            "Fall towards zero",
+            "Position error",
+            "Pressure leakage",
+            "Static blockage"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 20,
+          "q": "An ASI with a blocked pitot inlet and blocked drain may:",
+          "options": [
+            "Respond to static pressure changes like an altimeter",
+            "Static blockage",
+            "Instrument error",
+            "Compressibility error"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 21,
+          "q": "If the static port is blocked while pitot pressure remains available, the ASI will:",
+          "options": [
+            "Over-read in a climb and under-read in a descent, relative to actual speed",
+            "Position error",
+            "Compressibility error",
+            "Pressure leakage"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 22,
+          "q": "A low-speed ASI error can be significant because:",
+          "options": [
+            "Small pressure differences are being measured",
+            "Pressure leakage",
+            "Instrument error",
+            "Pitot blockage"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 23,
+          "q": "The ASI scale is generally non-linear because:",
+          "options": [
+            "Dynamic pressure varies with the square of speed",
+            "Mach number",
+            "Indicated airspeed",
+            "True airspeed"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 24,
+          "q": "At the same density, an increase in dynamic pressure indicates:",
+          "options": [
+            "An increase in airspeed",
+            "Static port",
+            "Pitot drain",
+            "Pitot pressure"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 25,
+          "q": "If dynamic pressure becomes four times as large at constant density, speed becomes:",
+          "options": [
+            "Twice as large",
+            "Pitot drain",
+            "Static pressure",
+            "Static port"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 26,
+          "q": "The ASI is calibrated to indicate speed under:",
+          "options": [
+            "Specified standard calibration conditions",
+            "True airspeed",
+            "Mach number",
+            "Groundspeed"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 27,
+          "q": "Mach number is the ratio of:",
+          "options": [
+            "True airspeed to local speed of sound",
+            "Groundspeed",
+            "Mach number",
+            "Dynamic pressure"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 28,
+          "q": "A Machmeter typically receives:",
+          "options": [
+            "Pitot-static pressure and temperature/air data",
+            "Dynamic pressure",
+            "True airspeed",
+            "Groundspeed"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 29,
+          "q": "At a given Mach number, true airspeed depends on:",
+          "options": [
+            "Local speed of sound",
+            "Mach number",
+            "Equivalent airspeed",
+            "Groundspeed"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 30,
+          "q": "The speed of sound in air is primarily affected by:",
+          "options": [
+            "Temperature",
+            "Equivalent airspeed",
+            "Indicated airspeed",
+            "Dynamic pressure"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 31,
+          "q": "A sudden ASI fluctuation may be caused by:",
+          "options": [
+            "Turbulence or pitot-static disturbance",
+            "Position error",
+            "Static blockage",
+            "Compressibility error"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 32,
+          "q": "The ASI should be cross-checked with:",
+          "options": [
+            "Pitch, power, attitude and other available indications",
+            "Groundspeed",
+            "Mach number",
+            "Pitot pressure"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 33,
+          "q": "A pitot heater failure in icing conditions can lead to:",
+          "options": [
+            "Pitot blockage and unreliable ASI",
+            "Pitot blockage",
+            "Position error",
+            "Instrument error"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 34,
+          "q": "The ASI's pressure capsule expands when:",
+          "options": [
+            "Pitot pressure exceeds case static pressure",
+            "Static port",
+            "Pressure differential",
+            "Pitot pressure"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 35,
+          "q": "A differential pressure gauge is the basic principle behind the:",
+          "options": [
+            "ASI",
+            "Total pressure",
+            "Pitot drain",
+            "Static port"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 36,
+          "q": "The term VSO refers to:",
+          "options": [
+            "Stalling speed or minimum steady flight speed in landing configuration",
+            "VSO",
+            "VMO",
+            "VS1"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 37,
+          "q": "The term VNE refers to:",
+          "options": [
+            "Never-exceed speed",
+            "VS1",
+            "VMO",
+            "VFE"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 38,
+          "q": "The term VNO refers to:",
+          "options": [
+            "Maximum structural cruising speed",
+            "VFE",
+            "Best glide speed",
+            "VNO"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 39,
+          "q": "The term VFE refers to:",
+          "options": [
+            "Maximum flap-extended speed",
+            "Best glide speed",
+            "VFE",
+            "VSO"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 40,
+          "q": "An ASI marked in knots is displaying:",
+          "options": [
+            "Airspeed in nautical miles per hour",
+            "Mach number",
+            "Pitot pressure",
+            "True airspeed"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 41,
+          "q": "Airspeed limitations must be observed using:",
+          "options": [
+            "The speed reference specified in the aircraft documentation",
+            "Dynamic pressure",
+            "Equivalent airspeed",
+            "Groundspeed"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 42,
+          "q": "Airspeed error may be due to:",
+          "options": [
+            "Instrument, position and compressibility effects",
+            "Position error",
+            "Instrument error",
+            "Pitot blockage"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 43,
+          "q": "At high altitude, compressibility effects become more important because:",
+          "options": [
+            "Mach number may become significant",
+            "Pressure leakage",
+            "Pitot blockage",
+            "Position error"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 44,
+          "q": "An ASI needle that sticks may be detected by:",
+          "options": [
+            "Unreasonable lack of response to changing flight conditions",
+            "Groundspeed",
+            "Indicated airspeed",
+            "Static pressure"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 45,
+          "q": "A digital airspeed tape is an example of:",
+          "options": [
+            "Electronic presentation of air data",
+            "Mach number",
+            "Equivalent airspeed",
+            "Groundspeed"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 46,
+          "q": "The purpose of speed bugs or markers is to:",
+          "options": [
+            "Highlight selected or limiting speeds",
+            "Dynamic pressure",
+            "Calibrated airspeed",
+            "Mach number"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 47,
+          "q": "A red/black barber-pole display on some aircraft represents:",
+          "options": [
+            "A limiting speed that may vary with conditions",
+            "Dynamic pressure",
+            "Groundspeed",
+            "Static pressure"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 48,
+          "q": "If an aircraft flies into a headwind, its groundspeed compared with TAS is generally:",
+          "options": [
+            "Lower",
+            "Dynamic pressure",
+            "Mach number",
+            "Groundspeed"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 49,
+          "q": "If an aircraft flies with a tailwind, its groundspeed compared with TAS is generally:",
+          "options": [
+            "Higher",
+            "Dynamic pressure",
+            "Indicated airspeed",
+            "Mach number"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 50,
+          "q": "When an ASI is used at a density lower than standard, the indicated speed for a given true airspeed is generally:",
+          "options": [
+            "Lower",
+            "Calibrated airspeed",
+            "Dynamic pressure",
+            "Indicated airspeed"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "chapter": "inst-vsi",
+      "title": "4 · Vertical speed indicator",
+      "questions": [
+        {
+          "n": 1,
+          "q": "A conventional VSI indicates:",
+          "options": [
+            "Rate of climb or descent",
+            "Static pressure",
+            "Airspeed",
+            "Altitude above mean sea level"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 2,
+          "q": "A VSI operates using:",
+          "options": [
+            "Static pressure and a calibrated leak",
+            "Pitot pressure and a diaphragm",
+            "Magnetic induction and a rate sensor",
+            "Fuel pressure and a calibrated orifice"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 3,
+          "q": "During a climb, static pressure normally:",
+          "options": [
+            "Decreases",
+            "Increases",
+            "Remains constant",
+            "Becomes equal to pitot pressure"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 4,
+          "q": "The VSI diaphragm is generally connected to:",
+          "options": [
+            "Static pressure directly",
+            "Pressure differential",
+            "Pitot pressure",
+            "Static line"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 5,
+          "q": "The VSI case receives static pressure through:",
+          "options": [
+            "A calibrated restriction",
+            "Pressure differential",
+            "Calibrated leak",
+            "Static line"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 6,
+          "q": "The calibrated leak causes a pressure difference that is proportional to:",
+          "options": [
+            "Rate of change of static pressure",
+            "Calibrated restriction",
+            "Pressure equalisation",
+            "Static pressure delay"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 7,
+          "q": "A conventional VSI has an inherent:",
+          "options": [
+            "Time lag",
+            "Calibrated leak",
+            "Rate of climb",
+            "Static pressure"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 8,
+          "q": "The lag of a conventional VSI is commonly around:",
+          "options": [
+            "Several seconds",
+            "Transient response",
+            "Static pressure delay",
+            "Damping"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 9,
+          "q": "An instantaneous VSI (IVSI) reduces lag by using:",
+          "options": [
+            "Accelerometer-assisted mechanism",
+            "Pointer oscillation",
+            "Instrument lag",
+            "Pressure equalisation"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 10,
+          "q": "A VSI reading zero indicates:",
+          "options": [
+            "No indicated vertical speed at that moment",
+            "Vertical speed",
+            "Instrument lag",
+            "Rate of descent"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 11,
+          "q": "A VSI may momentarily indicate a climb during:",
+          "options": [
+            "A rapid pitch-up or acceleration transient",
+            "Rate of descent",
+            "Vertical trend",
+            "Rate of climb"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 12,
+          "q": "A blocked static source will cause a conventional VSI to:",
+          "options": [
+            "Indicate zero or become unreliable",
+            "Incorrect calibration",
+            "Leaking static line",
+            "Blocked static port"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 13,
+          "q": "A VSI is most useful for:",
+          "options": [
+            "Monitoring the trend and rate of vertical movement",
+            "Pressure differential",
+            "Instrument lag",
+            "Rate of climb"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 14,
+          "q": "A VSI calibrated in feet per minute indicates:",
+          "options": [
+            "Vertical speed",
+            "Rate of descent",
+            "Zero vertical rate",
+            "Rate of climb"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 15,
+          "q": "A descent is normally shown by:",
+          "options": [
+            "A needle deflection in the descent direction or negative value",
+            "Transient vertical rate",
+            "Zero vertical rate",
+            "Altitude change per minute"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 16,
+          "q": "The VSI mechanism responds to changes in:",
+          "options": [
+            "Static pressure",
+            "Rate of descent",
+            "Calibrated leak",
+            "Rate of climb"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 17,
+          "q": "If the aircraft climbs at a steady rate, after the initial lag the VSI should:",
+          "options": [
+            "Indicate a relatively steady climb rate",
+            "Damping",
+            "Calibrated restriction",
+            "Transient response"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 18,
+          "q": "A VSI may be used with the altimeter to:",
+          "options": [
+            "Cross-check vertical trend and altitude change",
+            "Instrument lag",
+            "Rate of climb",
+            "Pressure differential"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 19,
+          "q": "If the altimeter shows increasing altitude but VSI shows descent, the pilot should:",
+          "options": [
+            "Treat the disagreement as a possible instrument/system problem and cross-check",
+            "Rate of climb",
+            "Vertical speed",
+            "Transient vertical rate"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 20,
+          "q": "A leak in the VSI case or line can cause:",
+          "options": [
+            "Erroneous rate indications",
+            "Incorrect calibration",
+            "Blocked static port",
+            "Pointer friction"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 21,
+          "q": "The calibrated leak in a VSI is also called:",
+          "options": [
+            "Restrictor or metering leak",
+            "Instrument lag",
+            "Pressure equalisation",
+            "Calibrated restriction"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 22,
+          "q": "A mechanical VSI is sometimes called a:",
+          "options": [
+            "Rate-of-climb indicator",
+            "Rate of climb",
+            "Rate of descent",
+            "Calibrated leak"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 23,
+          "q": "A VSI's scale may be graduated in:",
+          "options": [
+            "Feet per minute or metres per second",
+            "Instrument lag",
+            "Vertical speed",
+            "Pressure differential"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 24,
+          "q": "A rapid aircraft pitch change may cause a temporary VSI indication due to:",
+          "options": [
+            "Pressure transients and instrument lag",
+            "Static pressure",
+            "Calibrated leak",
+            "Pressure differential"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 25,
+          "q": "A zero VSI indication during a turn necessarily means:",
+          "options": [
+            "The aircraft has no indicated vertical rate",
+            "Rate of climb",
+            "Instrument lag",
+            "Static pressure"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 26,
+          "q": "A VSI does not directly measure:",
+          "options": [
+            "Altitude",
+            "Rate of descent",
+            "Calibrated leak",
+            "Pressure differential"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 27,
+          "q": "A VSI may be checked on the ground for:",
+          "options": [
+            "Zero indication and condition",
+            "Instrument lag",
+            "Rate of climb",
+            "Rate of descent"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 28,
+          "q": "The VSI is connected to the:",
+          "options": [
+            "Static pressure system",
+            "Vertical speed",
+            "Instrument lag",
+            "Static pressure"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 29,
+          "q": "In a climb, pressure inside the VSI case initially remains:",
+          "options": [
+            "Higher than the falling diaphragm pressure",
+            "Vertical speed",
+            "Zero vertical rate",
+            "Transient vertical rate"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 30,
+          "q": "In a descent, pressure inside the VSI case initially remains:",
+          "options": [
+            "Lower than the rising diaphragm pressure",
+            "Vertical trend",
+            "Vertical speed",
+            "Zero vertical rate"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 31,
+          "q": "A climb indication is produced by the pressure differential acting on:",
+          "options": [
+            "The diaphragm and linkage",
+            "Rate of descent",
+            "Rate of climb",
+            "Transient vertical rate"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 32,
+          "q": "An electronic VSI may derive vertical speed from:",
+          "options": [
+            "Barometric altitude data over time",
+            "Altitude change per minute",
+            "Rate of climb",
+            "Zero vertical rate"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 33,
+          "q": "An air data computer can provide vertical speed by processing:",
+          "options": [
+            "Static pressure changes over time",
+            "Transient vertical rate",
+            "Vertical trend",
+            "Rate of descent"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 34,
+          "q": "A trend vector on a vertical speed display indicates:",
+          "options": [
+            "Projected or recent vertical movement according to system design",
+            "Zero vertical rate",
+            "Rate of descent",
+            "Vertical trend"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 35,
+          "q": "A VSI should not be used alone to determine:",
+          "options": [
+            "Terrain clearance",
+            "Static pressure",
+            "Rate of descent",
+            "Rate of climb"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 36,
+          "q": "During a constant-rate climb, the altimeter should:",
+          "options": [
+            "Show increasing altitude",
+            "Rate of descent",
+            "Vertical trend",
+            "Transient vertical rate"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 37,
+          "q": "During a constant-rate descent, the altimeter should:",
+          "options": [
+            "Show decreasing altitude",
+            "Altitude change per minute",
+            "Vertical speed",
+            "Zero vertical rate"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 38,
+          "q": "A VSI's indication may be affected by:",
+          "options": [
+            "Static-system errors",
+            "Static pressure",
+            "Calibrated leak",
+            "Rate of climb"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 39,
+          "q": "A VSI with a blocked static port may fail to show:",
+          "options": [
+            "Actual climb or descent rate",
+            "Pointer friction",
+            "Restricted calibrated leak",
+            "Blocked static port"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 40,
+          "q": "A digital vertical speed readout is commonly displayed in:",
+          "options": [
+            "Hundreds or thousands of feet per minute",
+            "Transient vertical rate",
+            "Rate of descent",
+            "Zero vertical rate"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 41,
+          "q": "The main difference between a VSI and an altimeter is that the VSI indicates:",
+          "options": [
+            "Rate of altitude change rather than altitude itself",
+            "Vertical speed",
+            "Rate of climb",
+            "Pressure differential"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 42,
+          "q": "A conventional VSI's calibrated leak is designed to:",
+          "options": [
+            "Delay equalisation between case and diaphragm",
+            "Damping",
+            "Calibrated restriction",
+            "Transient response"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 43,
+          "q": "A VSI may briefly show a false rate after:",
+          "options": [
+            "A sudden change in aircraft attitude",
+            "Zero vertical rate",
+            "Altitude change per minute",
+            "Rate of descent"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 44,
+          "q": "A pilot should interpret a VSI indication together with:",
+          "options": [
+            "Altimeter, attitude and flight path information",
+            "Instrument lag",
+            "Rate of descent",
+            "Vertical speed"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 45,
+          "q": "The VSI's response to a vertical gust is likely to be:",
+          "options": [
+            "Transient",
+            "Calibrated leak",
+            "Rate of descent",
+            "Rate of climb"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 46,
+          "q": "A VSI is usually less suitable than an altimeter for determining:",
+          "options": [
+            "Exact current altitude",
+            "Static pressure",
+            "Rate of descent",
+            "Pressure differential"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 47,
+          "q": "If the VSI indicates +500 ft/min, the aircraft is indicating a:",
+          "options": [
+            "Climb at 500 feet per minute",
+            "Static pressure",
+            "Vertical speed",
+            "Rate of descent"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 48,
+          "q": "If a VSI is graduated in metres per second, 5 m/s is approximately:",
+          "options": [
+            "984 ft/min",
+            "Rate of climb",
+            "Vertical trend",
+            "Rate of descent"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 49,
+          "q": "A VSI's rate indication is derived from the time difference between:",
+          "options": [
+            "Static pressure reaching the diaphragm and case",
+            "The difference between pitot and total pressure",
+            "The difference between cabin and fuel pressure",
+            "The change in magnetic field with time"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 50,
+          "q": "The VSI is usually damped to reduce:",
+          "options": [
+            "Pointer oscillation and transient movement",
+            "Static pressure delay",
+            "Instrument lag",
+            "Calibrated restriction"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "chapter": "inst-gyro",
+      "title": "5 · Gyroscope",
+      "questions": [
+        {
+          "n": 1,
+          "q": "A gyroscope consists essentially of a rapidly rotating:",
+          "options": [
+            "Rotor",
+            "Aneroid capsule",
+            "Magnetic compass card",
+            "Thermocouple junction"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 2,
+          "q": "The two fundamental gyroscopic properties are:",
+          "options": [
+            "Rigidity in space and precession",
+            "Gyroscopic precession",
+            "Rotor angular velocity",
+            "Gimbal freedom"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 3,
+          "q": "Rigidity in space means a spinning gyro tends to:",
+          "options": [
+            "Maintain its axis direction",
+            "Align with magnetic north",
+            "Follow every aircraft turn",
+            "Stop rotating when the aircraft is level"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 4,
+          "q": "Gyroscopic precession is the tendency for an applied force to produce a response:",
+          "options": [
+            "Approximately 90 degrees later in the direction of rotation",
+            "Angular momentum",
+            "Gyroscopic precession",
+            "Rigidity in space"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 5,
+          "q": "The rate of precession is proportional to:",
+          "options": [
+            "Applied torque and inversely to angular momentum",
+            "Applied torque",
+            "Gyroscopic precession",
+            "Gimbal freedom"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 6,
+          "q": "A directional gyro primarily provides:",
+          "options": [
+            "A stable heading reference",
+            "Heading indicator",
+            "Rate gyro",
+            "Gyrocompass"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 7,
+          "q": "A conventional directional gyro requires periodic correction because of:",
+          "options": [
+            "Drift",
+            "Directional gyro",
+            "Attitude indicator",
+            "Turn-and-slip indicator"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 8,
+          "q": "A heading indicator is normally aligned with the:",
+          "options": [
+            "Magnetic compass",
+            "Gyrocompass",
+            "Turn coordinator",
+            "Rate gyro"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 9,
+          "q": "A gyro rotor may be driven by:",
+          "options": [
+            "Electricity or vacuum/pressure air, depending on design",
+            "Caging mechanism",
+            "Erection system",
+            "Rotor"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 10,
+          "q": "A vacuum-driven gyro system commonly uses:",
+          "options": [
+            "A suction source and air jets",
+            "Gimbal freedom",
+            "Applied torque",
+            "Gyroscopic precession"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 11,
+          "q": "Low vacuum pressure may cause:",
+          "options": [
+            "Unreliable gyro indications",
+            "Rigidity in space",
+            "Angular momentum",
+            "Gimbal freedom"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 12,
+          "q": "The attitude indicator displays:",
+          "options": [
+            "Aircraft pitch and bank relative to an artificial horizon",
+            "Heading indicator",
+            "Directional gyro",
+            "Gyrocompass"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 13,
+          "q": "The attitude indicator's gyro axis is designed to provide:",
+          "options": [
+            "A reference that remains stable relative to space",
+            "Directional gyro",
+            "Attitude indicator",
+            "Heading indicator"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 14,
+          "q": "A toppled gyro is one that:",
+          "options": [
+            "Has exceeded its gimbal limits or lost its intended alignment",
+            "Bearing friction",
+            "Precession",
+            "Drift"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 15,
+          "q": "A turn coordinator senses:",
+          "options": [
+            "Rate of turn and roll-related motion",
+            "Turn coordination",
+            "Skid",
+            "Rate of turn"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 16,
+          "q": "The turn-and-slip indicator includes a:",
+          "options": [
+            "Turn needle and inclinometer",
+            "Angle of bank",
+            "Skid",
+            "Rate of turn"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 17,
+          "q": "The inclinometer ball indicates:",
+          "options": [
+            "Coordination of the turn",
+            "Turn coordination",
+            "Skid",
+            "Rate of turn"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 18,
+          "q": "In a coordinated turn, the ball should remain:",
+          "options": [
+            "Centred",
+            "Slip",
+            "Rate of turn",
+            "Angular rate"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 19,
+          "q": "If the ball is displaced to the inside of a turn, the aircraft is:",
+          "options": [
+            "Skidding",
+            "Rate of turn",
+            "Angle of bank",
+            "Turn coordination"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 20,
+          "q": "If the ball is displaced to the outside of a turn, the aircraft is:",
+          "options": [
+            "Slipping",
+            "Rate of turn",
+            "Turn coordination",
+            "Angle of bank"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 21,
+          "q": "A rate gyro is used to sense:",
+          "options": [
+            "Angular rate",
+            "Gyrocompass",
+            "Directional gyro",
+            "Attitude indicator"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 22,
+          "q": "A free gyro is intended to:",
+          "options": [
+            "Maintain a fixed direction in space",
+            "Applied torque",
+            "Angular momentum",
+            "Moment of inertia"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 23,
+          "q": "A gyro's rigidity increases with:",
+          "options": [
+            "Greater angular momentum",
+            "Gyroscopic precession",
+            "Moment of inertia",
+            "Angular momentum"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 24,
+          "q": "Angular momentum depends on:",
+          "options": [
+            "Moment of inertia and angular velocity",
+            "Rotor angular velocity",
+            "Moment of inertia",
+            "Gyroscopic precession"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 25,
+          "q": "A gyro rotor spinning faster generally has:",
+          "options": [
+            "Greater angular momentum",
+            "Gimbal ring",
+            "Erection system",
+            "Rotor"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 26,
+          "q": "Gimbal rings allow a gyro to:",
+          "options": [
+            "Move about one or more axes while maintaining rotor freedom",
+            "Bearing",
+            "Gimbal ring",
+            "Rotor"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 27,
+          "q": "A two-degree-of-freedom gyro can:",
+          "options": [
+            "Maintain a reference in two axes",
+            "Gyroscopic precession",
+            "Applied torque",
+            "Rigidity in space"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 28,
+          "q": "The attitude indicator is commonly a:",
+          "options": [
+            "Two-degree-of-freedom gyro instrument",
+            "Rate gyro",
+            "Directional gyro",
+            "Heading indicator"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 29,
+          "q": "A turn coordinator is often electrically powered because:",
+          "options": [
+            "It uses an electrically driven gyro",
+            "Turn coordination",
+            "Rate of turn",
+            "Standard-rate turn"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 30,
+          "q": "The miniature aircraft on an attitude indicator represents:",
+          "options": [
+            "The aircraft",
+            "Gyrocompass",
+            "Rate gyro",
+            "Turn coordinator"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 31,
+          "q": "The horizon bar on an attitude indicator represents:",
+          "options": [
+            "The natural horizon reference",
+            "Heading indicator",
+            "Rate gyro",
+            "Directional gyro"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 32,
+          "q": "A gyro instrument should be allowed to reach operating speed before:",
+          "options": [
+            "Relying on its indications",
+            "Rigidity in space",
+            "Gimbal freedom",
+            "Rotor angular velocity"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 33,
+          "q": "A gyro instrument failure may be indicated by:",
+          "options": [
+            "A warning flag or abnormal indication",
+            "Earth-rate error",
+            "Gimbal limit",
+            "Gyro topple"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 34,
+          "q": "A caging mechanism, where fitted, is used to:",
+          "options": [
+            "Bring a gyro to a known reference or protect it",
+            "Pendulous vane",
+            "Rotor",
+            "Erection system"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 35,
+          "q": "Excessive manoeuvring can cause a gyro to:",
+          "options": [
+            "Precess or topple beyond its limits",
+            "Gyroscopic precession",
+            "Rigidity in space",
+            "Applied torque"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 36,
+          "q": "Earth rotation contributes to gyro drift because:",
+          "options": [
+            "The gyro reference is inertial while Earth rotates",
+            "Gyro topple",
+            "Precession",
+            "Bearing friction"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 37,
+          "q": "Transport wander is associated with:",
+          "options": [
+            "Movement of the aircraft over the rotating Earth",
+            "Drift",
+            "Bearing friction",
+            "Gimbal limit"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 38,
+          "q": "A magnetic compass differs from a directional gyro because it:",
+          "options": [
+            "Aligns with Earth's magnetic field",
+            "Turn coordinator",
+            "Directional gyro",
+            "Gyrocompass"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 39,
+          "q": "A gyro heading indicator should be checked against:",
+          "options": [
+            "Magnetic compass at appropriate intervals",
+            "Rate gyro",
+            "Attitude indicator",
+            "Gyrocompass"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 40,
+          "q": "A turn coordinator's miniature aircraft may indicate:",
+          "options": [
+            "Direction and rate of turn",
+            "Angle of bank",
+            "Standard-rate turn",
+            "Slip"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 41,
+          "q": "A standard-rate turn is approximately:",
+          "options": [
+            "3 degrees per second",
+            "Standard-rate turn",
+            "Skid",
+            "Angle of bank"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 42,
+          "q": "A 180-degree standard-rate turn takes approximately:",
+          "options": [
+            "1 minute",
+            "Slip",
+            "Standard-rate turn",
+            "Rate of turn"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 43,
+          "q": "A 360-degree standard-rate turn takes approximately:",
+          "options": [
+            "2 minutes",
+            "Rate of turn",
+            "Skid",
+            "Angular rate"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 44,
+          "q": "A gyro's bearing support reduces:",
+          "options": [
+            "Friction and unwanted disturbance",
+            "Rotor",
+            "Bearing",
+            "Gyro housing"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 45,
+          "q": "A gyro instrument's erection system is intended to:",
+          "options": [
+            "Maintain or restore the desired reference alignment",
+            "Gyroscopic precession",
+            "Moment of inertia",
+            "Angular momentum"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 46,
+          "q": "A pendulous vane erection system uses:",
+          "options": [
+            "Gravity-sensitive vanes and airflow",
+            "Pendulous vane",
+            "Caging mechanism",
+            "Gimbal ring"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 47,
+          "q": "A gyro's precession can be caused by:",
+          "options": [
+            "Friction or applied torque",
+            "Rigidity in space",
+            "Moment of inertia",
+            "Angular momentum"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 48,
+          "q": "A remote gyro system may send data to:",
+          "options": [
+            "Electronic flight displays",
+            "Angular momentum",
+            "Moment of inertia",
+            "Rotor angular velocity"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 49,
+          "q": "The main advantage of a solid-state attitude sensor over a mechanical gyro is:",
+          "options": [
+            "No spinning rotor or gimbals are required",
+            "Angular momentum",
+            "Gyroscopic precession",
+            "Rotor angular velocity"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 50,
+          "q": "A gyro rotor's angular momentum increases when:",
+          "options": [
+            "Its rotational speed increases, with other factors unchanged",
+            "Bearing",
+            "Gimbal ring",
+            "Pendulous vane"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "chapter": "inst-ins",
+      "title": "6 · Inertial navigation",
+      "questions": [
+        {
+          "n": 1,
+          "q": "An inertial navigation system (INS) determines position by measuring:",
+          "options": [
+            "Acceleration and angular motion",
+            "Gravity compensation",
+            "Acceleration integration",
+            "Coordinate transformation"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 2,
+          "q": "The primary inertial sensors are:",
+          "options": [
+            "Accelerometers and gyroscopes",
+            "Rate gyro",
+            "Ring laser gyro",
+            "Fibre-optic gyro"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 3,
+          "q": "An accelerometer measures:",
+          "options": [
+            "Specific force/acceleration along its sensitive axis",
+            "Angular rate about its sensitive axis",
+            "Magnetic heading",
+            "Static atmospheric pressure"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 4,
+          "q": "A gyroscope in an INS measures:",
+          "options": [
+            "Angular rate or orientation change",
+            "Linear acceleration along its sensitive axis",
+            "Static pressure",
+            "Fuel flow rate"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 5,
+          "q": "An INS requires an initial:",
+          "options": [
+            "Alignment and position/velocity reference",
+            "Navigation computer",
+            "Flight management system",
+            "Platform system"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 6,
+          "q": "During alignment, the system establishes:",
+          "options": [
+            "A reference to local vertical and Earth orientation",
+            "Coarse alignment",
+            "Initial position",
+            "Platform levelling"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 7,
+          "q": "A strapdown INS has sensors:",
+          "options": [
+            "Fixed to the aircraft structure",
+            "Magnetometer",
+            "MEMS inertial sensor",
+            "Accelerometer"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 8,
+          "q": "A platform INS uses:",
+          "options": [
+            "A stabilised inertial platform",
+            "Navigation computer",
+            "Flight management system",
+            "Strapdown system"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 9,
+          "q": "Inertial navigation is self-contained because it:",
+          "options": [
+            "Does not require external navigation signals during normal dead reckoning",
+            "Velocity solution",
+            "Gyroscopes",
+            "Sensor bias"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 10,
+          "q": "A major limitation of pure INS navigation is:",
+          "options": [
+            "Accumulation of drift errors over time",
+            "IRS",
+            "GNSS-aided inertial system",
+            "INS"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 11,
+          "q": "Position error in an INS generally grows due to:",
+          "options": [
+            "Sensor errors and integration",
+            "Alignment error",
+            "Integration error",
+            "Position drift"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 12,
+          "q": "Accelerometer bias can cause:",
+          "options": [
+            "Velocity and position errors to accumulate",
+            "Random noise",
+            "Sensor bias",
+            "Alignment error"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 13,
+          "q": "Gyro bias primarily affects:",
+          "options": [
+            "Attitude and heading estimates",
+            "Sensor bias",
+            "Scale-factor error",
+            "Random noise"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 14,
+          "q": "The INS computes velocity by integrating:",
+          "options": [
+            "Acceleration",
+            "Coriolis correction",
+            "Coordinate transformation",
+            "Position update"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 15,
+          "q": "The INS computes position by integrating:",
+          "options": [
+            "Velocity",
+            "Coordinate transformation",
+            "Velocity integration",
+            "Gravity compensation"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 16,
+          "q": "A navigation computer transforms measured acceleration into:",
+          "options": [
+            "Earth-referenced velocity and position estimates",
+            "GNSS-aided inertial system",
+            "IRS",
+            "INS"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 17,
+          "q": "The local-level frame is commonly referenced to:",
+          "options": [
+            "Local vertical and horizontal directions",
+            "Local vertical reference",
+            "Initial velocity",
+            "Fine alignment"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 18,
+          "q": "The Earth rate is the angular rate of:",
+          "options": [
+            "Earth's rotation",
+            "Inertial alignment",
+            "Velocity solution",
+            "Accelerometers"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 19,
+          "q": "The Coriolis effect is relevant to inertial navigation because:",
+          "options": [
+            "Motion in a rotating Earth frame requires correction",
+            "Gravity compensation",
+            "Position update",
+            "Acceleration integration"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 20,
+          "q": "A ring laser gyro senses rotation using:",
+          "options": [
+            "Interference between counter-propagating laser beams",
+            "Magnetometer",
+            "Fibre-optic gyro",
+            "Inertial reference unit"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 21,
+          "q": "A fibre-optic gyro uses:",
+          "options": [
+            "Light travelling in optical fibre",
+            "Magnetometer",
+            "Fibre-optic gyro",
+            "Inertial reference unit"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 22,
+          "q": "A MEMS inertial sensor is based on:",
+          "options": [
+            "Micro-electromechanical structures",
+            "Ring laser gyro",
+            "Magnetometer",
+            "Accelerometer"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 23,
+          "q": "An INS may be initialised with position from:",
+          "options": [
+            "A known location or another navigation source",
+            "Fine alignment",
+            "Platform levelling",
+            "Initial position"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 24,
+          "q": "A hybrid IRS/GNSS system uses GNSS to:",
+          "options": [
+            "Help bound or correct inertial position errors",
+            "Platform system",
+            "Strapdown system",
+            "GNSS-aided inertial system"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 25,
+          "q": "An inertial reference system (IRS) commonly supplies:",
+          "options": [
+            "Attitude, heading, velocity and position data",
+            "Fine alignment",
+            "Coarse alignment",
+            "Platform levelling"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 26,
+          "q": "The difference between INS and IRS is often:",
+          "options": [
+            "INS emphasises navigation solution; IRS provides inertial reference data, terminology varies by system",
+            "Navigation computer",
+            "Platform system",
+            "IRS"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 27,
+          "q": "A position update from DME/DME or GNSS can:",
+          "options": [
+            "Reduce accumulated inertial position error",
+            "Velocity integration",
+            "Coordinate transformation",
+            "Coriolis correction"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 28,
+          "q": "A misalignment during initialisation can lead to:",
+          "options": [
+            "Persistent navigation errors",
+            "Gyro drift",
+            "Random noise",
+            "Sensor bias"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 29,
+          "q": "An INS alignment should normally be performed:",
+          "options": [
+            "As specified by the aircraft procedure while stationary",
+            "Local vertical reference",
+            "Earth-rate reference",
+            "Platform levelling"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 30,
+          "q": "The Schuler tuning principle helps an inertial navigation system:",
+          "options": [
+            "Maintain bounded horizontal navigation errors in the Earth-gravity system",
+            "Strapdown system",
+            "INS",
+            "Flight management system"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 31,
+          "q": "The Schuler period is approximately:",
+          "options": [
+            "84.4 minutes",
+            "Inertial alignment",
+            "Navigation drift",
+            "Sensor bias"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 32,
+          "q": "A navigation solution may be expressed in:",
+          "options": [
+            "Latitude, longitude and altitude",
+            "Navigation drift",
+            "Accelerometers",
+            "Inertial alignment"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 33,
+          "q": "An INS heading reference is derived from:",
+          "options": [
+            "Inertial sensing and Earth-rate/initial alignment computations",
+            "Coarse alignment",
+            "Earth-rate reference",
+            "Platform levelling"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 34,
+          "q": "A pure INS does not directly sense:",
+          "options": [
+            "Groundspeed from an external radio signal",
+            "IRS",
+            "GNSS-aided inertial system",
+            "Navigation computer"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 35,
+          "q": "A major advantage of INS is:",
+          "options": [
+            "Continuous navigation data independent of external radio coverage",
+            "Strapdown system",
+            "Flight management system",
+            "IRS"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 36,
+          "q": "A major disadvantage of INS is:",
+          "options": [
+            "Error accumulation with time",
+            "GNSS-aided inertial system",
+            "Platform system",
+            "INS"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 37,
+          "q": "An inertial system's data may be used by:",
+          "options": [
+            "Flight management system and flight displays",
+            "INS",
+            "Navigation computer",
+            "Flight management system"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 38,
+          "q": "A flight management system can compare inertial position with:",
+          "options": [
+            "GNSS and radio navigation position",
+            "Earth-rotation correction",
+            "Velocity integration",
+            "Acceleration integration"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 39,
+          "q": "A navigation database does not replace:",
+          "options": [
+            "The inertial sensors and navigation computation",
+            "Navigation drift",
+            "Sensor bias",
+            "Gyroscopes"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 40,
+          "q": "A high-quality INS sensor needs low:",
+          "options": [
+            "Bias, scale-factor error and noise",
+            "Rate gyro",
+            "Inertial reference unit",
+            "Ring laser gyro"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 41,
+          "q": "Scale-factor error means:",
+          "options": [
+            "Sensor output gain differs from its ideal value",
+            "Scale-factor error",
+            "Position drift",
+            "Random noise"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 42,
+          "q": "Random noise in inertial sensors can cause:",
+          "options": [
+            "Uncertainty in computed motion",
+            "Gyro drift",
+            "Scale-factor error",
+            "Random noise"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 43,
+          "q": "An inertial system can provide attitude during:",
+          "options": [
+            "Temporary loss of external navigation signals",
+            "Flight management system",
+            "Platform system",
+            "IRS"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 44,
+          "q": "A failed inertial reference unit may be detected by:",
+          "options": [
+            "Disagree flags or comparison with other sources",
+            "Initial position",
+            "Local vertical reference",
+            "Fine alignment"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 45,
+          "q": "The purpose of an inertial reference unit redundancy is to:",
+          "options": [
+            "Improve availability and permit cross-checking",
+            "Fine alignment",
+            "Platform levelling",
+            "Earth-rate reference"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 46,
+          "q": "A position computed by INS is commonly called:",
+          "options": [
+            "Inertial position",
+            "Earth-rotation correction",
+            "Position update",
+            "Coordinate transformation"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 47,
+          "q": "The aircraft's acceleration must be resolved into navigation axes using:",
+          "options": [
+            "Attitude/orientation information",
+            "Velocity solution",
+            "Accelerometers",
+            "Sensor bias"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 48,
+          "q": "A GNSS-aided inertial system combines:",
+          "options": [
+            "Complementary strengths of inertial sensors and satellite positioning",
+            "Flight management system",
+            "Navigation computer",
+            "IRS"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 49,
+          "q": "The navigation computer must compensate for gravity when processing:",
+          "options": [
+            "Accelerometer measurements",
+            "Coordinate transformation",
+            "Coriolis correction",
+            "Position update"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 50,
+          "q": "A coarse alignment may be followed by a fine alignment to:",
+          "options": [
+            "Improve the initial inertial reference solution",
+            "Initial velocity",
+            "Fine alignment",
+            "Platform levelling"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "chapter": "inst-alt-alert",
+      "title": "7 · Altitude alert systems",
+      "questions": [
+        {
+          "n": 1,
+          "q": "The primary purpose of an altitude alerting system is to:",
+          "options": [
+            "Warn the crew of approaching or deviating from a selected altitude",
+            "Measure the aircraft's vertical speed",
+            "Control engine thrust automatically",
+            "Provide the aircraft's magnetic heading"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 2,
+          "q": "An altitude alert system normally receives altitude information from:",
+          "options": [
+            "An air data/altitude source",
+            "Selected-altitude warning",
+            "Visual annunciation",
+            "Aural alert"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 3,
+          "q": "The selected altitude is commonly entered by:",
+          "options": [
+            "A selector or flight control panel",
+            "Flight management system",
+            "Autopilot panel",
+            "Mode control panel"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 4,
+          "q": "An approaching-altitude alert is intended to:",
+          "options": [
+            "Give advance warning before reaching the selected altitude",
+            "Aural alert",
+            "Altitude-deviation alert",
+            "Altitude capture"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 5,
+          "q": "A deviation alert is generated when:",
+          "options": [
+            "The aircraft departs from the selected altitude by a defined threshold",
+            "Approaching-altitude alert",
+            "Altitude-deviation alert",
+            "Altitude capture"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 6,
+          "q": "Altitude alert thresholds are:",
+          "options": [
+            "Defined by the aircraft system design and operating procedures",
+            "Selected-altitude warning",
+            "Altitude capture",
+            "Aural alert"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 7,
+          "q": "A typical altitude alert may be:",
+          "options": [
+            "A visual and/or aural warning",
+            "Visual annunciation",
+            "Approaching-altitude alert",
+            "Aural alert"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 8,
+          "q": "The altitude alert system is not a substitute for:",
+          "options": [
+            "Active monitoring of altitude by the flight crew",
+            "Approaching-altitude alert",
+            "Aural alert",
+            "Visual annunciation"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 9,
+          "q": "A selected altitude is often displayed on:",
+          "options": [
+            "The flight control unit or altitude selector window",
+            "Mode control panel",
+            "Flight management system",
+            "Altitude preselect"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 10,
+          "q": "An altitude alert system may be integrated with:",
+          "options": [
+            "Autopilot and flight director systems",
+            "Altitude hold",
+            "Aural alert",
+            "Altitude-deviation alert"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 11,
+          "q": "An altitude capture mode aims to:",
+          "options": [
+            "Guide the aircraft to the selected altitude",
+            "Deviation threshold",
+            "Altitude capture threshold",
+            "Transition altitude"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 12,
+          "q": "Altitude hold mode is intended to:",
+          "options": [
+            "Maintain the current or selected altitude",
+            "Selected altitude",
+            "Transition altitude",
+            "Deviation threshold"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 13,
+          "q": "The alerting system may use barometric altitude rather than:",
+          "options": [
+            "Radio altitude for normal en-route altitude capture",
+            "Aural alert",
+            "Altitude capture",
+            "Altitude-deviation alert"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 14,
+          "q": "A radio altimeter alert is particularly associated with:",
+          "options": [
+            "Height above terrain and low-altitude operations",
+            "Selected-altitude warning",
+            "Altitude hold",
+            "Altitude capture"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 15,
+          "q": "A decision-height alert may be based on:",
+          "options": [
+            "Radio altitude or barometric altitude as specified",
+            "Aural alert",
+            "Visual annunciation",
+            "Approaching-altitude alert"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 16,
+          "q": "An altitude alert can be inhibited or modified by:",
+          "options": [
+            "System logic and phase-of-flight configuration",
+            "Aural alert",
+            "Altitude hold",
+            "Visual annunciation"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 17,
+          "q": "A nuisance altitude alert should be handled by:",
+          "options": [
+            "Following the approved procedure and verifying the altitude source",
+            "Aural alert",
+            "Approaching-altitude alert",
+            "Altitude-deviation alert"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 18,
+          "q": "A barometric setting change can affect:",
+          "options": [
+            "The altitude value used by the alert system",
+            "Radio altitude",
+            "Aural warning",
+            "Visual warning"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 19,
+          "q": "If the altitude source is invalid, the alert system may:",
+          "options": [
+            "Display a fault flag or inhibit alerts",
+            "Altitude hold",
+            "Altitude-deviation alert",
+            "Approaching-altitude alert"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 20,
+          "q": "A crew should verify the selected altitude against:",
+          "options": [
+            "The clearance and applicable procedures",
+            "Mode control panel",
+            "Selected-altitude window",
+            "Altitude preselect"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 21,
+          "q": "A wrong selected altitude can result in:",
+          "options": [
+            "An alert at the wrong target altitude",
+            "Flight control unit",
+            "Altitude preselect",
+            "Autopilot panel"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 22,
+          "q": "Altitude alerting helps reduce the risk of:",
+          "options": [
+            "Altitude deviations and level busts",
+            "Altitude hold",
+            "Selected-altitude warning",
+            "Altitude capture"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 23,
+          "q": "A level bust is:",
+          "options": [
+            "An unintended deviation from an assigned flight level or altitude",
+            "Selected altitude",
+            "Barometric altitude",
+            "Radio altitude"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 24,
+          "q": "The altitude alert system should be cross-checked with:",
+          "options": [
+            "The primary altimeter and clearance",
+            "Selected-altitude warning",
+            "Aural alert",
+            "Altitude capture"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 25,
+          "q": "A preselected altitude is not necessarily:",
+          "options": [
+            "An ATC clearance",
+            "Altitude selector",
+            "Flight control unit",
+            "Mode control panel"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 26,
+          "q": "An altitude alert tone may sound when:",
+          "options": [
+            "Approaching a selected altitude",
+            "Altitude capture",
+            "Altitude-deviation alert",
+            "Altitude hold"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 27,
+          "q": "A system's alert band may depend on:",
+          "options": [
+            "Aircraft type and certified system logic",
+            "Aural alert",
+            "Approaching-altitude alert",
+            "Altitude hold"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 28,
+          "q": "An altitude selector typically accepts:",
+          "options": [
+            "A target altitude in feet or metres, as designed",
+            "Altitude selector",
+            "Autopilot panel",
+            "Flight management system"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 29,
+          "q": "Altitude preselect is useful during:",
+          "options": [
+            "Climb and descent planning",
+            "Mode control panel",
+            "Altitude preselect",
+            "Autopilot panel"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 30,
+          "q": "A crew should not rely solely on altitude capture because:",
+          "options": [
+            "Automation can fail or be incorrectly set",
+            "Alert inhibit logic",
+            "Deviation threshold",
+            "Altitude capture threshold"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 31,
+          "q": "A selected altitude alert may be based on:",
+          "options": [
+            "Pressure altitude corrected by the selected barometric setting",
+            "Altitude-deviation alert",
+            "Altitude capture",
+            "Visual annunciation"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 32,
+          "q": "If an aircraft levels off at the wrong altitude, the crew should first:",
+          "options": [
+            "Recognise the deviation and take corrective action per procedure",
+            "Radio altitude",
+            "Altitude capture",
+            "Selected altitude"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 33,
+          "q": "An altitude alert warning is normally:",
+          "options": [
+            "Advisory/cautionary rather than a guarantee of separation",
+            "Visual annunciation",
+            "Altitude hold",
+            "Aural alert"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 34,
+          "q": "Aural alert messages may be accompanied by:",
+          "options": [
+            "Visual annunciations",
+            "Approaching-altitude alert",
+            "Altitude hold",
+            "Aural alert"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 35,
+          "q": "A barometric altitude alert can be affected by:",
+          "options": [
+            "Incorrect altimeter setting or source error",
+            "Altitude-deviation alert",
+            "Altitude capture",
+            "Aural alert"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 36,
+          "q": "An altitude alert system's selected value should be changed when:",
+          "options": [
+            "The clearance or intended altitude changes",
+            "Aural alert",
+            "Approaching-altitude alert",
+            "Selected-altitude warning"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 37,
+          "q": "The system's altitude deviation alert is designed to detect:",
+          "options": [
+            "Uncommanded departure from the selected altitude",
+            "Altitude capture",
+            "Aural alert",
+            "Altitude hold"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 38,
+          "q": "A flight crew should confirm the altitude selector is set correctly:",
+          "options": [
+            "After every relevant clearance change",
+            "Selected-altitude window",
+            "Flight control unit",
+            "Mode control panel"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 39,
+          "q": "A mismatch between altitude selector and clearance can be prevented by:",
+          "options": [
+            "Standard callouts and cross-checks",
+            "Altitude preselect",
+            "Altitude selector",
+            "Flight control unit"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 40,
+          "q": "An altitude alert system may be part of an:",
+          "options": [
+            "Electronic flight instrument/flight guidance system",
+            "Altitude capture",
+            "Aural alert",
+            "Selected-altitude warning"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 41,
+          "q": "The system's warning volume or presentation should be:",
+          "options": [
+            "Set and managed according to operator procedures",
+            "Altitude hold",
+            "Selected-altitude warning",
+            "Approaching-altitude alert"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 42,
+          "q": "A low-altitude alert based on radio height warns of:",
+          "options": [
+            "Proximity to the surface",
+            "Visual annunciation",
+            "Altitude-deviation alert",
+            "Aural alert"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 43,
+          "q": "Barometric altitude and radio altitude differ because:",
+          "options": [
+            "One references pressure datum; the other measures height above terrain below",
+            "Flight guidance computer",
+            "Radio altimeter",
+            "Altitude data bus"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 44,
+          "q": "An altitude alert may be unavailable if:",
+          "options": [
+            "Required altitude data is invalid or the system has failed",
+            "Altitude-deviation alert",
+            "Altitude capture",
+            "Altitude hold"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 45,
+          "q": "A crew alerting system prioritises warnings according to:",
+          "options": [
+            "Defined urgency and system logic",
+            "Altitude hold",
+            "Visual annunciation",
+            "Altitude capture"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 46,
+          "q": "A caution differs from a warning in that:",
+          "options": [
+            "A warning generally indicates a more immediate or serious condition",
+            "Altitude hold",
+            "Selected-altitude warning",
+            "Altitude-deviation alert"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 47,
+          "q": "An altitude alert should prompt the crew to:",
+          "options": [
+            "Check actual altitude, selected altitude and clearance",
+            "Selected-altitude warning",
+            "Visual annunciation",
+            "Aural alert"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 48,
+          "q": "An alert system can reduce workload but may create:",
+          "options": [
+            "Automation complacency if over-relied upon",
+            "Aural alert",
+            "Altitude capture",
+            "Selected-altitude warning"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 49,
+          "q": "The correct response to an altitude alert is governed by:",
+          "options": [
+            "Aircraft operating procedures and current clearance",
+            "Selected-altitude warning",
+            "Visual annunciation",
+            "Approaching-altitude alert"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 50,
+          "q": "An altitude alert may provide a distinct alert when the aircraft:",
+          "options": [
+            "Deviates from the selected altitude after capture",
+            "Altitude capture",
+            "Altitude hold",
+            "Selected-altitude warning"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "chapter": "inst-powerplant",
+      "title": "8 · Powerplant and system instruments",
+      "questions": [
+        {
+          "n": 1,
+          "q": "An engine tachometer indicates:",
+          "options": [
+            "Engine or propeller rotational speed",
+            "Oil temperature",
+            "Fuel quantity",
+            "Cabin altitude"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 2,
+          "q": "A manifold pressure gauge measures:",
+          "options": [
+            "Absolute pressure in the intake manifold",
+            "Oil pressure in the lubrication system",
+            "Fuel pressure at the engine inlet",
+            "Exhaust gas temperature"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 3,
+          "q": "A manifold pressure gauge is commonly used on:",
+          "options": [
+            "Piston engines",
+            "Hydraulic pressure",
+            "Cabin differential pressure",
+            "Oil pressure"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 4,
+          "q": "An engine oil pressure gauge indicates:",
+          "options": [
+            "Pressure in the lubrication system",
+            "Fuel pressure",
+            "Oil pressure",
+            "Cabin differential pressure"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 5,
+          "q": "Low oil pressure may indicate:",
+          "options": [
+            "Lubrication system malfunction or insufficient oil supply",
+            "Hydraulic pressure",
+            "Cabin differential pressure",
+            "Manifold pressure"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 6,
+          "q": "An oil temperature gauge indicates:",
+          "options": [
+            "Temperature of engine oil at the sensing location",
+            "Cylinder head temperature",
+            "Thermocouple output",
+            "Fuel temperature"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 7,
+          "q": "A cylinder head temperature (CHT) gauge monitors:",
+          "options": [
+            "Temperature of a cylinder head",
+            "Inter-turbine temperature",
+            "Fuel temperature",
+            "Exhaust gas temperature"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 8,
+          "q": "An exhaust gas temperature (EGT) gauge measures:",
+          "options": [
+            "Exhaust gas temperature at the probe location",
+            "Exhaust gas temperature",
+            "Cylinder head temperature",
+            "Inter-turbine temperature"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 9,
+          "q": "EGT is useful for monitoring:",
+          "options": [
+            "Mixture setting and engine operation on applicable piston engines",
+            "Cylinder head temperature",
+            "Inter-turbine temperature",
+            "Fuel temperature"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 10,
+          "q": "A fuel flow indicator measures:",
+          "options": [
+            "Rate of fuel consumption",
+            "Tank sender output",
+            "Fuel filter bypass",
+            "Fuel flow"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 11,
+          "q": "A fuel quantity indicator commonly uses:",
+          "options": [
+            "Tank senders and an electrical display or gauge",
+            "Fuel flow",
+            "Fuel-used indication",
+            "Fuel quantity"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 12,
+          "q": "A fuel pressure gauge monitors:",
+          "options": [
+            "Pressure supplied to the engine fuel system",
+            "Fuel quantity",
+            "Fuel-used indication",
+            "Fuel filter bypass"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 13,
+          "q": "A torque meter is commonly associated with:",
+          "options": [
+            "Turboprop or turboshaft engine output monitoring",
+            "Propeller RPM",
+            "Engine RPM",
+            "Rotor speed"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 14,
+          "q": "Torque is a measure of:",
+          "options": [
+            "Turning moment",
+            "Torque",
+            "Rotor speed",
+            "N1"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 15,
+          "q": "N1 on a turbine engine commonly refers to:",
+          "options": [
+            "Low-pressure compressor/fan spool speed",
+            "Rotor speed",
+            "Engine pressure ratio",
+            "N2"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 16,
+          "q": "N2 commonly refers to:",
+          "options": [
+            "High-pressure spool speed",
+            "Rotor speed",
+            "Propeller RPM",
+            "N2"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 17,
+          "q": "EGT or ITT limits are important because they:",
+          "options": [
+            "Protect engine components from excessive temperature",
+            "Cabin temperature",
+            "Oil temperature",
+            "Fuel temperature"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 18,
+          "q": "A turbine engine's exhaust gas temperature is measured using:",
+          "options": [
+            "Thermocouples",
+            "Fuel temperature",
+            "Inter-turbine temperature",
+            "Exhaust gas temperature"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 19,
+          "q": "A thermocouple produces a voltage related to:",
+          "options": [
+            "Temperature difference between junctions",
+            "Thermocouple output",
+            "Oil temperature",
+            "Fuel temperature"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 20,
+          "q": "A resistance temperature detector (RTD) works by measuring:",
+          "options": [
+            "Change in electrical resistance with temperature",
+            "Oil temperature",
+            "Cylinder head temperature",
+            "Cabin temperature"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 21,
+          "q": "A vibration monitor is used to detect:",
+          "options": [
+            "Abnormal engine or rotating-component vibration",
+            "Chip detector",
+            "Resistance temperature detector",
+            "Vibration sensor"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 22,
+          "q": "A chip detector warning may indicate:",
+          "options": [
+            "Metal particles in the oil system",
+            "Capacitance probe",
+            "Float sender",
+            "Chip detector"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 23,
+          "q": "A low fuel pressure warning may indicate:",
+          "options": [
+            "Insufficient fuel supply pressure to the engine",
+            "Fuel-used indication",
+            "Fuel quantity",
+            "Capacitance measurement"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 24,
+          "q": "A fuel filter bypass indication suggests:",
+          "options": [
+            "The filter may be restricted and fuel is bypassing it",
+            "Fuel-used indication",
+            "Fuel filter bypass",
+            "Tank sender output"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 25,
+          "q": "A hydraulic pressure gauge monitors:",
+          "options": [
+            "Pressure in the hydraulic system",
+            "Fuel pressure",
+            "Hydraulic pressure",
+            "Intake pressure"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 26,
+          "q": "A hydraulic quantity indicator shows:",
+          "options": [
+            "Fluid quantity in the reservoir",
+            "Tank sender output",
+            "Fuel filter bypass",
+            "Capacitance measurement"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 27,
+          "q": "A cabin differential pressure gauge indicates:",
+          "options": [
+            "Difference between cabin and ambient pressure",
+            "Intake pressure",
+            "Manifold pressure",
+            "Hydraulic pressure"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 28,
+          "q": "A cabin altitude indicator shows:",
+          "options": [
+            "Equivalent pressure altitude inside the cabin",
+            "Oil pressure",
+            "Manifold pressure",
+            "Fuel pressure"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 29,
+          "q": "A cabin rate-of-climb indicator monitors:",
+          "options": [
+            "Rate of change of cabin altitude",
+            "Hydraulic pressure",
+            "Manifold pressure",
+            "Fuel pressure"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 30,
+          "q": "A pressurisation system warning may be triggered by:",
+          "options": [
+            "Excessive cabin altitude or differential pressure condition",
+            "Fuel pressure",
+            "Exhaust gas temperature",
+            "Engine RPM"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 31,
+          "q": "A voltmeter indicates:",
+          "options": [
+            "Electrical potential difference",
+            "Bus voltage",
+            "Alternator current",
+            "Electrical current"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 32,
+          "q": "An ammeter indicates:",
+          "options": [
+            "Electrical current",
+            "Ammeter reading",
+            "Alternator current",
+            "Circuit breaker status"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 33,
+          "q": "A loadmeter commonly indicates:",
+          "options": [
+            "Generator/alternator load",
+            "Bus voltage",
+            "Voltmeter reading",
+            "Ammeter reading"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 34,
+          "q": "A bus voltage indication helps monitor:",
+          "options": [
+            "Electrical power system condition",
+            "Alternator current",
+            "Generator load",
+            "Bus voltage"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 35,
+          "q": "A circuit breaker is designed to:",
+          "options": [
+            "Protect an electrical circuit from excessive current",
+            "Bus voltage",
+            "Circuit breaker status",
+            "Voltmeter reading"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 36,
+          "q": "A warning light should be interpreted using:",
+          "options": [
+            "The aircraft checklist and system description",
+            "Engine RPM",
+            "Oil temperature",
+            "Exhaust gas temperature"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 37,
+          "q": "A red warning generally indicates:",
+          "options": [
+            "A condition requiring immediate attention under system procedures",
+            "Fuel pressure",
+            "Torque",
+            "Oil temperature"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 38,
+          "q": "An amber caution generally indicates:",
+          "options": [
+            "A condition needing attention, usually less urgent than a warning",
+            "Torque",
+            "Oil pressure",
+            "Oil temperature"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 39,
+          "q": "A turbine engine oil pressure indication outside limits requires:",
+          "options": [
+            "Action in accordance with the aircraft flight manual/checklist",
+            "Fuel pressure",
+            "Oil pressure",
+            "Hydraulic pressure"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 40,
+          "q": "A propeller RPM gauge measures:",
+          "options": [
+            "Propeller rotational speed",
+            "Rotor speed",
+            "Torque",
+            "Engine RPM"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 41,
+          "q": "A fuel-used indication is derived by:",
+          "options": [
+            "Integrating measured fuel flow or system data",
+            "Capacitance measurement",
+            "Fuel-used indication",
+            "Fuel filter bypass"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 42,
+          "q": "A total fuel quantity indication may be affected by:",
+          "options": [
+            "Aircraft attitude and tank geometry",
+            "Fuel pressure",
+            "Capacitance measurement",
+            "Tank sender output"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 43,
+          "q": "A magnetic float-type fuel sender changes output according to:",
+          "options": [
+            "Fuel level and float position",
+            "Fuel-used indication",
+            "Fuel quantity",
+            "Fuel pressure"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 44,
+          "q": "A capacitance fuel quantity system measures changes in:",
+          "options": [
+            "Electrical capacitance as fuel level changes",
+            "Fuel pressure",
+            "Fuel quantity",
+            "Fuel filter bypass"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 45,
+          "q": "An engine pressure ratio (EPR) is a ratio of:",
+          "options": [
+            "Turbine engine exhaust pressure to inlet pressure, as defined by the system",
+            "Oil pressure",
+            "Engine pressure ratio",
+            "Cabin differential pressure"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 46,
+          "q": "A turbine engine's fuel flow is often displayed in:",
+          "options": [
+            "Mass or volume per unit time",
+            "Fuel pressure",
+            "Tank sender output",
+            "Capacitance measurement"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 47,
+          "q": "An engine monitoring display can show:",
+          "options": [
+            "Multiple parameters such as RPM, temperature, pressure and fuel flow",
+            "Oil temperature",
+            "Torque",
+            "Fuel flow"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 48,
+          "q": "A system synoptic display presents:",
+          "options": [
+            "A schematic status of a system and its components",
+            "Torque",
+            "Fuel flow",
+            "Fuel pressure"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 49,
+          "q": "A sensor failure may cause an engine indication to:",
+          "options": [
+            "Show a flag, blank, or implausible value depending on design",
+            "Capacitance probe",
+            "Float sender",
+            "Vibration sensor"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 50,
+          "q": "A pilot should respond to an abnormal engine indication by:",
+          "options": [
+            "Cross-checking and following the approved checklist",
+            "Oil temperature",
+            "Fuel flow",
+            "Torque"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "chapter": "inst-displays",
+      "title": "9 · Electronic displays",
+      "questions": [
+        {
+          "n": 1,
+          "q": "A primary flight display (PFD) commonly presents:",
+          "options": [
+            "Attitude, airspeed, altitude, heading and flight director data",
+            "Fuel quantity and oil temperature only",
+            "Cabin entertainment and passenger information",
+            "Engine vibration and hydraulic pressure only"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 2,
+          "q": "A navigation display (ND) commonly presents:",
+          "options": [
+            "Route, navigation data, weather/radar and traffic as equipped",
+            "Engine RPM and oil pressure",
+            "Cabin pressure and temperature",
+            "Landing gear hydraulic pressure"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 3,
+          "q": "A glass cockpit uses:",
+          "options": [
+            "Electronic displays instead of many traditional analogue instruments",
+            "Flight mode annunciator",
+            "Navigation display",
+            "Primary flight display"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 4,
+          "q": "An LCD creates images by controlling:",
+          "options": [
+            "Light transmission through liquid crystals",
+            "A rotating electron beam",
+            "A spinning mechanical rotor",
+            "A pressure-sensitive diaphragm"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 5,
+          "q": "An LED display uses:",
+          "options": [
+            "Light-emitting diodes",
+            "Liquid crystals to control light transmission",
+            "An electron beam striking a phosphor screen",
+            "A mechanical pointer and scale"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 6,
+          "q": "A CRT display forms images using:",
+          "options": [
+            "An electron beam striking a phosphor screen",
+            "Raster scan",
+            "Pixel matrix",
+            "LCD"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 7,
+          "q": "A raster display forms an image using:",
+          "options": [
+            "A grid of pixels",
+            "LCD",
+            "Pixel matrix",
+            "CRT"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 8,
+          "q": "A pixel is:",
+          "options": [
+            "The smallest addressable picture element",
+            "Pixel matrix",
+            "Display processor",
+            "Backlight"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 9,
+          "q": "Display resolution refers to:",
+          "options": [
+            "Number of pixels or detail available",
+            "Display processor",
+            "CRT",
+            "Raster scan"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 10,
+          "q": "Refresh rate describes:",
+          "options": [
+            "How often the displayed image is updated",
+            "Display processor",
+            "Backlight",
+            "LED"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 11,
+          "q": "A display's brightness control is used to:",
+          "options": [
+            "Adjust screen luminance for viewing conditions",
+            "Display processor",
+            "LED",
+            "Raster scan"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 12,
+          "q": "A reversionary mode provides:",
+          "options": [
+            "A backup display configuration when a primary display fails",
+            "Brightness control",
+            "Reversionary mode",
+            "Declutter mode"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 13,
+          "q": "A display failure may be indicated by:",
+          "options": [
+            "Blank screen, flags or invalid-data messages",
+            "Waypoint data",
+            "Groundspeed",
+            "Track"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 14,
+          "q": "A data bus carries:",
+          "options": [
+            "Digital information between system components",
+            "Digital data bus",
+            "Built-in test",
+            "Display processor"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 15,
+          "q": "ARINC 429 is commonly used as:",
+          "options": [
+            "An avionics data bus standard",
+            "Digital data bus",
+            "Built-in test",
+            "Display processor"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 16,
+          "q": "A data concentrator may:",
+          "options": [
+            "Collect and format data from multiple sensors for display",
+            "Data concentrator",
+            "Display processor",
+            "ARINC 429 data bus"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 17,
+          "q": "An electronic flight instrument system (EFIS) includes:",
+          "options": [
+            "Electronic displays and associated processing",
+            "Navigation display",
+            "Standby display",
+            "Multifunction display"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 18,
+          "q": "A symbol generator or display processor:",
+          "options": [
+            "Creates display symbology from system data",
+            "Built-in test",
+            "Display processor",
+            "ARINC 429 data bus"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 19,
+          "q": "A flight director provides:",
+          "options": [
+            "Command guidance cues for the pilot to follow",
+            "Flight mode annunciation",
+            "Flight director commands",
+            "Vertical speed"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 20,
+          "q": "A flight director command bar indicates:",
+          "options": [
+            "Required pitch/roll guidance to follow",
+            "Vertical speed",
+            "Airspeed",
+            "Heading"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 21,
+          "q": "A flight mode annunciator (FMA) displays:",
+          "options": [
+            "Active, armed and sometimes engagement modes of flight guidance systems",
+            "Standby display",
+            "Display control panel",
+            "Declutter mode"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 22,
+          "q": "The FMA is important because it:",
+          "options": [
+            "Shows what the automation is doing",
+            "Primary flight display",
+            "Standby display",
+            "Data bus"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 23,
+          "q": "A terrain awareness display may use:",
+          "options": [
+            "Terrain database and aircraft position/altitude data",
+            "Standby display",
+            "Flight mode annunciator",
+            "Primary flight display"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 24,
+          "q": "A traffic display presents:",
+          "options": [
+            "Traffic information from compatible surveillance systems",
+            "Weather radar returns",
+            "Groundspeed",
+            "Route map"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 25,
+          "q": "A weather radar display presents:",
+          "options": [
+            "Returns from precipitation and related weather targets",
+            "Navigation bearing",
+            "Groundspeed",
+            "Waypoint data"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 26,
+          "q": "A synthetic vision system depicts:",
+          "options": [
+            "A computer-generated view of terrain and obstacles",
+            "Navigation display",
+            "Primary flight display",
+            "Data bus"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 27,
+          "q": "A head-up display (HUD) projects information:",
+          "options": [
+            "Into the pilot's forward field of view",
+            "Flight mode annunciator",
+            "Primary flight display",
+            "Multifunction display"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 28,
+          "q": "A head-down display is viewed:",
+          "options": [
+            "On an instrument panel display below the normal forward sightline",
+            "Flight mode annunciator",
+            "Navigation display",
+            "Primary flight display"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 29,
+          "q": "Colour coding on flight displays is used to:",
+          "options": [
+            "Differentiate information and alert levels according to conventions",
+            "Primary flight display",
+            "Multifunction display",
+            "Standby display"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 30,
+          "q": "A magenta line on many navigation displays commonly represents:",
+          "options": [
+            "The active or programmed route",
+            "Route map",
+            "Waypoint data",
+            "Groundspeed"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 31,
+          "q": "A trend vector on an airspeed or altitude tape shows:",
+          "options": [
+            "Projected movement based on recent data",
+            "Weather radar returns",
+            "Waypoint data",
+            "Traffic symbols"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 32,
+          "q": "A digital tape display represents values using:",
+          "options": [
+            "A moving scale and numerical readout",
+            "Airspeed tape",
+            "Warning flag",
+            "Flight director cue"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 33,
+          "q": "A standby instrument is provided to:",
+          "options": [
+            "Maintain essential information if primary displays fail",
+            "Weather radar returns",
+            "Groundspeed",
+            "Traffic symbols"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 34,
+          "q": "An independent standby attitude indicator may use:",
+          "options": [
+            "Separate sensors or power source",
+            "Route map",
+            "Groundspeed",
+            "Weather radar returns"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 35,
+          "q": "A display control panel allows the crew to:",
+          "options": [
+            "Select ranges, modes or formats as designed",
+            "Reversionary mode",
+            "Flight mode annunciator",
+            "Declutter mode"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 36,
+          "q": "A declutter function is used to:",
+          "options": [
+            "Reduce displayed information to improve readability",
+            "Reversionary mode",
+            "Standby display",
+            "Brightness control"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 37,
+          "q": "A map range selector changes:",
+          "options": [
+            "The geographic scale shown on the navigation display",
+            "Groundspeed",
+            "Track",
+            "Route map"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 38,
+          "q": "A display can show invalid data using:",
+          "options": [
+            "A flag, crosshatch, blanking or message depending on design",
+            "Display processor",
+            "Multifunction display",
+            "Standby display"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 39,
+          "q": "A display's data integrity depends on:",
+          "options": [
+            "Sensor validity, data processing and communication paths",
+            "Traffic symbols",
+            "Groundspeed",
+            "Weather radar returns"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 40,
+          "q": "A system's built-in test (BIT) is used to:",
+          "options": [
+            "Detect or isolate faults",
+            "Sensor input",
+            "Data concentrator",
+            "Built-in test"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 41,
+          "q": "A display processor failure may affect:",
+          "options": [
+            "One or more display functions depending on architecture",
+            "Symbol generator",
+            "Sensor input",
+            "Built-in test"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 42,
+          "q": "A dual-display architecture improves:",
+          "options": [
+            "Redundancy and availability",
+            "Primary flight display",
+            "Data bus",
+            "Display processor"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 43,
+          "q": "A common-mode failure is one that:",
+          "options": [
+            "Affects multiple systems due to a shared cause",
+            "Reversionary mode",
+            "Standby display",
+            "Brightness control"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 44,
+          "q": "A crew should respond to a display disagreement by:",
+          "options": [
+            "Using approved procedures and independent cross-checks",
+            "Groundspeed",
+            "Weather radar returns",
+            "Route map"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 45,
+          "q": "A multifunction display (MFD) can present:",
+          "options": [
+            "Different system pages selected by the crew",
+            "Data bus",
+            "Flight mode annunciator",
+            "Primary flight display"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 46,
+          "q": "A system synoptic page can show:",
+          "options": [
+            "Component status and flow paths schematically",
+            "Navigation display",
+            "Multifunction display",
+            "Standby display"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 47,
+          "q": "A display's automatic brightness may use:",
+          "options": [
+            "Ambient-light sensors",
+            "Backlight",
+            "LED",
+            "CRT"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 48,
+          "q": "A touchscreen avionics interface should be operated:",
+          "options": [
+            "In accordance with aircraft procedures and workload considerations",
+            "Display processor",
+            "Data bus",
+            "Standby display"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 49,
+          "q": "The purpose of a display bezel key is to:",
+          "options": [
+            "Provide a physical control adjacent to the display",
+            "Display processor",
+            "Data bus",
+            "Standby display"
+          ],
+          "answer": 0
+        },
+        {
+          "n": 50,
+          "q": "A caution message on an electronic display should be:",
+          "options": [
+            "Identified and handled using the relevant checklist/procedure",
+            "Standby display",
+            "Flight mode annunciator",
+            "Navigation display"
+          ],
+          "answer": 0
+        }
+      ]
+    }
+  ],
+  "calculations": [
+    {
+      "n": 1,
+      "q": "An aircraft has a total pressure of 1,020 hPa and static pressure of 950 hPa. What is the impact pressure?",
+      "options": [
+        "50 hPa",
+        "70 hPa",
+        "950 hPa",
+        "1,970 hPa"
+      ],
+      "answer": 1,
+      "explain": "Impact pressure = total pressure − static pressure = 1,020 − 950 = 70 hPa."
+    },
+    {
+      "n": 2,
+      "q": "Total pressure is 1,015 hPa and impact pressure is 65 hPa. What is the static pressure?",
+      "options": [
+        "950 hPa",
+        "1,080 hPa",
+        "65 hPa",
+        "1,015 hPa"
+      ],
+      "answer": 0,
+      "explain": "Static pressure = total pressure − impact pressure = 1,015 − 65 = 950 hPa."
+    },
+    {
+      "n": 3,
+      "q": "Static pressure is 900 hPa and impact pressure is 80 hPa. Calculate total pressure.",
+      "options": [
+        "820 hPa",
+        "900 hPa",
+        "980 hPa",
+        "1,080 hPa"
+      ],
+      "answer": 2,
+      "explain": "Total pressure = static + impact = 900 + 80 = 980 hPa."
+    },
+    {
+      "n": 4,
+      "q": "A pressure decreases from 1,000 hPa to 970 hPa. What is the magnitude of the pressure change?",
+      "options": [
+        "20 hPa",
+        "30 hPa",
+        "70 hPa",
+        "1,970 hPa"
+      ],
+      "answer": 1,
+      "explain": "Pressure change = 1,000 − 970 = 30 hPa."
+    },
+    {
+      "n": 5,
+      "q": "A pressure instrument reads 1,012 hPa when the reference pressure is 1,008 hPa. What is the indication error?",
+      "options": [
+        "4 hPa high",
+        "4 hPa low",
+        "20 hPa high",
+        "No error"
+      ],
+      "answer": 0,
+      "explain": "Error = indicated − reference = 1,012 − 1,008 = +4 hPa, so it reads 4 hPa high."
+    },
+    {
+      "n": 6,
+      "q": "If total pressure is 1,040 hPa and static pressure is 1,000 hPa, the impact pressure is:",
+      "options": [
+        "40 hPa",
+        "1,000 hPa",
+        "1,040 hPa",
+        "2,040 hPa"
+      ],
+      "answer": 0,
+      "explain": "Impact pressure = 1,040 − 1,000 = 40 hPa."
+    },
+    {
+      "n": 7,
+      "q": "An altimeter is set to 1013 hPa. The local QNH is 1003 hPa. Using approximately 30 ft per hPa, what is the approximate difference between the two indicated altitude references?",
+      "options": [
+        "100 ft",
+        "300 ft",
+        "500 ft",
+        "3,000 ft"
+      ],
+      "answer": 1,
+      "explain": "Difference = 10 hPa × 30 ft/hPa = 300 ft. The indication is higher with the higher setting."
+    },
+    {
+      "n": 8,
+      "q": "An aircraft is at 5,000 ft indicated altitude with QNH set. The QNH is increased by 6 hPa. Approximately how much will the altimeter indication change at the same pressure level?",
+      "options": [
+        "Increase 180 ft",
+        "Decrease 180 ft",
+        "Increase 600 ft",
+        "No change"
+      ],
+      "answer": 0,
+      "explain": "Approximate change = 6 × 30 = 180 ft increase when the subscale setting is increased."
+    },
+    {
+      "n": 9,
+      "q": "The altimeter reads 7,200 ft with 1000 hPa set. If the correct QNH is 1010 hPa, what is the approximate corrected indication?",
+      "options": [
+        "6,900 ft",
+        "7,200 ft",
+        "7,500 ft",
+        "7,800 ft"
+      ],
+      "answer": 2,
+      "explain": "Setting increases by 10 hPa; indication increases by about 10 × 30 = 300 ft, to 7,500 ft."
+    },
+    {
+      "n": 10,
+      "q": "Using 27 ft per hPa, estimate the altitude error caused by a 12 hPa setting error.",
+      "options": [
+        "224 ft",
+        "324 ft",
+        "360 ft",
+        "432 ft"
+      ],
+      "answer": 1,
+      "explain": "12 × 27 = 324 ft. Correct option is B."
+    },
+    {
+      "n": 11,
+      "q": "An aircraft descends from 8,500 ft to 3,200 ft. What is the altitude lost?",
+      "options": [
+        "4,300 ft",
+        "5,300 ft",
+        "5,700 ft",
+        "11,700 ft"
+      ],
+      "answer": 1,
+      "explain": "Altitude lost = 8,500 − 3,200 = 5,300 ft."
+    },
+    {
+      "n": 12,
+      "q": "A pressure-setting difference is 8 hPa. Using 30 ft per hPa, the approximate altitude difference is:",
+      "options": [
+        "80 ft",
+        "180 ft",
+        "240 ft",
+        "300 ft"
+      ],
+      "answer": 2,
+      "explain": "8 × 30 = 240 ft."
+    },
+    {
+      "n": 13,
+      "q": "An aircraft is 1,500 ft above an airfield whose elevation is 650 ft. What is the aircraft altitude above mean sea level?",
+      "options": [
+        "850 ft",
+        "1,500 ft",
+        "2,150 ft",
+        "2,650 ft"
+      ],
+      "answer": 2,
+      "explain": "Altitude AMSL = elevation + height above field = 650 + 1,500 = 2,150 ft."
+    },
+    {
+      "n": 14,
+      "q": "An aircraft covers 90 NM in 30 minutes. What is its average speed?",
+      "options": [
+        "90 kt",
+        "120 kt",
+        "180 kt",
+        "270 kt"
+      ],
+      "answer": 2,
+      "explain": "30 minutes = 0.5 hour. Speed = 90 ÷ 0.5 = 180 kt."
+    },
+    {
+      "n": 15,
+      "q": "An aircraft flies at 150 kt for 24 minutes. How far does it travel?",
+      "options": [
+        "40 NM",
+        "50 NM",
+        "60 NM",
+        "75 NM"
+      ],
+      "answer": 2,
+      "explain": "24 minutes = 0.4 hour. Distance = 150 × 0.4 = 60 NM."
+    },
+    {
+      "n": 16,
+      "q": "An aircraft travels 72 NM at a groundspeed of 144 kt. How long does the journey take?",
+      "options": [
+        "20 min",
+        "25 min",
+        "30 min",
+        "40 min"
+      ],
+      "answer": 2,
+      "explain": "Time = distance ÷ speed = 72 ÷ 144 = 0.5 hour = 30 minutes."
+    },
+    {
+      "n": 17,
+      "q": "A TAS of 160 kt is maintained for 1 hour 15 minutes. What distance is covered?",
+      "options": [
+        "160 NM",
+        "180 NM",
+        "200 NM",
+        "240 NM"
+      ],
+      "answer": 2,
+      "explain": "1 h 15 min = 1.25 h. Distance = 160 × 1.25 = 200 NM."
+    },
+    {
+      "n": 18,
+      "q": "An aircraft flies 45 NM in 15 minutes. Its average speed is:",
+      "options": [
+        "135 kt",
+        "150 kt",
+        "180 kt",
+        "225 kt"
+      ],
+      "answer": 2,
+      "explain": "15 minutes = 0.25 hour. Speed = 45 ÷ 0.25 = 180 kt."
+    },
+    {
+      "n": 19,
+      "q": "If TAS is 180 kt and headwind component is 25 kt, what is groundspeed?",
+      "options": [
+        "155 kt",
+        "180 kt",
+        "205 kt",
+        "225 kt"
+      ],
+      "answer": 0,
+      "explain": "Groundspeed = TAS − headwind = 180 − 25 = 155 kt."
+    },
+    {
+      "n": 20,
+      "q": "If TAS is 145 kt and tailwind component is 20 kt, what is groundspeed?",
+      "options": [
+        "125 kt",
+        "145 kt",
+        "165 kt",
+        "185 kt"
+      ],
+      "answer": 2,
+      "explain": "Groundspeed = TAS + tailwind = 145 + 20 = 165 kt."
+    },
+    {
+      "n": 21,
+      "q": "An aircraft covers 105 NM in 35 minutes. Calculate its average groundspeed.",
+      "options": [
+        "150 kt",
+        "160 kt",
+        "180 kt",
+        "210 kt"
+      ],
+      "answer": 2,
+      "explain": "35 minutes = 35/60 h. Speed = 105 ÷ (35/60) = 180 kt."
+    },
+    {
+      "n": 22,
+      "q": "An aircraft climbs from 2,000 ft to 8,000 ft in 10 minutes. What is its average rate of climb?",
+      "options": [
+        "400 ft/min",
+        "500 ft/min",
+        "600 ft/min",
+        "800 ft/min"
+      ],
+      "answer": 2,
+      "explain": "Height gained = 6,000 ft. Rate = 6,000 ÷ 10 = 600 ft/min."
+    },
+    {
+      "n": 23,
+      "q": "An aircraft descends 3,600 ft in 9 minutes. What is its average rate of descent?",
+      "options": [
+        "300 ft/min",
+        "400 ft/min",
+        "500 ft/min",
+        "600 ft/min"
+      ],
+      "answer": 1,
+      "explain": "Rate = 3,600 ÷ 9 = 400 ft/min descent."
+    },
+    {
+      "n": 24,
+      "q": "At a constant climb rate of 750 ft/min, how long will it take to climb 4,500 ft?",
+      "options": [
+        "4 min",
+        "5 min",
+        "6 min",
+        "7 min"
+      ],
+      "answer": 2,
+      "explain": "Time = height ÷ rate = 4,500 ÷ 750 = 6 minutes."
+    },
+    {
+      "n": 25,
+      "q": "An aircraft climbs at 500 ft/min for 8 minutes. What altitude gain does it make?",
+      "options": [
+        "2,500 ft",
+        "3,000 ft",
+        "4,000 ft",
+        "4,500 ft"
+      ],
+      "answer": 2,
+      "explain": "Altitude gain = 500 × 8 = 4,000 ft."
+    },
+    {
+      "n": 26,
+      "q": "An aircraft descends from FL120 to FL090. The descent takes 6 minutes. Find the average rate of descent.",
+      "options": [
+        "300 ft/min",
+        "400 ft/min",
+        "500 ft/min",
+        "600 ft/min"
+      ],
+      "answer": 2,
+      "explain": "Height lost = 12,000 − 9,000 = 3,000 ft. Rate = 3,000 ÷ 6 = 500 ft/min."
+    },
+    {
+      "n": 27,
+      "q": "A climb of 2,400 ft is completed at 400 ft/min. The time taken is:",
+      "options": [
+        "4 min",
+        "5 min",
+        "6 min",
+        "8 min"
+      ],
+      "answer": 2,
+      "explain": "Time = 2,400 ÷ 400 = 6 minutes."
+    },
+    {
+      "n": 28,
+      "q": "A gyro wheel rotates at 12,000 revolutions per minute. How many revolutions does it make in 30 seconds?",
+      "options": [
+        "3,000",
+        "4,000",
+        "6,000",
+        "12,000"
+      ],
+      "answer": 2,
+      "explain": "30 seconds = 0.5 minute. Revolutions = 12,000 × 0.5 = 6,000."
+    },
+    {
+      "n": 29,
+      "q": "A gyro drifts 2° in 4 hours. What is its average drift rate?",
+      "options": [
+        "0.25°/h",
+        "0.5°/h",
+        "1°/h",
+        "8°/h"
+      ],
+      "answer": 1,
+      "explain": "Drift rate = 2° ÷ 4 h = 0.5° per hour."
+    },
+    {
+      "n": 30,
+      "q": "At a constant drift rate of 0.4° per hour, how much drift occurs in 5 hours?",
+      "options": [
+        "0.8°",
+        "1.5°",
+        "2°",
+        "2.5°"
+      ],
+      "answer": 2,
+      "explain": "Drift = rate × time = 0.4 × 5 = 2°."
+    },
+    {
+      "n": 31,
+      "q": "A rotor turns at 18,000 rpm. How many turns does it make in 2 minutes?",
+      "options": [
+        "18,000",
+        "24,000",
+        "36,000",
+        "54,000"
+      ],
+      "answer": 2,
+      "explain": "Turns = 18,000 × 2 = 36,000."
+    },
+    {
+      "n": 32,
+      "q": "A heading reference has accumulated 3° of drift over 6 hours. The mean drift rate is:",
+      "options": [
+        "0.25°/h",
+        "0.5°/h",
+        "1°/h",
+        "2°/h"
+      ],
+      "answer": 1,
+      "explain": "Mean drift rate = 3 ÷ 6 = 0.5°/h."
+    },
+    {
+      "n": 33,
+      "q": "An aircraft maintains a groundspeed of 240 kt for 15 minutes. What distance does it travel?",
+      "options": [
+        "40 NM",
+        "50 NM",
+        "60 NM",
+        "80 NM"
+      ],
+      "answer": 2,
+      "explain": "15 minutes = 0.25 h. Distance = 240 × 0.25 = 60 NM."
+    },
+    {
+      "n": 34,
+      "q": "An aircraft travels 135 NM in 45 minutes. Calculate its groundspeed.",
+      "options": [
+        "150 kt",
+        "160 kt",
+        "180 kt",
+        "200 kt"
+      ],
+      "answer": 2,
+      "explain": "45 minutes = 0.75 h. Speed = 135 ÷ 0.75 = 180 kt."
+    },
+    {
+      "n": 35,
+      "q": "A navigation system records eastward displacement of 30 NM and northward displacement of 40 NM. What is the straight-line displacement?",
+      "options": [
+        "50 NM",
+        "60 NM",
+        "70 NM",
+        "100 NM"
+      ],
+      "answer": 0,
+      "explain": "Use Pythagoras: √(30² + 40²) = √2,500 = 50 NM."
+    },
+    {
+      "n": 36,
+      "q": "An aircraft flies 80 NM east and then 60 NM north. What is the magnitude of its net displacement?",
+      "options": [
+        "100 NM",
+        "120 NM",
+        "140 NM",
+        "160 NM"
+      ],
+      "answer": 0,
+      "explain": "Net displacement = √(80² + 60²) = √10,000 = 100 NM."
+    },
+    {
+      "n": 37,
+      "q": "A system position error grows by 0.8 NM per hour. What error accumulates in 3.5 hours if the rate remains constant?",
+      "options": [
+        "1.6 NM",
+        "2.4 NM",
+        "2.8 NM",
+        "3.2 NM"
+      ],
+      "answer": 2,
+      "explain": "Accumulated error = 0.8 × 3.5 = 2.8 NM."
+    },
+    {
+      "n": 38,
+      "q": "An aircraft covers 210 NM at 140 kt. Calculate the time in minutes.",
+      "options": [
+        "60 min",
+        "75 min",
+        "90 min",
+        "105 min"
+      ],
+      "answer": 2,
+      "explain": "Time = 210 ÷ 140 = 1.5 h = 90 min. Correct option is C."
+    },
+    {
+      "n": 39,
+      "q": "An altitude alert is set 1,000 ft above the current altitude of 6,500 ft. At what altitude is the alert target set?",
+      "options": [
+        "5,500 ft",
+        "6,500 ft",
+        "7,000 ft",
+        "7,500 ft"
+      ],
+      "answer": 3,
+      "explain": "Target altitude = 6,500 + 1,000 = 7,500 ft."
+    },
+    {
+      "n": 40,
+      "q": "An aircraft is 800 ft below a selected altitude of 10,000 ft. What is its present altitude?",
+      "options": [
+        "9,000 ft",
+        "9,200 ft",
+        "10,000 ft",
+        "10,800 ft"
+      ],
+      "answer": 1,
+      "explain": "Present altitude = 10,000 − 800 = 9,200 ft."
+    },
+    {
+      "n": 41,
+      "q": "An engine oil pressure indication rises from 45 psi to 60 psi. What is the increase?",
+      "options": [
+        "10 psi",
+        "15 psi",
+        "20 psi",
+        "105 psi"
+      ],
+      "answer": 1,
+      "explain": "Increase = 60 − 45 = 15 psi."
+    },
+    {
+      "n": 42,
+      "q": "A fuel flow meter indicates 36 US gal/hour. How much fuel is consumed in 30 minutes at this constant flow?",
+      "options": [
+        "12 US gal",
+        "18 US gal",
+        "24 US gal",
+        "36 US gal"
+      ],
+      "answer": 1,
+      "explain": "30 minutes = 0.5 hour. Fuel used = 36 × 0.5 = 18 US gal."
+    },
+    {
+      "n": 43,
+      "q": "An engine consumes 48 litres of fuel per hour. How much is consumed in 45 minutes?",
+      "options": [
+        "24 L",
+        "30 L",
+        "36 L",
+        "40 L"
+      ],
+      "answer": 2,
+      "explain": "45 minutes = 0.75 hour. Fuel used = 48 × 0.75 = 36 L."
+    },
+    {
+      "n": 44,
+      "q": "A temperature indication changes from 720°C to 685°C. What is the decrease?",
+      "options": [
+        "25°C",
+        "30°C",
+        "35°C",
+        "45°C"
+      ],
+      "answer": 2,
+      "explain": "Decrease = 720 − 685 = 35°C."
+    },
+    {
+      "n": 45,
+      "q": "A display scale represents 2 NM per centimetre. Two waypoints are 7.5 cm apart on the display. What is their represented distance?",
+      "options": [
+        "10 NM",
+        "12 NM",
+        "15 NM",
+        "18 NM"
+      ],
+      "answer": 2,
+      "explain": "Distance = 2 × 7.5 = 15 NM."
+    },
+    {
+      "n": 46,
+      "q": "A moving map scale is 1:500,000. A route measures 4 cm on the map. What is the ground distance?",
+      "options": [
+        "2 km",
+        "10 km",
+        "20 km",
+        "200 km"
+      ],
+      "answer": 2,
+      "explain": "4 cm × 500,000 = 2,000,000 cm = 20,000 m = 20 km."
+    }
+  ]
+}
