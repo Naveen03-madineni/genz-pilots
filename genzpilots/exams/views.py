@@ -804,8 +804,7 @@ def chapters(request, slug):
             )
         elif slug == "radio-aids":
             hint = (
-                "Radio Navigation chapters from the practice bank: propagation, VDF, ADF, VOR, DME, ILS, radar and GNSS. "
-                "Earlier radio chapters stay below."
+                "Radio Navigation chapters: propagation, VDF, ADF, VOR, DME, ILS, radar and GNSS."
             )
         elif slug == "tech-general":
             hint = (

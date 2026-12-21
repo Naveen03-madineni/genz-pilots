@@ -640,12 +640,7 @@ async function openNavPart(partId) {
       "Radio Navigation chapters: propagation, VDF, ADF, VOR, DME, ILS, radar and GNSS.";
     const radio = await api("subjects/radio-aids/chapters/");
     const radioChapters = (radio.chapters || []).filter((ch) => ch.id !== "_all");
-    radioChapters
-      .filter((ch) => String(ch.id).startsWith("radio-pdf-"))
-      .forEach((ch) => rows.push(chapterCard("radio-aids", ch)));
-    radioChapters
-      .filter((ch) => !String(ch.id).startsWith("radio-pdf-"))
-      .forEach((ch) => rows.push(chapterCard("radio-aids", ch)));
+    radioChapters.forEach((ch) => rows.push(chapterCard("radio-aids", ch)));
   } else {
     document.getElementById("chaptersHint").textContent =
       "General Navigation chapters from the DGCA syllabus.";

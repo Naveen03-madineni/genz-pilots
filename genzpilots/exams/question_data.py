@@ -2789,8 +2789,8 @@ QUESTIONS["air-navigation"].extend(INST_QUESTIONS)
 
 from exams.radio_question_data import RADIO_PDF_CHAPTERS, RADIO_PDF_QUESTIONS
 
-RAI_CHAPTERS[1:1] = RADIO_PDF_CHAPTERS
-QUESTIONS["radio-aids"].extend(RADIO_PDF_QUESTIONS)
+RAI_CHAPTERS[:] = [{"id": "_all", "name": "All Radio Navigation"}] + RADIO_PDF_CHAPTERS
+QUESTIONS["radio-aids"] = list(RADIO_PDF_QUESTIONS)
 
 from exams.gennav_question_data import GENNAV_CHAPTERS, GENNAV_QUESTIONS
 
