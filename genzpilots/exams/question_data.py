@@ -32,7 +32,7 @@ SUBJECTS = [
         "name": "Radio Aids & Instruments",
         "code": "RAI",
         "duration": 40,
-        "blurb": "Original Radio Navigation practice on public ATPL/DGCA headings. Not copied from Oxford.",
+        "blurb": "Radio Navigation practice: propagation, VDF, ADF, VOR, DME, ILS, radar and GNSS.",
     },
 ]
 
@@ -2803,6 +2803,11 @@ from exams.inst_question_data import INST_CHAPTERS, INST_QUESTIONS
 
 NAV_CHAPTERS.extend(INST_CHAPTERS)
 QUESTIONS["air-navigation"].extend(INST_QUESTIONS)
+
+from exams.radio_question_data import RADIO_PDF_CHAPTERS, RADIO_PDF_QUESTIONS
+
+RAI_CHAPTERS[1:1] = RADIO_PDF_CHAPTERS
+QUESTIONS["radio-aids"].extend(RADIO_PDF_QUESTIONS)
 
 from exams.atpl_question_data import ATPL_CHAPTERS, ATPL_QUESTIONS, ATPL_SUBJECTS
 

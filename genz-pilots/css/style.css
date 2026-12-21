@@ -1025,13 +1025,13 @@ input:focus {
 }
 
 .option.selected {
-  border-color: var(--gold);
-  background: rgba(255, 213, 106, 0.14);
+  border-color: #7ec8e3;
+  background: #e7f6fc;
 }
 
 .option.selected::before {
-  background: var(--gold);
-  color: #1b1403;
+  background: #7ec8e3;
+  color: #0e4a5c;
 }
 
 .option.correct {
@@ -2196,9 +2196,9 @@ body:has(#screen-quiz.active) .option {
   display: flex;
   align-items: center;
   gap: 12px;
-  background: #f6f8fb;
+  background: #e7f6fc;
   color: #1c2430;
-  border: 1px solid #e6ebf1;
+  border: 1px solid #b7e3f2;
   border-radius: 14px;
   box-shadow: none;
   padding: 12px 14px;
@@ -2219,7 +2219,7 @@ body:has(#screen-quiz.active) .option::before {
 }
 
 body:has(#screen-quiz.active) .option.selected {
-  background: #fff;
+  background: #d4f0fa;
   border-color: #1a9bb8;
   box-shadow: 0 0 0 1px #1a9bb8;
 }

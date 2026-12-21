@@ -637,13 +637,17 @@ async function openNavPart(partId) {
     topics.forEach((ch) => rows.push(chapterCard("air-navigation", ch)));
   } else if (partId === "radio") {
     document.getElementById("chaptersHint").textContent =
-      "Radio Navigation chapters, including the radio-aids bank.";
+      "Radio Navigation chapters: propagation, VDF, ADF, VOR, DME, ILS, radar and GNSS.";
     const radio = await api("subjects/radio-aids/chapters/");
+    const radioChapters = (radio.chapters || []).filter((ch) => ch.id !== "_all");
+    radioChapters
+      .filter((ch) => String(ch.id).startsWith("radio-pdf-"))
+      .forEach((ch) => rows.push(chapterCard("radio-aids", ch)));
     (data.chapters || [])
       .filter((ch) => ch.part === "radio")
       .forEach((ch) => rows.push(chapterCard("air-navigation", ch)));
-    (radio.chapters || [])
-      .filter((ch) => ch.id !== "_all")
+    radioChapters
+      .filter((ch) => !String(ch.id).startsWith("radio-pdf-"))
       .forEach((ch) => rows.push(chapterCard("radio-aids", ch)));
   } else {
     document.getElementById("chaptersHint").textContent =

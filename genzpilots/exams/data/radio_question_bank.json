@@ -1,0 +1,4483 @@
+[
+  {
+    "chapter": "radio-pdf-propagation",
+    "title": "1 · Radio propagation and basic principles",
+    "questions": [
+      {
+        "n": 1,
+        "q": "Radio waves travel through free space at approximately",
+        "options": [
+          "3,000 km/s",
+          "30,000 km/s",
+          "300,000 km/s",
+          "3,000,000 km/s"
+        ],
+        "answer": 2
+      },
+      {
+        "n": 2,
+        "q": "Which expression gives the wavelength of a radio wave?",
+        "options": [
+          "The speed of light multiplied by the frequency",
+          "The speed of light divided by the frequency",
+          "The frequency divided by the speed of light",
+          "The speed of light divided by the square of the frequency"
+        ],
+        "answer": 1
+      },
+      {
+        "n": 3,
+        "q": "What is the wavelength of a 150 MHz signal?",
+        "options": [
+          "0.5 m",
+          "1 m",
+          "2 m",
+          "20 m"
+        ],
+        "answer": 2
+      },
+      {
+        "n": 4,
+        "q": "If the frequency of a radio wave is doubled, its wavelength",
+        "options": [
+          "is doubled",
+          "remains unchanged",
+          "is halved",
+          "becomes four times as long"
+        ],
+        "answer": 2
+      },
+      {
+        "n": 5,
+        "q": "A frequency of 121.5 MHz lies in the",
+        "options": [
+          "LF band",
+          "MF band",
+          "HF band",
+          "VHF band"
+        ],
+        "answer": 3
+      },
+      {
+        "n": 6,
+        "q": "The frequency range of the VHF band is",
+        "options": [
+          "3 to 30 MHz",
+          "30 to 300 MHz",
+          "300 to 3,000 MHz",
+          "3 to 30 GHz"
+        ],
+        "answer": 1
+      },
+      {
+        "n": 7,
+        "q": "The UHF band extends from",
+        "options": [
+          "30 to 300 kHz",
+          "3 to 30 MHz",
+          "300 MHz to 3 GHz",
+          "3 to 30 GHz"
+        ],
+        "answer": 2
+      },
+      {
+        "n": 8,
+        "q": "The MF band covers",
+        "options": [
+          "3 to 30 kHz",
+          "30 to 300 kHz",
+          "300 kHz to 3 MHz",
+          "3 to 30 MHz"
+        ],
+        "answer": 2
+      },
+      {
+        "n": 9,
+        "q": "An NDB transmitting on 375 kHz is operating in the",
+        "options": [
+          "MF band",
+          "LF band",
+          "HF band",
+          "VHF band"
+        ],
+        "answer": 0
+      },
+      {
+        "n": 10,
+        "q": "Which navigation aid operates in the 190 to 1750 kHz range?",
+        "options": [
+          "VOR",
+          "DME",
+          "NDB",
+          "ILS glide path"
+        ],
+        "answer": 2
+      },
+      {
+        "n": 11,
+        "q": "VOR operates in the frequency band",
+        "options": [
+          "108.0 to 117.95 MHz",
+          "190 to 1750 kHz",
+          "960 to 1215 MHz",
+          "328.6 to 335.4 MHz"
+        ],
+        "answer": 0
+      },
+      {
+        "n": 12,
+        "q": "The ILS localiser operates in the band",
+        "options": [
+          "118 to 136.975 MHz",
+          "328.6 to 335.4 MHz",
+          "108 to 111.975 MHz",
+          "962 to 1213 MHz"
+        ],
+        "answer": 2
+      },
+      {
+        "n": 13,
+        "q": "The ILS glide path operates in the",
+        "options": [
+          "UHF band",
+          "HF band",
+          "MF band",
+          "VLF band"
+        ],
+        "answer": 0
+      },
+      {
+        "n": 14,
+        "q": "DME operates in the frequency band",
+        "options": [
+          "962 to 1213 MHz",
+          "108 to 117.95 MHz",
+          "328.6 to 335.4 MHz",
+          "190 to 1750 kHz"
+        ],
+        "answer": 0
+      },
+      {
+        "n": 15,
+        "q": "SSR ground interrogations are transmitted on",
+        "options": [
+          "1090 MHz",
+          "1575.42 MHz",
+          "962 MHz",
+          "1030 MHz"
+        ],
+        "answer": 3
+      },
+      {
+        "n": 16,
+        "q": "A Mode A/C transponder transmits its replies on",
+        "options": [
+          "1030 MHz",
+          "121.5 MHz",
+          "243 MHz",
+          "1090 MHz"
+        ],
+        "answer": 3
+      },
+      {
+        "n": 17,
+        "q": "The GPS L1 civil signal is transmitted on",
+        "options": [
+          "1227.60 MHz",
+          "1090 MHz",
+          "1030 MHz",
+          "1575.42 MHz"
+        ],
+        "answer": 3
+      },
+      {
+        "n": 18,
+        "q": "Ground waves are most useful for navigation aids operating in the",
+        "options": [
+          "VHF band",
+          "UHF band",
+          "SHF band",
+          "LF and MF bands"
+        ],
+        "answer": 3
+      },
+      {
+        "n": 19,
+        "q": "Ground wave attenuation",
+        "options": [
+          "decreases as the frequency increases",
+          "is independent of frequency",
+          "increases as the frequency increases",
+          "is zero over the sea"
+        ],
+        "answer": 2
+      },
+      {
+        "n": 20,
+        "q": "Compared with propagation over dry land, ground wave propagation over the sea gives",
+        "options": [
+          "a shorter range",
+          "a greater range",
+          "no change in range",
+          "a range only at night"
+        ],
+        "answer": 1
+      },
+      {
+        "n": 21,
+        "q": "Which ionospheric layer exists only during daylight?",
+        "options": [
+          "D layer",
+          "E layer",
+          "F2 layer",
+          "Troposphere"
+        ],
+        "answer": 0
+      },
+      {
+        "n": 22,
+        "q": "The D layer of the ionosphere mainly",
+        "options": [
+          "reflects VHF signals back to earth",
+          "reflects all HF signals at night",
+          "amplifies MF signals",
+          "absorbs LF and MF waves during the day"
+        ],
+        "answer": 3
+      },
+      {
+        "n": 23,
+        "q": "A sky wave is",
+        "options": [
+          "a wave that follows the curvature of the earth",
+          "a radio wave refracted back to earth by the ionosphere",
+          "a wave received in a straight line from the transmitter",
+          "a wave reflected only from the ground"
+        ],
+        "answer": 1
+      },
+      {
+        "n": 24,
+        "q": "Long range HF communication relies mainly on",
+        "options": [
+          "ground wave propagation",
+          "direct space wave propagation",
+          "tropospheric scatter only",
+          "sky wave propagation"
+        ],
+        "answer": 3
+      },
+      {
+        "n": 25,
+        "q": "The skip zone is the area",
+        "options": [
+          "directly above the transmitter where no signal is received",
+          "between the end of the ground wave range and the point where the sky wave first returns",
+          "where ground wave and sky wave are of equal strength",
+          "of the troposphere where signals are absorbed"
+        ],
+        "answer": 1
+      },
+      {
+        "n": 26,
+        "q": "As the frequency of a sky wave is increased, the skip distance",
+        "options": [
+          "decreases",
+          "stays the same",
+          "becomes zero",
+          "increases"
+        ],
+        "answer": 3
+      },
+      {
+        "n": 27,
+        "q": "Space waves are",
+        "options": [
+          "waves reflected by the D layer",
+          "waves that follow the curvature of the earth",
+          "direct line-of-sight waves",
+          "used only at LF"
+        ],
+        "answer": 2
+      },
+      {
+        "n": 28,
+        "q": "VHF signals normally pass through the ionosphere because",
+        "options": [
+          "the ionosphere does not exist at VHF",
+          "they are absorbed by the D layer",
+          "their frequency is too high for them to be refracted back to earth",
+          "they follow the ground wave"
+        ],
+        "answer": 2
+      },
+      {
+        "n": 29,
+        "q": "Using range = 1.23 x square root of height (ft), the maximum line-of-sight range from an aircraft at 10,000 ft to a ground station at ground level is about",
+        "options": [
+          "62 NM",
+          "100 NM",
+          "123 NM",
+          "246 NM"
+        ],
+        "answer": 2
+      },
+      {
+        "n": 30,
+        "q": "An aircraft at 6,400 ft communicates with a ground station whose antenna is 100 ft above the ground. Using 1.23 x (square root of h1 + square root of h2), the maximum range is about",
+        "options": [
+          "90 NM",
+          "111 NM",
+          "123 NM",
+          "147 NM"
+        ],
+        "answer": 1
+      },
+      {
+        "n": 31,
+        "q": "Which factor mainly limits the range of VHF navigation aids?",
+        "options": [
+          "The heights of transmitter and receiver (line of sight)",
+          "The time of day",
+          "The state of the ionosphere",
+          "The sunspot cycle"
+        ],
+        "answer": 0
+      },
+      {
+        "n": 32,
+        "q": "Night effect on NDB bearings is caused by",
+        "options": [
+          "refraction of the ground wave at the coastline",
+          "sky waves interfering with the ground wave",
+          "reflection from mountains",
+          "re-radiation from the aircraft structure"
+        ],
+        "answer": 1
+      },
+      {
+        "n": 33,
+        "q": "Night effect is most pronounced",
+        "options": [
+          "around dawn and dusk",
+          "at midday",
+          "at midnight only",
+          "when flying over the sea"
+        ],
+        "answer": 0
+      },
+      {
+        "n": 34,
+        "q": "Coastal refraction error is greatest when the signal crosses the coastline",
+        "options": [
+          "at right angles",
+          "at a shallow angle",
+          "only at night",
+          "only above 10,000 ft"
+        ],
+        "answer": 1
+      },
+      {
+        "n": 35,
+        "q": "Errors caused by reflection of radio waves from high ground are called",
+        "options": [
+          "mountain effect",
+          "night effect",
+          "quadrantal error",
+          "coastal refraction"
+        ],
+        "answer": 0
+      },
+      {
+        "n": 36,
+        "q": "Which interference seriously affects LF and MF equipment such as ADF but has little effect on VHF?",
+        "options": [
+          "Multipath reflection",
+          "DME pulse interference",
+          "Doppler shift",
+          "Atmospherics (static) from thunderstorms"
+        ],
+        "answer": 3
+      },
+      {
+        "n": 37,
+        "q": "NDB transmissions are normally",
+        "options": [
+          "vertically polarised",
+          "horizontally polarised",
+          "circularly polarised",
+          "polarised at 45 degrees"
+        ],
+        "answer": 0
+      },
+      {
+        "n": 38,
+        "q": "VOR transmissions are",
+        "options": [
+          "horizontally polarised",
+          "vertically polarised",
+          "circularly polarised",
+          "unpolarised"
+        ],
+        "answer": 0
+      },
+      {
+        "n": 39,
+        "q": "The ILS localiser signal is",
+        "options": [
+          "vertically polarised",
+          "circularly polarised",
+          "randomly polarised",
+          "horizontally polarised"
+        ],
+        "answer": 3
+      },
+      {
+        "n": 40,
+        "q": "Modulation is the process of",
+        "options": [
+          "amplifying the carrier wave",
+          "superimposing information on a carrier wave",
+          "removing noise from the carrier",
+          "changing the speed of the carrier wave"
+        ],
+        "answer": 1
+      },
+      {
+        "n": 41,
+        "q": "In amplitude modulation",
+        "options": [
+          "the frequency of the carrier varies with the modulating signal",
+          "the wavelength of the carrier is fixed and the amplitude varies at random",
+          "only the pulse width is varied",
+          "the amplitude of the carrier varies in accordance with the modulating signal"
+        ],
+        "answer": 3
+      },
+      {
+        "n": 42,
+        "q": "The Doppler effect is",
+        "options": [
+          "the change in amplitude caused by reflection",
+          "the bending of waves at a coastline",
+          "the apparent change in frequency caused by relative motion between transmitter and receiver",
+          "the absorption of waves by rain"
+        ],
+        "answer": 2
+      },
+      {
+        "n": 43,
+        "q": "Diffraction is",
+        "options": [
+          "the reflection of waves from a smooth surface",
+          "the bending of radio waves around obstacles",
+          "the absorption of waves by the ground",
+          "the change of polarisation after reflection"
+        ],
+        "answer": 1
+      },
+      {
+        "n": 44,
+        "q": "Compared with VHF, LF waves are diffracted around obstacles and the curvature of the earth",
+        "options": [
+          "less",
+          "more",
+          "equally",
+          "not at all"
+        ],
+        "answer": 1
+      },
+      {
+        "n": 45,
+        "q": "Pulse repetition frequency (PRF) is",
+        "options": [
+          "the duration of each pulse",
+          "the time between transmission and reception of an echo",
+          "the frequency of the carrier wave",
+          "the number of pulses transmitted per second"
+        ],
+        "answer": 3
+      },
+      {
+        "n": 46,
+        "q": "The maximum usable frequency (MUF) for a particular path is",
+        "options": [
+          "the highest frequency that will be refracted back to earth by the ionosphere",
+          "the lowest frequency that will be refracted back by the ionosphere",
+          "the frequency giving the longest ground wave",
+          "the frequency at which the D layer absorbs fully"
+        ],
+        "answer": 0
+      },
+      {
+        "n": 47,
+        "q": "Temperature inversions or ducting can cause VHF signals to be received",
+        "options": [
+          "at much greater ranges than normal",
+          "only at shorter ranges",
+          "only at night over land",
+          "with reversed polarisation"
+        ],
+        "answer": 0
+      },
+      {
+        "n": 48,
+        "q": "Increased sunspot activity",
+        "options": [
+          "increases the ionisation of the ionospheric layers",
+          "increases VHF ground wave range",
+          "improves DME accuracy",
+          "reduces the line-of-sight range"
+        ],
+        "answer": 0
+      },
+      {
+        "n": 49,
+        "q": "Atmospheric noise (static) is greatest in the",
+        "options": [
+          "VHF band",
+          "LF and MF bands",
+          "UHF band",
+          "SHF band"
+        ],
+        "answer": 1
+      },
+      {
+        "n": 50,
+        "q": "An advantage of VHF navigation aids over LF/MF aids is",
+        "options": [
+          "a much longer range at low level",
+          "a ground wave following the earth's curvature",
+          "no dependence on line of sight",
+          "freedom from static and night effect"
+        ],
+        "answer": 3
+      },
+      {
+        "n": 51,
+        "q": "The international VHF distress frequency is",
+        "options": [
+          "118.0 MHz",
+          "123.45 MHz",
+          "121.5 MHz",
+          "243.0 MHz"
+        ],
+        "answer": 2
+      }
+    ]
+  },
+  {
+    "chapter": "radio-pdf-vdf",
+    "title": "2 · Ground D/F (VHF direction finding)",
+    "questions": [
+      {
+        "n": 1,
+        "q": "VDF stands for",
+        "options": [
+          "VOR distance finding",
+          "variable direction fixing",
+          "visual data finder",
+          "VHF direction finding"
+        ],
+        "answer": 3
+      },
+      {
+        "n": 2,
+        "q": "VDF operates in the frequency band",
+        "options": [
+          "190 to 1750 kHz",
+          "118 to 136.975 MHz",
+          "108 to 117.95 MHz",
+          "328.6 to 335.4 MHz"
+        ],
+        "answer": 1
+      },
+      {
+        "n": 3,
+        "q": "In VDF, the bearing is measured by",
+        "options": [
+          "a ground station receiving the aircraft's VHF transmission",
+          "the aircraft receiving a ground beacon",
+          "the aircraft interrogating a transponder",
+          "a radar echo from the aircraft"
+        ],
+        "answer": 0
+      },
+      {
+        "n": 4,
+        "q": "The only airborne equipment needed to obtain a VDF bearing is",
+        "options": [
+          "a VHF transmitter/receiver",
+          "an ADF receiver",
+          "a VOR receiver",
+          "a DME interrogator"
+        ],
+        "answer": 0
+      },
+      {
+        "n": 5,
+        "q": "QDM is",
+        "options": [
+          "the magnetic bearing from the station",
+          "the true bearing from the station",
+          "the true bearing to the station",
+          "the magnetic bearing to the station (zero wind)"
+        ],
+        "answer": 3
+      },
+      {
+        "n": 6,
+        "q": "QDR is",
+        "options": [
+          "the magnetic bearing to the station",
+          "the true bearing from the station",
+          "the true track to the station",
+          "the magnetic bearing from the station"
+        ],
+        "answer": 3
+      },
+      {
+        "n": 7,
+        "q": "QTE is",
+        "options": [
+          "the true bearing from the station",
+          "the magnetic bearing from the station",
+          "the true bearing to the station",
+          "the magnetic bearing to the station"
+        ],
+        "answer": 0
+      },
+      {
+        "n": 8,
+        "q": "QUJ is",
+        "options": [
+          "the true bearing from the station",
+          "the magnetic track to the station",
+          "the magnetic bearing from the station",
+          "the true track to the station"
+        ],
+        "answer": 3
+      },
+      {
+        "n": 9,
+        "q": "If the QDM is 090°, the QDR is",
+        "options": [
+          "000°",
+          "090°",
+          "180°",
+          "270°"
+        ],
+        "answer": 3
+      },
+      {
+        "n": 10,
+        "q": "If the QDR is 225°, the QDM is",
+        "options": [
+          "045°",
+          "135°",
+          "225°",
+          "315°"
+        ],
+        "answer": 0
+      },
+      {
+        "n": 11,
+        "q": "If the QDM is 315°, the QDR is",
+        "options": [
+          "045°",
+          "135°",
+          "225°",
+          "315°"
+        ],
+        "answer": 1
+      },
+      {
+        "n": 12,
+        "q": "If the QDR is 030°, the QDM is",
+        "options": [
+          "030°",
+          "120°",
+          "210°",
+          "300°"
+        ],
+        "answer": 2
+      },
+      {
+        "n": 13,
+        "q": "QDR is 100° and the variation at the station is 5°E. The QTE is",
+        "options": [
+          "095°",
+          "100°",
+          "105°",
+          "110°"
+        ],
+        "answer": 2
+      },
+      {
+        "n": 14,
+        "q": "QDR is 270° and the variation is 8°W. The QTE is",
+        "options": [
+          "262°",
+          "270°",
+          "278°",
+          "282°"
+        ],
+        "answer": 0
+      },
+      {
+        "n": 15,
+        "q": "QDM is 180° and the variation is 4°E. The QUJ is",
+        "options": [
+          "176°",
+          "180°",
+          "184°",
+          "188°"
+        ],
+        "answer": 2
+      },
+      {
+        "n": 16,
+        "q": "QDM is 050° and the variation is 10°W. The QUJ is",
+        "options": [
+          "040°",
+          "050°",
+          "060°",
+          "070°"
+        ],
+        "answer": 0
+      },
+      {
+        "n": 17,
+        "q": "A Class A VDF bearing is accurate to within",
+        "options": [
+          "±2°",
+          "±5°",
+          "±10°",
+          "±15°"
+        ],
+        "answer": 0
+      },
+      {
+        "n": 18,
+        "q": "A Class B VDF bearing is accurate to within",
+        "options": [
+          "±2°",
+          "±5°",
+          "±10°",
+          "±20°"
+        ],
+        "answer": 1
+      },
+      {
+        "n": 19,
+        "q": "A Class C VDF bearing is accurate to within",
+        "options": [
+          "±2°",
+          "±5°",
+          "±10°",
+          "±15°"
+        ],
+        "answer": 2
+      },
+      {
+        "n": 20,
+        "q": "A Class D VDF bearing is one that",
+        "options": [
+          "is accurate to within ±1°",
+          "is less accurate than Class C",
+          "is given as a true bearing",
+          "is obtained by two stations"
+        ],
+        "answer": 1
+      },
+      {
+        "n": 21,
+        "q": "The type of antenna system normally used for VHF direction finding is",
+        "options": [
+          "rotating loop",
+          "horn",
+          "helical",
+          "Adcock"
+        ],
+        "answer": 3
+      },
+      {
+        "n": 22,
+        "q": "The Adcock antenna is used because it",
+        "options": [
+          "receives horizontal polarisation best",
+          "greatly increases the range",
+          "responds to vertically polarised signals and so reduces polarisation error",
+          "amplifies sky waves"
+        ],
+        "answer": 2
+      },
+      {
+        "n": 23,
+        "q": "Polarisation error in VDF is caused by",
+        "options": [
+          "sky wave reflections",
+          "horizontally polarised components in the received signal",
+          "night effect",
+          "DME interference"
+        ],
+        "answer": 1
+      },
+      {
+        "n": 24,
+        "q": "Night effect on VDF bearings is",
+        "options": [
+          "very large at dusk",
+          "greatest at midnight",
+          "only present over the sea",
+          "negligible because VHF is used"
+        ],
+        "answer": 3
+      },
+      {
+        "n": 25,
+        "q": "The range of a VDF station is limited by",
+        "options": [
+          "ground wave attenuation",
+          "ionospheric reflection",
+          "line of sight",
+          "night effect"
+        ],
+        "answer": 2
+      },
+      {
+        "n": 26,
+        "q": "To obtain a VDF bearing the pilot normally",
+        "options": [
+          "transmits for less than one second",
+          "transmits for several seconds, giving the call sign and counting",
+          "selects a transponder code",
+          "tunes the ADF to the station"
+        ],
+        "answer": 1
+      },
+      {
+        "n": 27,
+        "q": "A controller gives a VDF bearing to a pilot as",
+        "options": [
+          "a DME distance in nautical miles",
+          "an SSR code",
+          "a QDM, QDR or other bearing with its class",
+          "a magnetic variation"
+        ],
+        "answer": 2
+      },
+      {
+        "n": 28,
+        "q": "A position fix from VDF can be obtained by",
+        "options": [
+          "a bearing from one station only",
+          "triangulation using bearings from two or more stations",
+          "DME distance only",
+          "an SSR code"
+        ],
+        "answer": 1
+      },
+      {
+        "n": 29,
+        "q": "The minimum number of VDF bearing lines needed to establish a position fix is",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "answer": 1
+      },
+      {
+        "n": 30,
+        "q": "The main advantage of VDF is that",
+        "options": [
+          "no special equipment is needed in the aircraft apart from a VHF radio",
+          "it has unlimited range",
+          "it is not affected by terrain",
+          "it does not require ATC"
+        ],
+        "answer": 0
+      },
+      {
+        "n": 31,
+        "q": "A disadvantage of VDF is that",
+        "options": [
+          "a special airborne receiver is required",
+          "it cannot be used at VHF",
+          "the pilot depends on the ground station and controller workload",
+          "it is greatly affected by static"
+        ],
+        "answer": 2
+      },
+      {
+        "n": 32,
+        "q": "VDF stations are normally operated by",
+        "options": [
+          "airline operations departments",
+          "meteorological offices",
+          "military operators only",
+          "air traffic services"
+        ],
+        "answer": 3
+      },
+      {
+        "n": 33,
+        "q": "VDF can be used for",
+        "options": [
+          "SSR identification",
+          "homing, position fixing and letdown assistance",
+          "weather detection",
+          "RNAV navigation"
+        ],
+        "answer": 1
+      },
+      {
+        "n": 34,
+        "q": "A QDM is the",
+        "options": [
+          "heading to steer to the station in zero wind",
+          "heading to steer away from the station",
+          "true bearing to the station",
+          "true track from the station"
+        ],
+        "answer": 0
+      },
+      {
+        "n": 35,
+        "q": "An aircraft is due west of a VDF station. Ignoring variation, the QDR is approximately",
+        "options": [
+          "090°",
+          "180°",
+          "270°",
+          "360°"
+        ],
+        "answer": 2
+      },
+      {
+        "n": 36,
+        "q": "An aircraft is due south of a VDF station. Ignoring variation, the QDR is approximately",
+        "options": [
+          "000°",
+          "090°",
+          "180°",
+          "270°"
+        ],
+        "answer": 2
+      },
+      {
+        "n": 37,
+        "q": "An aircraft is north-east of a VDF station. Ignoring variation, the QDM is approximately",
+        "options": [
+          "045°",
+          "135°",
+          "225°",
+          "315°"
+        ],
+        "answer": 2
+      },
+      {
+        "n": 38,
+        "q": "When the aircraft is directly over the VDF station, the bearing",
+        "options": [
+          "is 000°",
+          "is the reciprocal of the heading",
+          "is always Class A",
+          "is indeterminate or unreliable"
+        ],
+        "answer": 3
+      },
+      {
+        "n": 39,
+        "q": "The variation used to convert QDR to QTE is that at the",
+        "options": [
+          "aircraft",
+          "mid-point",
+          "destination",
+          "station"
+        ],
+        "answer": 3
+      },
+      {
+        "n": 40,
+        "q": "The bearing on a VDF display is normally shown as",
+        "options": [
+          "a trace or line against a bearing scale",
+          "a digital SSR code",
+          "a DME distance",
+          "a radar echo"
+        ],
+        "answer": 0
+      },
+      {
+        "n": 41,
+        "q": "Which of the following can degrade VDF accuracy?",
+        "options": [
+          "Night effect",
+          "Quadrantal error",
+          "Coastal refraction",
+          "Site error from nearby structures"
+        ],
+        "answer": 3
+      },
+      {
+        "n": 42,
+        "q": "Reflection of VHF signals from terrain and buildings causes",
+        "options": [
+          "multipath errors",
+          "night effect",
+          "quadrantal error",
+          "gyro precession"
+        ],
+        "answer": 0
+      },
+      {
+        "n": 43,
+        "q": "To home to a VDF station, the pilot steers",
+        "options": [
+          "the QDR",
+          "the QDM",
+          "the QTE",
+          "the QNH"
+        ],
+        "answer": 1
+      },
+      {
+        "n": 44,
+        "q": "A pilot who wants a bearing from the station asks for",
+        "options": [
+          "a QNH",
+          "a QFE",
+          "a squawk ident",
+          "a QDM"
+        ],
+        "answer": 3
+      },
+      {
+        "n": 45,
+        "q": "A pilot who is uncertain of position can ask ATC for",
+        "options": [
+          "an ILS approach",
+          "a DME arc",
+          "a weather radar picture",
+          "a VDF fix or steer"
+        ],
+        "answer": 3
+      },
+      {
+        "n": 46,
+        "q": "A VDF bearing gives",
+        "options": [
+          "true north only",
+          "the position of the aircraft relative to the ground station",
+          "the aircraft airspeed",
+          "the relative wind"
+        ],
+        "answer": 1
+      },
+      {
+        "n": 47,
+        "q": "The principle of a VHF direction finder is to",
+        "options": [
+          "measure time of flight",
+          "use Doppler shift from satellites",
+          "compare the signal received at antenna elements to find direction",
+          "measure echo delay"
+        ],
+        "answer": 2
+      },
+      {
+        "n": 48,
+        "q": "Using range = 1.23 x square root of height (ft), the line-of-sight range of a VDF station for an aircraft at 5,000 ft (station at ground level) is about",
+        "options": [
+          "20 NM",
+          "87 NM",
+          "250 NM",
+          "500 NM"
+        ],
+        "answer": 1
+      },
+      {
+        "n": 49,
+        "q": "The relationship between QDM and QDR is that QDR equals QDM",
+        "options": [
+          "plus or minus 90°",
+          "plus or minus 360°",
+          "plus or minus 180°",
+          "unchanged"
+        ],
+        "answer": 2
+      },
+      {
+        "n": 50,
+        "q": "Which Q-code is used for the magnetic bearing of the aircraft from the station?",
+        "options": [
+          "QDR",
+          "QDM",
+          "QTE",
+          "QUJ"
+        ],
+        "answer": 0
+      }
+    ]
+  },
+  {
+    "chapter": "radio-pdf-adf",
+    "title": "3 · ADF and NDB",
+    "questions": [
+      {
+        "n": 1,
+        "q": "ADF stands for",
+        "options": [
+          "Airborne Distance Finder",
+          "Automatic Distance Fix",
+          "Aerial Data Finder",
+          "Automatic Direction Finder"
+        ],
+        "answer": 3
+      },
+      {
+        "n": 2,
+        "q": "An ADF receiver is normally tuned in the range",
+        "options": [
+          "108 to 117.95 MHz",
+          "190 to 1750 kHz",
+          "118 to 136.975 MHz",
+          "962 to 1213 MHz"
+        ],
+        "answer": 1
+      },
+      {
+        "n": 3,
+        "q": "The basic ADF indication is",
+        "options": [
+          "the relative bearing of the station from the aircraft nose",
+          "the magnetic bearing from the station",
+          "the true track to the station",
+          "the distance to the station"
+        ],
+        "answer": 0
+      },
+      {
+        "n": 4,
+        "q": "The tip of the ADF needle points",
+        "options": [
+          "away from the station",
+          "to magnetic north",
+          "to the station",
+          "to true north"
+        ],
+        "answer": 2
+      },
+      {
+        "n": 5,
+        "q": "QDM (magnetic bearing to the station) is obtained from the ADF by adding the relative bearing to the",
+        "options": [
+          "true heading",
+          "compass heading only after variation is applied twice",
+          "drift angle",
+          "magnetic heading"
+        ],
+        "answer": 3
+      },
+      {
+        "n": 6,
+        "q": "Magnetic heading 090° and relative bearing 045°. The QDM is",
+        "options": [
+          "045°",
+          "090°",
+          "135°",
+          "225°"
+        ],
+        "answer": 2
+      },
+      {
+        "n": 7,
+        "q": "Magnetic heading 270° and relative bearing 120°. The QDM is",
+        "options": [
+          "030°",
+          "120°",
+          "150°",
+          "270°"
+        ],
+        "answer": 0
+      },
+      {
+        "n": 8,
+        "q": "Magnetic heading 350° and relative bearing 200°. The QDM is",
+        "options": [
+          "170°",
+          "190°",
+          "200°",
+          "350°"
+        ],
+        "answer": 1
+      },
+      {
+        "n": 9,
+        "q": "Magnetic heading 180° and relative bearing 270°. The QDM is",
+        "options": [
+          "090°",
+          "180°",
+          "270°",
+          "360°"
+        ],
+        "answer": 0
+      },
+      {
+        "n": 10,
+        "q": "Relative bearing 090° and magnetic heading 045°. The QDM is",
+        "options": [
+          "045°",
+          "090°",
+          "135°",
+          "315°"
+        ],
+        "answer": 2
+      },
+      {
+        "n": 11,
+        "q": "Magnetic heading 120° and relative bearing 300°. The QDM is",
+        "options": [
+          "060°",
+          "120°",
+          "240°",
+          "300°"
+        ],
+        "answer": 0
+      },
+      {
+        "n": 12,
+        "q": "The QDM is 135°. The QDR is",
+        "options": [
+          "045°",
+          "135°",
+          "225°",
+          "315°"
+        ],
+        "answer": 3
+      },
+      {
+        "n": 13,
+        "q": "The QDM is 250° and the magnetic heading is 100°. The relative bearing is",
+        "options": [
+          "100°",
+          "150°",
+          "250°",
+          "350°"
+        ],
+        "answer": 1
+      },
+      {
+        "n": 14,
+        "q": "A fixed-card ADF indicator shows",
+        "options": [
+          "the magnetic bearing",
+          "the relative bearing",
+          "the true bearing",
+          "the QDR directly"
+        ],
+        "answer": 1
+      },
+      {
+        "n": 15,
+        "q": "A Radio Magnetic Indicator (RMI) shows",
+        "options": [
+          "the relative bearing only",
+          "the magnetic bearing to the station directly",
+          "the DME distance",
+          "the VOR deviation only"
+        ],
+        "answer": 1
+      },
+      {
+        "n": 16,
+        "q": "The tail of an RMI ADF needle shows",
+        "options": [
+          "the QDM",
+          "the QDR (bearing from the station)",
+          "the relative bearing",
+          "the track error"
+        ],
+        "answer": 1
+      },
+      {
+        "n": 17,
+        "q": "The sense antenna is used to",
+        "options": [
+          "measure distance",
+          "detect polarisation",
+          "transmit the identification",
+          "resolve the 180° ambiguity of the loop"
+        ],
+        "answer": 3
+      },
+      {
+        "n": 18,
+        "q": "The polar diagram of a loop antenna is",
+        "options": [
+          "a circle",
+          "a cardioid",
+          "a figure of eight",
+          "a hemisphere"
+        ],
+        "answer": 2
+      },
+      {
+        "n": 19,
+        "q": "Combining the loop and sense antenna outputs gives a",
+        "options": [
+          "cardioid pattern",
+          "figure of eight pattern",
+          "circular pattern",
+          "elliptical pattern"
+        ],
+        "answer": 0
+      },
+      {
+        "n": 20,
+        "q": "The ADF bearing is found by using",
+        "options": [
+          "the null of the loop antenna pattern",
+          "the maximum of the sense antenna",
+          "the side lobes",
+          "the phase of a 30 Hz signal"
+        ],
+        "answer": 0
+      },
+      {
+        "n": 21,
+        "q": "The beat frequency oscillator (BFO) is selected to",
+        "options": [
+          "improve bearing accuracy",
+          "test the receiver",
+          "change the frequency",
+          "identify an NDB transmitting an unmodulated carrier"
+        ],
+        "answer": 3
+      },
+      {
+        "n": 22,
+        "q": "In the ADF \"ANT\" mode the receiver",
+        "options": [
+          "uses the loop antenna only",
+          "compares the compass and loop",
+          "tests the bearing needle",
+          "gives aural reception only, with no bearing"
+        ],
+        "answer": 3
+      },
+      {
+        "n": 23,
+        "q": "The ADF \"TEST\" function",
+        "options": [
+          "swings the needle to confirm the system is working",
+          "tunes the locator beacons",
+          "switches the display to RMI",
+          "resets the BFO"
+        ],
+        "answer": 0
+      },
+      {
+        "n": 24,
+        "q": "An A2A NDB emission is",
+        "options": [
+          "a carrier modulated with a keyed audio tone for identification",
+          "an unmodulated carrier",
+          "voice only",
+          "a pulse train"
+        ],
+        "answer": 0
+      },
+      {
+        "n": 25,
+        "q": "An N0N NDB emission is",
+        "options": [
+          "a carrier modulated at 1020 Hz",
+          "a voice transmission",
+          "an unmodulated carrier",
+          "a pulse pair"
+        ],
+        "answer": 2
+      },
+      {
+        "n": 26,
+        "q": "NDB identification is given by",
+        "options": [
+          "a numeric code",
+          "a two or three letter Morse code",
+          "a four letter voice message",
+          "a 30 Hz tone"
+        ],
+        "answer": 1
+      },
+      {
+        "n": 27,
+        "q": "Night effect arises because",
+        "options": [
+          "sky waves return after the D layer disappears and interfere with the ground wave",
+          "the ground wave becomes stronger",
+          "the ionosphere is heated",
+          "the NDB power is reduced"
+        ],
+        "answer": 0
+      },
+      {
+        "n": 28,
+        "q": "Night effect results in an ADF needle that",
+        "options": [
+          "stays fixed",
+          "always reverses",
+          "steadily indicates the wrong station",
+          "fluctuates or wanders"
+        ],
+        "answer": 3
+      },
+      {
+        "n": 29,
+        "q": "Coastal refraction",
+        "options": [
+          "absorbs sky waves",
+          "affects only VOR",
+          "is caused by the aircraft structure",
+          "bends the ground wave at a coastline and causes bearing error"
+        ],
+        "answer": 3
+      },
+      {
+        "n": 30,
+        "q": "Quadrantal error is caused by",
+        "options": [
+          "sky waves",
+          "the coastline",
+          "re-radiation of the signal by the aircraft structure",
+          "mountains"
+        ],
+        "answer": 2
+      },
+      {
+        "n": 31,
+        "q": "Quadrantal error is greatest on relative bearings of",
+        "options": [
+          "000°, 090°, 180° and 270°",
+          "000° only",
+          "180° only",
+          "45°, 135°, 225° and 315°"
+        ],
+        "answer": 3
+      },
+      {
+        "n": 32,
+        "q": "Quadrantal error is corrected by",
+        "options": [
+          "swinging the compass",
+          "using DME",
+          "a compensator (corrector) in the ADF",
+          "adjusting the tilt of the antenna"
+        ],
+        "answer": 2
+      },
+      {
+        "n": 33,
+        "q": "In the vicinity of a thunderstorm the ADF needle tends to",
+        "options": [
+          "point directly away from it",
+          "point towards the cumulonimbus cloud or lightning",
+          "remain steady",
+          "reverse direction"
+        ],
+        "answer": 1
+      },
+      {
+        "n": 34,
+        "q": "Precipitation static on the aircraft causes",
+        "options": [
+          "needle wander and noise",
+          "a fixed needle deflection",
+          "loss of DME lock",
+          "no effect"
+        ],
+        "answer": 0
+      },
+      {
+        "n": 35,
+        "q": "Homing to a station in a crosswind with ADF results in",
+        "options": [
+          "a straight track",
+          "a spiral away from the station",
+          "a constant radial",
+          "a curved path to the station"
+        ],
+        "answer": 3
+      },
+      {
+        "n": 36,
+        "q": "Homing means",
+        "options": [
+          "flying a constant magnetic track",
+          "keeping a constant QDR",
+          "maintaining a constant distance",
+          "keeping the ADF needle on the nose (relative bearing 000°)"
+        ],
+        "answer": 3
+      },
+      {
+        "n": 37,
+        "q": "Tracking to an NDB means",
+        "options": [
+          "homing only",
+          "flying a constant heading",
+          "flying a holding pattern",
+          "flying a chosen track to the station by correcting for drift"
+        ],
+        "answer": 3
+      },
+      {
+        "n": 38,
+        "q": "Station passage over an NDB is indicated by",
+        "options": [
+          "a flag appearing",
+          "the needle remaining fixed",
+          "the needle swinging through to the tail",
+          "the DME reading zero"
+        ],
+        "answer": 2
+      },
+      {
+        "n": 39,
+        "q": "The relative bearing changes from 045° to 090° in 6 minutes at constant groundspeed (double the angle on the bow). The time to the station is",
+        "options": [
+          "3 minutes",
+          "6 minutes",
+          "9 minutes",
+          "12 minutes"
+        ],
+        "answer": 1
+      },
+      {
+        "n": 40,
+        "q": "An aircraft is 10 NM from an NDB and 1 NM off track. Using the 1 in 60 rule the track error angle is about",
+        "options": [
+          "0.6°",
+          "1°",
+          "6°",
+          "10°"
+        ],
+        "answer": 2
+      },
+      {
+        "n": 41,
+        "q": "The most reliable ADF bearings in a coastal area are obtained when the signal crosses the coastline",
+        "options": [
+          "at a shallow angle",
+          "only over water",
+          "at about 90°",
+          "only at night"
+        ],
+        "answer": 2
+      },
+      {
+        "n": 42,
+        "q": "The accuracy of an NDB bearing within its promulgated range is normally given as",
+        "options": [
+          "±1°",
+          "±10°",
+          "±0.5°",
+          "±5°"
+        ],
+        "answer": 3
+      },
+      {
+        "n": 43,
+        "q": "The range of an NDB depends mainly on",
+        "options": [
+          "transmitter height",
+          "aircraft altitude only",
+          "transmitter power, frequency and terrain",
+          "the time of year"
+        ],
+        "answer": 2
+      },
+      {
+        "n": 44,
+        "q": "ADF can also be tuned to",
+        "options": [
+          "VOR stations",
+          "DME stations",
+          "commercial AM broadcast stations, with caution",
+          "FM broadcast stations"
+        ],
+        "answer": 2
+      },
+      {
+        "n": 45,
+        "q": "Locator beacons are",
+        "options": [
+          "low-power NDBs associated with the ILS markers",
+          "HF beacons",
+          "DME ground stations",
+          "VOR stations"
+        ],
+        "answer": 0
+      },
+      {
+        "n": 46,
+        "q": "The ADF receiver uses",
+        "options": [
+          "frequency modulated 30 Hz signals",
+          "amplitude modulated signals",
+          "pulse pair signals",
+          "phase shift keyed signals"
+        ],
+        "answer": 1
+      },
+      {
+        "n": 47,
+        "q": "Passing directly over an NDB, the needle",
+        "options": [
+          "may swing erratically in the cone of silence",
+          "is strongest and steady",
+          "locks to 000°",
+          "is replaced by a flag"
+        ],
+        "answer": 0
+      },
+      {
+        "n": 48,
+        "q": "Before using an NDB for navigation, the pilot should",
+        "options": [
+          "check the DME zero",
+          "identify the station by its Morse code",
+          "set the BFO to off only",
+          "select the ANT mode"
+        ],
+        "answer": 1
+      },
+      {
+        "n": 49,
+        "q": "Which ADF presentation needs no mental arithmetic to obtain the QDM?",
+        "options": [
+          "The RMI",
+          "The fixed card indicator",
+          "The relative bearing indicator",
+          "The moving needle without compass"
+        ],
+        "answer": 0
+      },
+      {
+        "n": 50,
+        "q": "An NDB that cannot be positively identified by its Morse code should be",
+        "options": [
+          "used if the needle is steady",
+          "treated as unreliable and not used",
+          "used with the BFO switched on",
+          "used only at night"
+        ],
+        "answer": 1
+      }
+    ]
+  },
+  {
+    "chapter": "radio-pdf-vor",
+    "title": "4 · VOR and Doppler VOR",
+    "questions": [
+      {
+        "n": 1,
+        "q": "VOR operates in the VHF band between",
+        "options": [
+          "100 and 108 MHz",
+          "108 and 117.95 MHz",
+          "118 and 136.975 MHz",
+          "328.6 and 335.4 MHz"
+        ],
+        "answer": 1
+      },
+      {
+        "n": 2,
+        "q": "A VOR radial is",
+        "options": [
+          "a magnetic bearing to the station",
+          "a magnetic bearing from the station",
+          "a true bearing from the station",
+          "a relative bearing"
+        ],
+        "answer": 1
+      },
+      {
+        "n": 3,
+        "q": "A VOR determines the bearing of the aircraft by comparing",
+        "options": [
+          "the amplitude of 90 Hz and 150 Hz tones",
+          "the time of flight of pulse pairs",
+          "the Doppler shift from satellites",
+          "the phase of a 30 Hz reference signal and a 30 Hz variable signal"
+        ],
+        "answer": 3
+      },
+      {
+        "n": 4,
+        "q": "In a conventional VOR (CVOR) the reference phase is",
+        "options": [
+          "30 Hz amplitude modulated and the variable phase is frequency modulated",
+          "90 Hz amplitude modulated and the variable phase is 150 Hz",
+          "30 Hz frequency modulated on a 9960 Hz subcarrier and the variable phase is 30 Hz amplitude modulated",
+          "an unmodulated carrier and the variable phase is a pulse"
+        ],
+        "answer": 2
+      },
+      {
+        "n": 5,
+        "q": "In a Doppler VOR (DVOR) the reference phase is",
+        "options": [
+          "30 Hz frequency modulated and the variable phase is amplitude modulated",
+          "90 Hz amplitude modulated",
+          "30 Hz amplitude modulated and the variable phase is frequency modulated",
+          "a pulse pair"
+        ],
+        "answer": 2
+      },
+      {
+        "n": 6,
+        "q": "The main advantage of DVOR over CVOR is",
+        "options": [
+          "reduced site error from reflections",
+          "greater transmitter power",
+          "an integral DME",
+          "no identification signal required"
+        ],
+        "answer": 0
+      },
+      {
+        "n": 7,
+        "q": "The variable 30 Hz signal of a CVOR is produced by",
+        "options": [
+          "a 30 Hz oscillator only",
+          "a rotating directional (limacon) pattern turning at 30 revolutions per second",
+          "a pulse generator",
+          "sky wave reflection"
+        ],
+        "answer": 1
+      },
+      {
+        "n": 8,
+        "q": "At magnetic north from the VOR station the phase difference between the reference and variable signals is",
+        "options": [
+          "90°",
+          "0°",
+          "180°",
+          "270°"
+        ],
+        "answer": 1
+      },
+      {
+        "n": 9,
+        "q": "On the 090 radial the phase difference between the reference and variable signals is",
+        "options": [
+          "0°",
+          "180°",
+          "270°",
+          "90°"
+        ],
+        "answer": 3
+      },
+      {
+        "n": 10,
+        "q": "VOR identification is given as",
+        "options": [
+          "a three letter Morse code modulated at 1020 Hz",
+          "a Morse code modulated at 1350 Hz",
+          "a two letter code at 400 Hz",
+          "a pulse code at 3000 Hz"
+        ],
+        "answer": 0
+      },
+      {
+        "n": 11,
+        "q": "Night effect on VOR bearings is",
+        "options": [
+          "negligible",
+          "large at dusk",
+          "large at dawn only",
+          "present only over the sea"
+        ],
+        "answer": 0
+      },
+      {
+        "n": 12,
+        "q": "Compared with ADF, a VOR is",
+        "options": [
+          "free from night effect and most static interference",
+          "more affected by static",
+          "more affected by night effect",
+          "equally affected by coastal refraction"
+        ],
+        "answer": 0
+      },
+      {
+        "n": 13,
+        "q": "The VOR receiver compares the phase of",
+        "options": [
+          "90 Hz and 150 Hz signals",
+          "two 30 Hz signals",
+          "1020 Hz and 1350 Hz signals",
+          "1030 MHz and 1090 MHz signals"
+        ],
+        "answer": 1
+      },
+      {
+        "n": 14,
+        "q": "An aircraft is on the 270 radial of a VOR. It is",
+        "options": [
+          "west of the VOR",
+          "east of the VOR",
+          "north of the VOR",
+          "south of the VOR"
+        ],
+        "answer": 0
+      },
+      {
+        "n": 15,
+        "q": "An aircraft is on the 045 radial. The QDM is",
+        "options": [
+          "045°",
+          "135°",
+          "225°",
+          "315°"
+        ],
+        "answer": 2
+      },
+      {
+        "n": 16,
+        "q": "An aircraft heading 090° is on the 090 radial with OBS set to 090°. The indicator shows",
+        "options": [
+          "TO",
+          "OFF",
+          "FROM",
+          "a flag"
+        ],
+        "answer": 2
+      },
+      {
+        "n": 17,
+        "q": "An aircraft is east of the VOR on the 090 radial, heading 270°, with the OBS set to 270°. The indicator shows",
+        "options": [
+          "TO",
+          "FROM",
+          "OFF",
+          "a flag"
+        ],
+        "answer": 0
+      },
+      {
+        "n": 18,
+        "q": "Full-scale deflection of a VOR CDI corresponds to about",
+        "options": [
+          "±2°",
+          "±5°",
+          "±10°",
+          "±15°"
+        ],
+        "answer": 2
+      },
+      {
+        "n": 19,
+        "q": "Each dot on a VOR CDI represents",
+        "options": [
+          "1°",
+          "2°",
+          "5°",
+          "10°"
+        ],
+        "answer": 1
+      },
+      {
+        "n": 20,
+        "q": "At 60 NM from the station, a 1° radial error represents a cross-track distance of about",
+        "options": [
+          "1 NM",
+          "6 NM",
+          "10 NM",
+          "0.1 NM"
+        ],
+        "answer": 0
+      },
+      {
+        "n": 21,
+        "q": "At 30 NM from the station, a full-scale CDI deflection (10°) represents a displacement from the radial of about",
+        "options": [
+          "2.5 NM",
+          "5 NM",
+          "10 NM",
+          "30 NM"
+        ],
+        "answer": 1
+      },
+      {
+        "n": 22,
+        "q": "The cone of confusion is",
+        "options": [
+          "the sector of coverage beyond 100 NM",
+          "the area of coastal refraction",
+          "the sector between two radials",
+          "the area above the station where the VOR signal is unreliable"
+        ],
+        "answer": 3
+      },
+      {
+        "n": 23,
+        "q": "When passing over a VOR the TO/FROM indicator",
+        "options": [
+          "remains at TO",
+          "changes from TO to FROM",
+          "remains at FROM",
+          "stays centred"
+        ],
+        "answer": 1
+      },
+      {
+        "n": 24,
+        "q": "The VOR OFF flag appears when",
+        "options": [
+          "the station identification is received",
+          "the radial is centred",
+          "the aircraft is within 10 NM",
+          "the signal is inadequate or the equipment is unserviceable"
+        ],
+        "answer": 3
+      },
+      {
+        "n": 25,
+        "q": "Reverse sensing occurs when",
+        "options": [
+          "the aircraft heads roughly opposite to the OBS-selected course",
+          "the heading equals the OBS course",
+          "the OBS is set to 360",
+          "DME is used with the VOR"
+        ],
+        "answer": 0
+      },
+      {
+        "n": 26,
+        "q": "With the OBS set to 090° and the aircraft heading 090°, the CDI needle is deflected to the left. The aircraft is",
+        "options": [
+          "to the left of the selected course",
+          "on the selected course",
+          "beyond the station",
+          "to the right of the selected course"
+        ],
+        "answer": 3
+      },
+      {
+        "n": 27,
+        "q": "An aircraft is south of a VOR on the 180 radial and wants to fly inbound. The OBS should be set to",
+        "options": [
+          "180° with a TO indication",
+          "090° with a FROM indication",
+          "270° with a TO indication",
+          "360° with a TO indication"
+        ],
+        "answer": 3
+      },
+      {
+        "n": 28,
+        "q": "A VOT (VOR test facility) normally gives an indication of",
+        "options": [
+          "090° FROM",
+          "000° TO",
+          "360° FROM or 180° TO",
+          "180° FROM"
+        ],
+        "answer": 2
+      },
+      {
+        "n": 29,
+        "q": "The permitted error for a VOT check is",
+        "options": [
+          "±1°",
+          "±4°",
+          "±10°",
+          "±20°"
+        ],
+        "answer": 1
+      },
+      {
+        "n": 30,
+        "q": "The permitted error for an airborne VOR checkpoint is",
+        "options": [
+          "±2°",
+          "±4°",
+          "±6°",
+          "±10°"
+        ],
+        "answer": 2
+      },
+      {
+        "n": 31,
+        "q": "The range of a VOR is limited by",
+        "options": [
+          "ground wave attenuation",
+          "sky wave reflection",
+          "time of day",
+          "line of sight"
+        ],
+        "answer": 3
+      },
+      {
+        "n": 32,
+        "q": "VOR frequencies in the band 108 to 111.975 MHz use",
+        "options": [
+          "odd tenths of a MHz (for example 108.10)",
+          "only whole MHz",
+          "only 0.50 MHz steps",
+          "even tenths of a MHz (for example 108.20)"
+        ],
+        "answer": 3
+      },
+      {
+        "n": 33,
+        "q": "Which of the following frequencies is a VOR?",
+        "options": [
+          "108.20 MHz",
+          "108.10 MHz",
+          "110.30 MHz",
+          "109.50 MHz"
+        ],
+        "answer": 0
+      },
+      {
+        "n": 34,
+        "q": "Which of the following frequencies is an ILS localiser?",
+        "options": [
+          "109.60 MHz",
+          "113.30 MHz",
+          "109.50 MHz",
+          "116.80 MHz"
+        ],
+        "answer": 2
+      },
+      {
+        "n": 35,
+        "q": "VOR site error arises from",
+        "options": [
+          "reflection or re-radiation of the signal from objects near the station",
+          "sky waves",
+          "the aircraft structure",
+          "night effect"
+        ],
+        "answer": 0
+      },
+      {
+        "n": 36,
+        "q": "VOR propagation errors are caused mainly by",
+        "options": [
+          "reflection of the signal from terrain and buildings along the path",
+          "the aircraft structure",
+          "DME interference",
+          "static"
+        ],
+        "answer": 0
+      },
+      {
+        "n": 37,
+        "q": "Errors caused by the aircraft receiver and indicator are called",
+        "options": [
+          "site errors",
+          "propagation errors",
+          "quadrantal errors",
+          "airborne equipment errors"
+        ],
+        "answer": 3
+      },
+      {
+        "n": 38,
+        "q": "Scalloping is",
+        "options": [
+          "night effect on the bearing",
+          "a tilt error in the antenna",
+          "a bearing error with CDI oscillation caused by multipath reflections",
+          "fading of the signal"
+        ],
+        "answer": 2
+      },
+      {
+        "n": 39,
+        "q": "When a VOR and a DME are collocated",
+        "options": [
+          "the DME must be tuned separately",
+          "the DME gives bearing",
+          "the DME has no identification",
+          "the DME channel is selected automatically with the VOR frequency"
+        ],
+        "answer": 3
+      },
+      {
+        "n": 40,
+        "q": "A VORTAC is",
+        "options": [
+          "a VOR collocated with a military TACAN",
+          "a VOR with an ILS",
+          "a VOR with an NDB",
+          "a VOR alone"
+        ],
+        "answer": 0
+      },
+      {
+        "n": 41,
+        "q": "The RMI VOR needle points to",
+        "options": [
+          "the radial",
+          "the deviation",
+          "the VOR station (magnetic bearing to)",
+          "the DME"
+        ],
+        "answer": 2
+      },
+      {
+        "n": 42,
+        "q": "The tail of an RMI VOR needle indicates",
+        "options": [
+          "the QDM",
+          "the relative bearing",
+          "the deviation",
+          "the radial (QDR)"
+        ],
+        "answer": 3
+      },
+      {
+        "n": 43,
+        "q": "The VOR system accuracy is generally taken to be",
+        "options": [
+          "±1°",
+          "±15°",
+          "±5°",
+          "±20°"
+        ],
+        "answer": 2
+      },
+      {
+        "n": 44,
+        "q": "Compared with a CVOR, a DVOR requires",
+        "options": [
+          "a smaller antenna",
+          "no antenna",
+          "no reference signal",
+          "a larger antenna array"
+        ],
+        "answer": 3
+      },
+      {
+        "n": 45,
+        "q": "VOR radials are referenced to",
+        "options": [
+          "true north",
+          "compass north",
+          "grid north",
+          "magnetic north at the station"
+        ],
+        "answer": 3
+      },
+      {
+        "n": 46,
+        "q": "An aircraft is 25 NM from a VOR on the 120 radial. The QDM is",
+        "options": [
+          "060°",
+          "120°",
+          "300°",
+          "240°"
+        ],
+        "answer": 2
+      },
+      {
+        "n": 47,
+        "q": "At 90 NM from a VOR an error of 2° corresponds to a cross-track distance of about",
+        "options": [
+          "1.5 NM",
+          "3 NM",
+          "6 NM",
+          "9 NM"
+        ],
+        "answer": 1
+      },
+      {
+        "n": 48,
+        "q": "The instrument that combines heading with VOR/ILS deviation is the",
+        "options": [
+          "ADF",
+          "HSI",
+          "RMI",
+          "DME indicator"
+        ],
+        "answer": 1
+      },
+      {
+        "n": 49,
+        "q": "A VOR cannot be used reliably",
+        "options": [
+          "overhead the station in the cone of confusion",
+          "at 5,000 ft within range",
+          "when identification is received",
+          "with DME paired"
+        ],
+        "answer": 0
+      },
+      {
+        "n": 50,
+        "q": "Which instrument gives radial information with TO/FROM indication and deviation?",
+        "options": [
+          "The ADF indicator",
+          "The OBS/CDI indicator",
+          "The DME indicator",
+          "The altimeter"
+        ],
+        "answer": 1
+      }
+    ]
+  },
+  {
+    "chapter": "radio-pdf-dme",
+    "title": "5 · DME",
+    "questions": [
+      {
+        "n": 1,
+        "q": "DME measures",
+        "options": [
+          "the bearing to the station",
+          "the ground distance to the station",
+          "the aircraft track",
+          "the slant range to a ground transponder"
+        ],
+        "answer": 3
+      },
+      {
+        "n": 2,
+        "q": "The DME works on the principle of",
+        "options": [
+          "primary radar",
+          "secondary radar (interrogator and transponder)",
+          "Doppler shift",
+          "phase comparison"
+        ],
+        "answer": 1
+      },
+      {
+        "n": 3,
+        "q": "DME operates in the frequency band",
+        "options": [
+          "108 to 117.95 MHz",
+          "328.6 to 335.4 MHz",
+          "962 to 1213 MHz",
+          "1.5 to 2 GHz"
+        ],
+        "answer": 2
+      },
+      {
+        "n": 4,
+        "q": "DME interrogations consist of",
+        "options": [
+          "single pulses",
+          "continuous wave",
+          "frequency modulated carrier",
+          "pairs of pulses"
+        ],
+        "answer": 3
+      },
+      {
+        "n": 5,
+        "q": "The pulse pair spacing of an X-channel DME is",
+        "options": [
+          "12 microseconds",
+          "30 microseconds",
+          "36 microseconds",
+          "50 microseconds"
+        ],
+        "answer": 0
+      },
+      {
+        "n": 6,
+        "q": "The pulse pair spacing of a Y-channel DME is",
+        "options": [
+          "12 microseconds",
+          "30 microseconds",
+          "36 microseconds",
+          "50 microseconds"
+        ],
+        "answer": 2
+      },
+      {
+        "n": 7,
+        "q": "The fixed delay between reception of an interrogation and the DME reply is",
+        "options": [
+          "12 microseconds",
+          "36 microseconds",
+          "50 microseconds",
+          "63 microseconds"
+        ],
+        "answer": 2
+      },
+      {
+        "n": 8,
+        "q": "The frequency difference between the DME interrogation and reply is",
+        "options": [
+          "12 MHz",
+          "63 MHz",
+          "108 MHz",
+          "1 MHz"
+        ],
+        "answer": 1
+      },
+      {
+        "n": 9,
+        "q": "The DME indicator displays",
+        "options": [
+          "ground distance",
+          "the radial",
+          "the true track",
+          "slant range"
+        ],
+        "answer": 3
+      },
+      {
+        "n": 10,
+        "q": "DME slant range error is greatest when the aircraft is",
+        "options": [
+          "far from the station at low altitude",
+          "abeam the station at low altitude",
+          "far from the station at high altitude",
+          "close to the station at high altitude"
+        ],
+        "answer": 3
+      },
+      {
+        "n": 11,
+        "q": "An aircraft is directly above a DME station at 6,076 ft. The DME reads about",
+        "options": [
+          "0 NM",
+          "1 NM",
+          "2 NM",
+          "6 NM"
+        ],
+        "answer": 1
+      },
+      {
+        "n": 12,
+        "q": "An aircraft is directly above a DME station at 12,152 ft. The DME reads about",
+        "options": [
+          "1 NM",
+          "2 NM",
+          "3 NM",
+          "4 NM"
+        ],
+        "answer": 1
+      },
+      {
+        "n": 13,
+        "q": "An aircraft is almost directly above a DME station at 36,000 ft. The DME reads about",
+        "options": [
+          "1.8 NM",
+          "3.6 NM",
+          "5.9 NM",
+          "36 NM"
+        ],
+        "answer": 2
+      },
+      {
+        "n": 14,
+        "q": "Slant range is always",
+        "options": [
+          "less than the ground distance",
+          "equal to the ground distance",
+          "greater than or equal to the ground distance",
+          "equal to the true track distance"
+        ],
+        "answer": 2
+      },
+      {
+        "n": 15,
+        "q": "The time taken for a radio wave to travel 1 NM and back (a radar mile) is",
+        "options": [
+          "6.18 microseconds",
+          "12.36 microseconds",
+          "24.72 microseconds",
+          "1 millisecond"
+        ],
+        "answer": 1
+      },
+      {
+        "n": 16,
+        "q": "The DME ground station identification tone is",
+        "options": [
+          "1020 Hz",
+          "1350 Hz",
+          "400 Hz",
+          "3000 Hz"
+        ],
+        "answer": 1
+      },
+      {
+        "n": 17,
+        "q": "When a VOR and a DME are collocated, the identification is",
+        "options": [
+          "completely different letters",
+          "a DME code only",
+          "given by voice only",
+          "the same three-letter code with a different tone for each"
+        ],
+        "answer": 3
+      },
+      {
+        "n": 18,
+        "q": "A DME ground transponder can normally respond to about",
+        "options": [
+          "10 aircraft",
+          "50 aircraft",
+          "100 aircraft",
+          "1,000 aircraft"
+        ],
+        "answer": 2
+      },
+      {
+        "n": 19,
+        "q": "When first switched on the airborne DME interrogator operates in",
+        "options": [
+          "search mode with a high pulse repetition frequency",
+          "track mode",
+          "memory mode",
+          "standby mode only"
+        ],
+        "answer": 0
+      },
+      {
+        "n": 20,
+        "q": "After locking on, the DME interrogator operates in",
+        "options": [
+          "search mode with a higher repetition frequency",
+          "continuous transmission",
+          "track mode with a reduced pulse repetition frequency",
+          "test mode"
+        ],
+        "answer": 2
+      },
+      {
+        "n": 21,
+        "q": "In track mode the pulse repetition frequency is",
+        "options": [
+          "reduced compared with search mode",
+          "increased compared with search mode",
+          "unchanged",
+          "zero"
+        ],
+        "answer": 0
+      },
+      {
+        "n": 22,
+        "q": "Random jitter of the interrogation pulse spacing is used so that",
+        "options": [
+          "the airborne equipment can recognise its own replies",
+          "power is saved",
+          "the range is increased",
+          "the station can be identified"
+        ],
+        "answer": 0
+      },
+      {
+        "n": 23,
+        "q": "Squitter pulses are transmitted by the ground transponder to",
+        "options": [
+          "identify the station",
+          "maintain a constant transmission rate when there are few interrogations",
+          "detect jamming",
+          "increase the range"
+        ],
+        "answer": 1
+      },
+      {
+        "n": 24,
+        "q": "The DME memory feature",
+        "options": [
+          "holds the last indicated range for about 10 seconds if the signal is lost",
+          "holds the range indefinitely",
+          "holds the range for 1 minute",
+          "clears the display at once"
+        ],
+        "answer": 0
+      },
+      {
+        "n": 25,
+        "q": "The DME groundspeed readout is accurate when the aircraft flies",
+        "options": [
+          "abeam the station",
+          "at 90° to the station radial",
+          "directly towards or away from the station",
+          "in a hold only"
+        ],
+        "answer": 2
+      },
+      {
+        "n": 26,
+        "q": "When the aircraft is abeam the station the DME groundspeed readout is",
+        "options": [
+          "close to zero because the range is not changing",
+          "the true groundspeed",
+          "double the groundspeed",
+          "unreliable but high"
+        ],
+        "answer": 0
+      },
+      {
+        "n": 27,
+        "q": "DME time to station is computed from",
+        "options": [
+          "the altitude",
+          "the heading",
+          "the rate of change of range",
+          "the wind"
+        ],
+        "answer": 2
+      },
+      {
+        "n": 28,
+        "q": "When flying a DME arc the indicated DME range",
+        "options": [
+          "decreases steadily",
+          "increases steadily",
+          "reads zero",
+          "remains constant"
+        ],
+        "answer": 3
+      },
+      {
+        "n": 29,
+        "q": "TACAN is",
+        "options": [
+          "a military UHF navigation aid giving bearing and DME",
+          "a civil VHF navigation aid",
+          "an HF navigation aid",
+          "an NDB variant"
+        ],
+        "answer": 0
+      },
+      {
+        "n": 30,
+        "q": "Civil aircraft can use the TACAN's",
+        "options": [
+          "bearing information",
+          "DME",
+          "identification only",
+          "weather information"
+        ],
+        "answer": 1
+      },
+      {
+        "n": 31,
+        "q": "DME channels X and Y differ in",
+        "options": [
+          "frequency band",
+          "maximum range",
+          "identification tone",
+          "pulse pair spacing"
+        ],
+        "answer": 3
+      },
+      {
+        "n": 32,
+        "q": "When an ILS/DME frequency is selected, the DME channel is",
+        "options": [
+          "selected automatically through frequency pairing",
+          "tuned manually",
+          "not available",
+          "received on HF"
+        ],
+        "answer": 0
+      },
+      {
+        "n": 33,
+        "q": "A commonly quoted DME accuracy is",
+        "options": [
+          "±0.05 NM",
+          "±5 NM",
+          "±10% of the distance",
+          "±0.5 NM or 3% of the distance, whichever is greater"
+        ],
+        "answer": 3
+      },
+      {
+        "n": 34,
+        "q": "The range of DME is limited by",
+        "options": [
+          "line of sight and a design limit of about 199 NM",
+          "ground wave attenuation",
+          "sky wave reflection",
+          "night effect"
+        ],
+        "answer": 0
+      },
+      {
+        "n": 35,
+        "q": "The DME determines distance by measuring",
+        "options": [
+          "the phase difference of two signals",
+          "the Doppler shift",
+          "the time between interrogation and reply minus the fixed delay",
+          "the amplitude of the reply"
+        ],
+        "answer": 2
+      },
+      {
+        "n": 36,
+        "q": "Which of the following does not affect DME?",
+        "options": [
+          "Slant range error",
+          "Multipath",
+          "Night effect",
+          "Transponder delay"
+        ],
+        "answer": 2
+      },
+      {
+        "n": 37,
+        "q": "When the DME transponder is overloaded it",
+        "options": [
+          "shuts down",
+          "transmits only the identification",
+          "stops sending squitter",
+          "reduces its sensitivity and replies to the stronger interrogations"
+        ],
+        "answer": 3
+      },
+      {
+        "n": 38,
+        "q": "DME replies use",
+        "options": [
+          "a different pulse pair spacing",
+          "the same pulse pair spacing as the interrogation",
+          "a single pulse",
+          "continuous wave"
+        ],
+        "answer": 1
+      },
+      {
+        "n": 39,
+        "q": "The pulse width of DME pulses is about",
+        "options": [
+          "0.35 microseconds",
+          "3.5 microseconds",
+          "35 microseconds",
+          "350 microseconds"
+        ],
+        "answer": 1
+      },
+      {
+        "n": 40,
+        "q": "DME antennas are normally",
+        "options": [
+          "horizontally polarised",
+          "vertically polarised",
+          "circularly polarised",
+          "elliptically polarised"
+        ],
+        "answer": 1
+      },
+      {
+        "n": 41,
+        "q": "The 50 microsecond fixed delay is",
+        "options": [
+          "added to the range",
+          "ignored",
+          "doubled",
+          "subtracted by the airborne computer before range is calculated"
+        ],
+        "answer": 3
+      },
+      {
+        "n": 42,
+        "q": "The round trip time for a 60 NM range, excluding the fixed delay, is",
+        "options": [
+          "12.36 microseconds",
+          "74.16 microseconds",
+          "741.6 microseconds",
+          "7,416 microseconds"
+        ],
+        "answer": 2
+      },
+      {
+        "n": 43,
+        "q": "The DME indicator displays distance in",
+        "options": [
+          "degrees",
+          "kilohertz",
+          "percent",
+          "nautical miles"
+        ],
+        "answer": 3
+      },
+      {
+        "n": 44,
+        "q": "An aircraft is flying directly towards a DME at a groundspeed of 120 kt. The DME reading decreases at",
+        "options": [
+          "2 NM per minute",
+          "1 NM per minute",
+          "3 NM per minute",
+          "4 NM per minute"
+        ],
+        "answer": 0
+      },
+      {
+        "n": 45,
+        "q": "An aircraft is flying directly away from a DME at a groundspeed of 240 kt. The DME reading increases at",
+        "options": [
+          "2 NM per minute",
+          "4 NM per minute",
+          "6 NM per minute",
+          "8 NM per minute"
+        ],
+        "answer": 1
+      },
+      {
+        "n": 46,
+        "q": "An aircraft is 30 NM from a DME flying directly towards it at 120 kt. The time to the station is",
+        "options": [
+          "10 minutes",
+          "15 minutes",
+          "20 minutes",
+          "30 minutes"
+        ],
+        "answer": 1
+      },
+      {
+        "n": 47,
+        "q": "The airborne interrogator identifies its own replies by",
+        "options": [
+          "recognising the jitter pattern of its own interrogations",
+          "the frequency of the reply",
+          "the identification tone",
+          "the aircraft altitude"
+        ],
+        "answer": 0
+      },
+      {
+        "n": 48,
+        "q": "A position defined by a VOR radial and a DME range from the same station is called",
+        "options": [
+          "a rho-rho fix",
+          "a theta-theta fix",
+          "a null fix",
+          "a rho-theta fix"
+        ],
+        "answer": 3
+      },
+      {
+        "n": 49,
+        "q": "A position defined by ranges from two DME stations is called",
+        "options": [
+          "a rho-rho fix",
+          "a rho-theta fix",
+          "a theta-theta fix",
+          "a time fix"
+        ],
+        "answer": 0
+      },
+      {
+        "n": 50,
+        "q": "A position defined by radials from two VORs is called",
+        "options": [
+          "a rho-theta fix",
+          "a rho-rho fix",
+          "a range fix",
+          "a theta-theta fix"
+        ],
+        "answer": 3
+      }
+    ]
+  },
+  {
+    "chapter": "radio-pdf-ils",
+    "title": "6 · ILS",
+    "questions": [
+      {
+        "n": 1,
+        "q": "The ILS consists of",
+        "options": [
+          "a VOR, a DME and an NDB",
+          "a primary radar and an SSR",
+          "a localiser, a glide path and marker beacons or DME",
+          "a GPS receiver and SBAS"
+        ],
+        "answer": 2
+      },
+      {
+        "n": 2,
+        "q": "The localiser provides",
+        "options": [
+          "vertical guidance",
+          "distance information",
+          "runway identification only",
+          "azimuth (lateral) guidance"
+        ],
+        "answer": 3
+      },
+      {
+        "n": 3,
+        "q": "The glide path provides",
+        "options": [
+          "lateral guidance",
+          "vertical guidance",
+          "distance information",
+          "weather information"
+        ],
+        "answer": 1
+      },
+      {
+        "n": 4,
+        "q": "The localiser antenna is normally located",
+        "options": [
+          "at the threshold",
+          "300 m beside the runway",
+          "on the glide path",
+          "beyond the stop end of the runway on the extended centreline"
+        ],
+        "answer": 3
+      },
+      {
+        "n": 5,
+        "q": "The glide path antenna is normally located",
+        "options": [
+          "beyond the stop end of the runway",
+          "at the outer marker",
+          "1 km before the threshold",
+          "beside the runway about 300 m beyond the threshold"
+        ],
+        "answer": 3
+      },
+      {
+        "n": 6,
+        "q": "ILS localiser frequencies lie in the band",
+        "options": [
+          "108.10 to 111.95 MHz",
+          "112 to 118 MHz",
+          "118 to 137 MHz",
+          "328 to 335 MHz"
+        ],
+        "answer": 0
+      },
+      {
+        "n": 7,
+        "q": "ILS glide path frequencies lie in the band",
+        "options": [
+          "108 to 112 MHz",
+          "118 to 137 MHz",
+          "328.6 to 335.4 MHz",
+          "960 to 1215 MHz"
+        ],
+        "answer": 2
+      },
+      {
+        "n": 8,
+        "q": "The ILS localiser is modulated with",
+        "options": [
+          "30 Hz tones",
+          "1020 Hz only",
+          "90 Hz and 150 Hz tones",
+          "400 Hz and 1300 Hz"
+        ],
+        "answer": 2
+      },
+      {
+        "n": 9,
+        "q": "On the approach, to the left of the localiser centreline the predominant modulation is",
+        "options": [
+          "150 Hz",
+          "30 Hz",
+          "90 Hz",
+          "1020 Hz"
+        ],
+        "answer": 2
+      },
+      {
+        "n": 10,
+        "q": "On the approach, to the right of the localiser centreline the predominant modulation is",
+        "options": [
+          "90 Hz",
+          "30 Hz",
+          "150 Hz",
+          "1020 Hz"
+        ],
+        "answer": 2
+      },
+      {
+        "n": 11,
+        "q": "Above the glide path the predominant modulation is",
+        "options": [
+          "150 Hz",
+          "30 Hz",
+          "1020 Hz",
+          "90 Hz"
+        ],
+        "answer": 3
+      },
+      {
+        "n": 12,
+        "q": "Below the glide path the predominant modulation is",
+        "options": [
+          "90 Hz",
+          "30 Hz",
+          "150 Hz",
+          "1020 Hz"
+        ],
+        "answer": 2
+      },
+      {
+        "n": 13,
+        "q": "A difference in depth of modulation (DDM) of zero indicates that the aircraft is",
+        "options": [
+          "on the localiser centreline or on the glide path",
+          "far to the left",
+          "in a transmitter fault condition",
+          "at full-scale deflection"
+        ],
+        "answer": 0
+      },
+      {
+        "n": 14,
+        "q": "DDM stands for",
+        "options": [
+          "direction deviation measure",
+          "distance data meter",
+          "directional dual modulation",
+          "difference in depth of modulation"
+        ],
+        "answer": 3
+      },
+      {
+        "n": 15,
+        "q": "The localiser identification is",
+        "options": [
+          "a Morse code on 1350 Hz",
+          "a code beginning with D",
+          "not transmitted",
+          "a three-letter Morse code beginning with the letter I"
+        ],
+        "answer": 3
+      },
+      {
+        "n": 16,
+        "q": "The normal ILS glide path angle is",
+        "options": [
+          "1.5°",
+          "3°",
+          "5°",
+          "7°"
+        ],
+        "answer": 1
+      },
+      {
+        "n": 17,
+        "q": "The localiser course width is normally set between",
+        "options": [
+          "1° and 2°",
+          "3° and 6°",
+          "8° and 10°",
+          "12° and 15°"
+        ],
+        "answer": 1
+      },
+      {
+        "n": 18,
+        "q": "The localiser coverage extends to",
+        "options": [
+          "25 NM within 10° of the centreline",
+          "10 NM within 5° of the centreline",
+          "50 NM within 45° of the centreline",
+          "40 NM within 90° of the centreline"
+        ],
+        "answer": 0
+      },
+      {
+        "n": 19,
+        "q": "Outside 10° of the centreline the localiser coverage extends to 35° at a range of",
+        "options": [
+          "5 NM",
+          "10 NM",
+          "17 NM",
+          "40 NM"
+        ],
+        "answer": 2
+      },
+      {
+        "n": 20,
+        "q": "The glide path coverage extends to",
+        "options": [
+          "8° each side of the centreline to 10 NM",
+          "20° each side to 25 NM",
+          "1° each side to 5 NM",
+          "45° each side to 17 NM"
+        ],
+        "answer": 0
+      },
+      {
+        "n": 21,
+        "q": "Marker beacons transmit on",
+        "options": [
+          "30 MHz",
+          "75 MHz",
+          "108 MHz",
+          "330 MHz"
+        ],
+        "answer": 1
+      },
+      {
+        "n": 22,
+        "q": "The outer marker transmits",
+        "options": [
+          "1300 Hz alternate dots and dashes with an amber light",
+          "3000 Hz dots with a white light",
+          "400 Hz dashes with a blue light",
+          "1020 Hz Morse"
+        ],
+        "answer": 2
+      },
+      {
+        "n": 23,
+        "q": "The middle marker transmits",
+        "options": [
+          "400 Hz dashes with a blue light",
+          "1300 Hz alternate dots and dashes with an amber light",
+          "3000 Hz dots with a white light",
+          "75 Hz dots"
+        ],
+        "answer": 1
+      },
+      {
+        "n": 24,
+        "q": "The inner marker transmits",
+        "options": [
+          "400 Hz dashes with a blue light",
+          "1300 Hz dots and dashes with an amber light",
+          "1020 Hz Morse",
+          "3000 Hz dots with a white light"
+        ],
+        "answer": 3
+      },
+      {
+        "n": 25,
+        "q": "The outer marker is typically located about",
+        "options": [
+          "1 NM from the threshold",
+          "4 NM from the threshold",
+          "10 NM from the threshold",
+          "15 NM from the threshold"
+        ],
+        "answer": 1
+      },
+      {
+        "n": 26,
+        "q": "The middle marker is located about",
+        "options": [
+          "100 m from the threshold",
+          "1,050 m from the threshold",
+          "3,000 m from the threshold",
+          "8,000 m from the threshold"
+        ],
+        "answer": 1
+      },
+      {
+        "n": 27,
+        "q": "The middle marker is positioned approximately at the",
+        "options": [
+          "Category II decision height point",
+          "runway threshold",
+          "Category I decision height point",
+          "stop end"
+        ],
+        "answer": 2
+      },
+      {
+        "n": 28,
+        "q": "The inner marker is associated with",
+        "options": [
+          "the outer marker position",
+          "the Category I decision height",
+          "the Category II decision height region",
+          "the final approach fix"
+        ],
+        "answer": 2
+      },
+      {
+        "n": 29,
+        "q": "A Category I ILS operation has a decision height not lower than",
+        "options": [
+          "200 ft (60 m)",
+          "100 ft (30 m)",
+          "50 ft (15 m)",
+          "0 ft"
+        ],
+        "answer": 0
+      },
+      {
+        "n": 30,
+        "q": "A Category I ILS operation has a runway visual range of not less than",
+        "options": [
+          "200 m",
+          "350 m",
+          "550 m",
+          "800 m"
+        ],
+        "answer": 2
+      },
+      {
+        "n": 31,
+        "q": "A Category II ILS operation has a decision height lower than 200 ft but not lower than",
+        "options": [
+          "50 ft (15 m)",
+          "150 ft (45 m)",
+          "0 ft",
+          "100 ft (30 m)"
+        ],
+        "answer": 3
+      },
+      {
+        "n": 32,
+        "q": "A Category IIIA operation has",
+        "options": [
+          "a decision height of 200 ft and RVR of 550 m",
+          "a decision height lower than 100 ft (30 m) or no decision height, with RVR of not less than 175 m",
+          "no decision height and no RVR limit",
+          "a decision height of 150 ft"
+        ],
+        "answer": 1
+      },
+      {
+        "n": 33,
+        "q": "A Category IIIB operation has",
+        "options": [
+          "a decision height lower than 50 ft (15 m) or no decision height, with RVR less than 175 m but not less than 50 m",
+          "a decision height of 200 ft",
+          "a decision height of 100 ft and RVR of 300 m",
+          "no RVR limit at all"
+        ],
+        "answer": 0
+      },
+      {
+        "n": 34,
+        "q": "A Category IIIC operation has",
+        "options": [
+          "a decision height of 100 ft",
+          "no decision height and no RVR limitation",
+          "a decision height of 200 ft",
+          "RVR of 550 m"
+        ],
+        "answer": 1
+      },
+      {
+        "n": 35,
+        "q": "The ILS reference datum height at the threshold is about",
+        "options": [
+          "0 m",
+          "60 m",
+          "100 m",
+          "15 m (50 ft)"
+        ],
+        "answer": 3
+      },
+      {
+        "n": 36,
+        "q": "For a 3° glide path at a groundspeed of 120 kt, the required rate of descent is about",
+        "options": [
+          "300 ft/min",
+          "400 ft/min",
+          "600 ft/min",
+          "900 ft/min"
+        ],
+        "answer": 2
+      },
+      {
+        "n": 37,
+        "q": "For a 3° glide path at a groundspeed of 140 kt, the required rate of descent is about",
+        "options": [
+          "700 ft/min",
+          "600 ft/min",
+          "500 ft/min",
+          "800 ft/min"
+        ],
+        "answer": 0
+      },
+      {
+        "n": 38,
+        "q": "For a 3° glide path at a groundspeed of 90 kt, the required rate of descent is about",
+        "options": [
+          "300 ft/min",
+          "450 ft/min",
+          "600 ft/min",
+          "900 ft/min"
+        ],
+        "answer": 1
+      },
+      {
+        "n": 39,
+        "q": "False glide paths are found",
+        "options": [
+          "below the true glide path",
+          "above the true glide path at approximately multiples of its angle",
+          "along the localiser",
+          "only near the threshold"
+        ],
+        "answer": 1
+      },
+      {
+        "n": 40,
+        "q": "To avoid capturing a false glide path the aircraft should",
+        "options": [
+          "intercept the glide path from below at the published altitude",
+          "intercept it from above",
+          "ignore the altitude",
+          "use only the autopilot"
+        ],
+        "answer": 0
+      },
+      {
+        "n": 41,
+        "q": "The ILS back beam is",
+        "options": [
+          "the glide path behind the threshold",
+          "the localiser signal radiated behind the antenna, with reverse sensing",
+          "a marker beacon signal",
+          "a DME signal"
+        ],
+        "answer": 1
+      },
+      {
+        "n": 42,
+        "q": "With the localiser needle deflected to the left, the aircraft is",
+        "options": [
+          "to the right of the centreline and should fly left",
+          "to the left of the centreline and should fly right",
+          "on the centreline",
+          "past the threshold"
+        ],
+        "answer": 0
+      },
+      {
+        "n": 43,
+        "q": "The ILS critical area is the area",
+        "options": [
+          "containing the runway markings",
+          "containing the approach lights",
+          "where noise is controlled",
+          "where aircraft and vehicles could disturb the ILS signal"
+        ],
+        "answer": 3
+      },
+      {
+        "n": 44,
+        "q": "During low visibility operations the ILS sensitive area",
+        "options": [
+          "is open to unlimited traffic",
+          "has no restrictions",
+          "is protected only for departures",
+          "is protected from aircraft and vehicle movement"
+        ],
+        "answer": 3
+      },
+      {
+        "n": 45,
+        "q": "As an aircraft approaches the localiser antenna, the CDI sensitivity to a given linear offset",
+        "options": [
+          "increases",
+          "decreases",
+          "remains the same",
+          "becomes zero"
+        ],
+        "answer": 0
+      },
+      {
+        "n": 46,
+        "q": "Automatic landing requires",
+        "options": [
+          "an NDB only",
+          "a VOR only",
+          "a DME arc",
+          "a Category III capable ILS and aircraft system"
+        ],
+        "answer": 3
+      },
+      {
+        "n": 47,
+        "q": "ILS monitors cause the transmission to",
+        "options": [
+          "shut down or change over when errors exceed limits",
+          "never operate",
+          "operate only by pilot request",
+          "operate only at night"
+        ],
+        "answer": 0
+      },
+      {
+        "n": 48,
+        "q": "The usual maximum localiser intercept angle is",
+        "options": [
+          "90°",
+          "about 30°",
+          "180°",
+          "0°"
+        ],
+        "answer": 1
+      },
+      {
+        "n": 49,
+        "q": "DME associated with the ILS gives",
+        "options": [
+          "bearing to the runway",
+          "the identification",
+          "weather information",
+          "distance to the touchdown point or threshold"
+        ],
+        "answer": 3
+      },
+      {
+        "n": 50,
+        "q": "A failure of the ILS signal is shown on the indicator by",
+        "options": [
+          "a warning flag",
+          "DME zero",
+          "loss of the ident only",
+          "a change of lights"
+        ],
+        "answer": 0
+      }
+    ]
+  },
+  {
+    "chapter": "radio-pdf-radar",
+    "title": "7 · Basic radar principles and SSR",
+    "questions": [
+      {
+        "n": 1,
+        "q": "Primary radar determines range by",
+        "options": [
+          "measuring the Doppler shift",
+          "measuring the time between transmission and reception of the echo",
+          "triangulation",
+          "comparing phases"
+        ],
+        "answer": 1
+      },
+      {
+        "n": 2,
+        "q": "The range of a primary radar target is given by",
+        "options": [
+          "speed of light multiplied by the echo time, divided by 2",
+          "speed of light multiplied by the echo time",
+          "speed of light divided by the echo time",
+          "echo time divided by twice the speed of light"
+        ],
+        "answer": 0
+      },
+      {
+        "n": 3,
+        "q": "The time for a radar pulse to travel 1 NM and back (a radar mile) is",
+        "options": [
+          "12.36 microseconds",
+          "6.18 microseconds",
+          "24.7 microseconds",
+          "1 millisecond"
+        ],
+        "answer": 0
+      },
+      {
+        "n": 4,
+        "q": "The maximum unambiguous range in NM is about 81,000 divided by the PRF. For a PRF of 500 pulses per second it is",
+        "options": [
+          "81 NM",
+          "162 NM",
+          "324 NM",
+          "500 NM"
+        ],
+        "answer": 1
+      },
+      {
+        "n": 5,
+        "q": "For a PRF of 1,000 pulses per second the maximum unambiguous range is about",
+        "options": [
+          "40 NM",
+          "81 NM",
+          "162 NM",
+          "300 NM"
+        ],
+        "answer": 1
+      },
+      {
+        "n": 6,
+        "q": "Increasing the PRF",
+        "options": [
+          "increases the maximum unambiguous range",
+          "does not affect the range",
+          "improves the bearing accuracy only",
+          "reduces the maximum unambiguous range"
+        ],
+        "answer": 3
+      },
+      {
+        "n": 7,
+        "q": "The pulse length of a primary radar determines",
+        "options": [
+          "the bearing resolution",
+          "the PRF",
+          "the polarisation",
+          "the range resolution"
+        ],
+        "answer": 3
+      },
+      {
+        "n": 8,
+        "q": "The beamwidth of a primary radar determines",
+        "options": [
+          "the range resolution",
+          "the bearing (azimuth) resolution",
+          "the PRF",
+          "the transmitter power"
+        ],
+        "answer": 1
+      },
+      {
+        "n": 9,
+        "q": "A shorter pulse gives",
+        "options": [
+          "worse range resolution",
+          "no change in resolution",
+          "better range resolution",
+          "a longer maximum range"
+        ],
+        "answer": 2
+      },
+      {
+        "n": 10,
+        "q": "The strength of a primary radar echo depends on",
+        "options": [
+          "the aircraft transponder code",
+          "the transponder altitude data",
+          "the identification tone",
+          "the size, shape and material of the target"
+        ],
+        "answer": 3
+      },
+      {
+        "n": 11,
+        "q": "Primary surveillance radar requires",
+        "options": [
+          "a transponder in the target",
+          "an altitude encoder in the target",
+          "no cooperation from the target",
+          "an identification code"
+        ],
+        "answer": 2
+      },
+      {
+        "n": 12,
+        "q": "Radar generally uses",
+        "options": [
+          "continuous wave transmissions only",
+          "amplitude modulated voice",
+          "pulse transmissions",
+          "HF sky waves"
+        ],
+        "answer": 2
+      },
+      {
+        "n": 13,
+        "q": "Moving target indication (MTI) uses the Doppler principle to",
+        "options": [
+          "remove stationary clutter",
+          "measure altitude",
+          "identify aircraft",
+          "improve range"
+        ],
+        "answer": 0
+      },
+      {
+        "n": 14,
+        "q": "Airborne weather radar normally operates in the",
+        "options": [
+          "L-band",
+          "X-band (about 9 GHz)",
+          "HF band",
+          "VHF band"
+        ],
+        "answer": 1
+      },
+      {
+        "n": 15,
+        "q": "Airborne weather radar mainly detects",
+        "options": [
+          "precipitation (water droplets)",
+          "dry clear-air turbulence",
+          "dry air masses",
+          "wind direction"
+        ],
+        "answer": 0
+      },
+      {
+        "n": 16,
+        "q": "Heavy rain may cause weather radar to show",
+        "options": [
+          "an enhanced picture behind it",
+          "a shadow or apparent gap behind the heavy returns",
+          "no change in the picture",
+          "a reversed picture"
+        ],
+        "answer": 1
+      },
+      {
+        "n": 17,
+        "q": "If the weather radar antenna tilt is set too low, the display will show",
+        "options": [
+          "excessive ground returns",
+          "only weather returns",
+          "no returns",
+          "a reversed image"
+        ],
+        "answer": 0
+      },
+      {
+        "n": 18,
+        "q": "The heaviest precipitation on an airborne weather radar colour display is normally shown in",
+        "options": [
+          "red",
+          "green",
+          "black",
+          "blue"
+        ],
+        "answer": 0
+      },
+      {
+        "n": 19,
+        "q": "SSR stands for",
+        "options": [
+          "Single Sideband Radar",
+          "Standard Surveillance Ranging",
+          "Secondary Surveillance Radar",
+          "Satellite Surveillance Radar"
+        ],
+        "answer": 2
+      },
+      {
+        "n": 20,
+        "q": "The SSR ground interrogator transmits on",
+        "options": [
+          "1090 MHz",
+          "1575 MHz",
+          "962 MHz",
+          "1030 MHz"
+        ],
+        "answer": 3
+      },
+      {
+        "n": 21,
+        "q": "The SSR transponder replies on",
+        "options": [
+          "1030 MHz",
+          "1575 MHz",
+          "1090 MHz",
+          "962 MHz"
+        ],
+        "answer": 2
+      },
+      {
+        "n": 22,
+        "q": "An advantage of SSR over primary radar is that it provides",
+        "options": [
+          "aircraft identity and altitude information with stronger returns",
+          "detection of aircraft without transponders",
+          "weather detection",
+          "detection of terrain"
+        ],
+        "answer": 0
+      },
+      {
+        "n": 23,
+        "q": "Mode A gives",
+        "options": [
+          "pressure altitude",
+          "a 24-bit aircraft address",
+          "airspeed",
+          "a four-digit identity code"
+        ],
+        "answer": 3
+      },
+      {
+        "n": 24,
+        "q": "The number of Mode A codes available is",
+        "options": [
+          "64",
+          "512",
+          "4,096",
+          "10,000"
+        ],
+        "answer": 2
+      },
+      {
+        "n": 25,
+        "q": "The digits used in a Mode A code are",
+        "options": [
+          "0 to 9",
+          "0 to 7",
+          "1 to 8",
+          "0 to 5"
+        ],
+        "answer": 1
+      },
+      {
+        "n": 26,
+        "q": "Mode C gives",
+        "options": [
+          "altitude based on QNH",
+          "radio altitude",
+          "pressure altitude referenced to 1013.25 hPa",
+          "true altitude"
+        ],
+        "answer": 2
+      },
+      {
+        "n": 27,
+        "q": "Mode C altitude information is reported in increments of",
+        "options": [
+          "10 ft",
+          "100 ft",
+          "500 ft",
+          "1,000 ft"
+        ],
+        "answer": 1
+      },
+      {
+        "n": 28,
+        "q": "Mode S uses",
+        "options": [
+          "a 12-bit address",
+          "a four-digit address",
+          "no address",
+          "a unique 24-bit aircraft address"
+        ],
+        "answer": 3
+      },
+      {
+        "n": 29,
+        "q": "An advantage of Mode S is that",
+        "options": [
+          "it has a shorter range",
+          "it gives no altitude",
+          "selective interrogation reduces garbling and allows data link",
+          "it gives no identity"
+        ],
+        "answer": 2
+      },
+      {
+        "n": 30,
+        "q": "The pulse spacing between P1 and P3 for a Mode A interrogation is",
+        "options": [
+          "8 microseconds",
+          "17 microseconds",
+          "21 microseconds",
+          "25 microseconds"
+        ],
+        "answer": 0
+      },
+      {
+        "n": 31,
+        "q": "The pulse spacing between P1 and P3 for a Mode C interrogation is",
+        "options": [
+          "8 microseconds",
+          "17 microseconds",
+          "21 microseconds",
+          "25 microseconds"
+        ],
+        "answer": 2
+      },
+      {
+        "n": 32,
+        "q": "Transponder code 7700 means",
+        "options": [
+          "radio communication failure",
+          "unlawful interference",
+          "normal operation",
+          "emergency"
+        ],
+        "answer": 3
+      },
+      {
+        "n": 33,
+        "q": "Transponder code 7600 means",
+        "options": [
+          "radio communication failure",
+          "emergency",
+          "unlawful interference",
+          "climb clearance"
+        ],
+        "answer": 0
+      },
+      {
+        "n": 34,
+        "q": "Transponder code 7500 means",
+        "options": [
+          "unlawful interference (hijack)",
+          "emergency",
+          "radio failure",
+          "training flight"
+        ],
+        "answer": 0
+      },
+      {
+        "n": 35,
+        "q": "Pressing the IDENT button causes",
+        "options": [
+          "the code to change",
+          "the altitude to be removed",
+          "the transponder to switch off",
+          "a special position identification pulse to be sent for about 20 seconds"
+        ],
+        "answer": 3
+      },
+      {
+        "n": 36,
+        "q": "Garbling is",
+        "options": [
+          "interference from DME",
+          "overlapping of replies from aircraft close together in range",
+          "a fault in the transponder",
+          "loss of altitude data"
+        ],
+        "answer": 1
+      },
+      {
+        "n": 37,
+        "q": "FRUIT is",
+        "options": [
+          "false radar returns from rain",
+          "replies from transponders triggered by interrogations from other radars",
+          "code changes",
+          "altitude errors"
+        ],
+        "answer": 1
+      },
+      {
+        "n": 38,
+        "q": "Side lobe suppression in SSR uses",
+        "options": [
+          "the P2 pulse",
+          "the P3 pulse",
+          "the P1 pulse",
+          "the P4 pulse"
+        ],
+        "answer": 0
+      },
+      {
+        "n": 39,
+        "q": "TCAS operates by interrogating",
+        "options": [
+          "ground-based DMEs",
+          "the SSR transponders of other aircraft",
+          "GPS satellites",
+          "VHF radios"
+        ],
+        "answer": 1
+      },
+      {
+        "n": 40,
+        "q": "A TCAS Traffic Advisory (TA)",
+        "options": [
+          "commands a manoeuvre",
+          "reports weather",
+          "shows the runway",
+          "alerts the crew to potential conflicting traffic"
+        ],
+        "answer": 3
+      },
+      {
+        "n": 41,
+        "q": "A TCAS Resolution Advisory (RA)",
+        "options": [
+          "gives a heading change",
+          "reports a TA only",
+          "gives a vertical manoeuvre command to avoid a conflict",
+          "gives a speed instruction"
+        ],
+        "answer": 2
+      },
+      {
+        "n": 42,
+        "q": "TCAS II resolution advisories are",
+        "options": [
+          "vertical only",
+          "horizontal only",
+          "heading only",
+          "speed only"
+        ],
+        "answer": 0
+      },
+      {
+        "n": 43,
+        "q": "TCAS can detect other aircraft only if they have",
+        "options": [
+          "an ADF receiver",
+          "a VOR receiver",
+          "a working transponder replying to interrogation",
+          "DME equipment"
+        ],
+        "answer": 2
+      },
+      {
+        "n": 44,
+        "q": "TCAS I provides",
+        "options": [
+          "resolution advisories",
+          "traffic advisories only",
+          "weather advisories",
+          "terrain advisories"
+        ],
+        "answer": 1
+      },
+      {
+        "n": 45,
+        "q": "ADS-B extended squitter transmits aircraft position on",
+        "options": [
+          "1030 MHz",
+          "1575 MHz",
+          "121.5 MHz",
+          "1090 MHz"
+        ],
+        "answer": 3
+      },
+      {
+        "n": 46,
+        "q": "If an aircraft transponder fails, ATC may still see the aircraft on",
+        "options": [
+          "SSR code",
+          "Mode C",
+          "Mode S",
+          "primary radar"
+        ],
+        "answer": 3
+      },
+      {
+        "n": 47,
+        "q": "With the transponder switch in the ALT position, the transponder transmits",
+        "options": [
+          "no data",
+          "only the code",
+          "DME range",
+          "Mode C altitude data"
+        ],
+        "answer": 3
+      },
+      {
+        "n": 48,
+        "q": "With the transponder in STBY (standby) mode, the transponder",
+        "options": [
+          "replies with altitude only",
+          "replies with code only",
+          "transmits continuously",
+          "warms up but does not reply"
+        ],
+        "answer": 3
+      },
+      {
+        "n": 49,
+        "q": "To \"squawk\" a code means to",
+        "options": [
+          "set the assigned code on the transponder",
+          "make a radio call on 121.5 MHz",
+          "report position",
+          "reset the altimeter"
+        ],
+        "answer": 0
+      },
+      {
+        "n": 50,
+        "q": "The range of a primary radar is limited mainly by",
+        "options": [
+          "ionospheric reflection",
+          "night effect",
+          "line of sight (radar horizon) and transmitter power",
+          "ground wave attenuation"
+        ],
+        "answer": 2
+      }
+    ]
+  },
+  {
+    "chapter": "radio-pdf-gnss",
+    "title": "8 · GPS / GLONASS (GNSS)",
+    "questions": [
+      {
+        "n": 1,
+        "q": "GNSS stands for",
+        "options": [
+          "Ground Navigation Signal System",
+          "Global Navigation Satellite System",
+          "Global Network Signal Service",
+          "General Navigation Standard System"
+        ],
+        "answer": 1
+      },
+      {
+        "n": 2,
+        "q": "The nominal GPS constellation consists of at least",
+        "options": [
+          "12 satellites",
+          "18 satellites",
+          "24 satellites",
+          "36 satellites"
+        ],
+        "answer": 2
+      },
+      {
+        "n": 3,
+        "q": "The GPS satellites are arranged in",
+        "options": [
+          "3 orbital planes",
+          "4 orbital planes",
+          "6 orbital planes",
+          "12 orbital planes"
+        ],
+        "answer": 2
+      },
+      {
+        "n": 4,
+        "q": "The inclination of GPS orbits to the equator is about",
+        "options": [
+          "0°",
+          "28°",
+          "55°",
+          "90°"
+        ],
+        "answer": 2
+      },
+      {
+        "n": 5,
+        "q": "The GPS satellites orbit at an altitude of about",
+        "options": [
+          "2,020 km",
+          "12,000 km",
+          "20,200 km",
+          "35,800 km"
+        ],
+        "answer": 2
+      },
+      {
+        "n": 6,
+        "q": "The orbital period of a GPS satellite is about",
+        "options": [
+          "24 hours",
+          "12 hours",
+          "90 minutes",
+          "6 hours"
+        ],
+        "answer": 1
+      },
+      {
+        "n": 7,
+        "q": "A GPS receiver determines its position by",
+        "options": [
+          "measuring the bearing to satellites",
+          "using Doppler shift from ground stations",
+          "measuring pseudoranges to at least four satellites",
+          "comparing VOR radials"
+        ],
+        "answer": 2
+      },
+      {
+        "n": 8,
+        "q": "Four satellites are needed for a 3D fix because",
+        "options": [
+          "there are two position unknowns plus altitude",
+          "there are three position unknowns plus the receiver clock error",
+          "velocity must be found",
+          "of redundancy only"
+        ],
+        "answer": 1
+      },
+      {
+        "n": 9,
+        "q": "The minimum number of satellites needed for a 2D fix when altitude is known is",
+        "options": [
+          "three",
+          "two",
+          "four",
+          "one"
+        ],
+        "answer": 0
+      },
+      {
+        "n": 10,
+        "q": "RAIM fault detection needs a minimum of",
+        "options": [
+          "three satellites",
+          "four satellites only",
+          "two satellites",
+          "five satellites (or four plus barometric aiding)"
+        ],
+        "answer": 3
+      },
+      {
+        "n": 11,
+        "q": "Fault detection and exclusion (FDE) needs a minimum of",
+        "options": [
+          "four satellites",
+          "five satellites",
+          "three satellites",
+          "six satellites"
+        ],
+        "answer": 3
+      },
+      {
+        "n": 12,
+        "q": "RAIM stands for",
+        "options": [
+          "Radio Altimeter Integrity Monitoring",
+          "Range And Integrity Measurement",
+          "Receiver Autonomous Integrity Monitoring",
+          "Remote Airborne Integrity Monitor"
+        ],
+        "answer": 2
+      },
+      {
+        "n": 13,
+        "q": "The datum used by GPS is",
+        "options": [
+          "WGS-84",
+          "PZ-90",
+          "NAD27",
+          "ED50"
+        ],
+        "answer": 0
+      },
+      {
+        "n": 14,
+        "q": "The datum used by GLONASS is",
+        "options": [
+          "WGS-84",
+          "NAD27",
+          "PZ-90",
+          "ED50"
+        ],
+        "answer": 2
+      },
+      {
+        "n": 15,
+        "q": "The GPS civil C/A code is transmitted on",
+        "options": [
+          "L2 only",
+          "L1 (1575.42 MHz)",
+          "1090 MHz",
+          "1030 MHz"
+        ],
+        "answer": 1
+      },
+      {
+        "n": 16,
+        "q": "The GPS P(Y) code is",
+        "options": [
+          "available to all civil users",
+          "a voice code",
+          "transmitted on 1090 MHz",
+          "encrypted for authorised users"
+        ],
+        "answer": 3
+      },
+      {
+        "n": 17,
+        "q": "Selective Availability was",
+        "options": [
+          "a feature that is still active today",
+          "a military encryption",
+          "a deliberate degradation of civil GPS accuracy, switched off in 2000",
+          "a RAIM function"
+        ],
+        "answer": 2
+      },
+      {
+        "n": 18,
+        "q": "The largest source of GPS error is normally",
+        "options": [
+          "ionospheric delay",
+          "satellite clock error",
+          "receiver noise",
+          "multipath"
+        ],
+        "answer": 0
+      },
+      {
+        "n": 19,
+        "q": "A dual-frequency receiver can",
+        "options": [
+          "correct for ionospheric delay",
+          "improve the VHF range",
+          "remove clock errors",
+          "decode DME"
+        ],
+        "answer": 0
+      },
+      {
+        "n": 20,
+        "q": "DOP (dilution of precision) is",
+        "options": [
+          "a measure of Doppler shift",
+          "a measure of the effect of satellite geometry on accuracy",
+          "a measure of signal power",
+          "the number of satellites in view"
+        ],
+        "answer": 1
+      },
+      {
+        "n": 21,
+        "q": "The best satellite geometry for accuracy is when the satellites are",
+        "options": [
+          "widely spread across the sky",
+          "clustered together",
+          "all near the horizon",
+          "all overhead"
+        ],
+        "answer": 0
+      },
+      {
+        "n": 22,
+        "q": "Multipath error is caused by",
+        "options": [
+          "reflection of the satellite signal before it reaches the antenna",
+          "ionospheric delay",
+          "satellite clock error",
+          "poor geometry"
+        ],
+        "answer": 0
+      },
+      {
+        "n": 23,
+        "q": "GPS satellites carry",
+        "options": [
+          "quartz clocks",
+          "atomic clocks",
+          "mechanical clocks",
+          "no clocks"
+        ],
+        "answer": 1
+      },
+      {
+        "n": 24,
+        "q": "The GPS control segment consists of",
+        "options": [
+          "a master control station and monitor stations",
+          "a fleet of aircraft",
+          "ILS transmitters",
+          "airport beacons"
+        ],
+        "answer": 0
+      },
+      {
+        "n": 25,
+        "q": "The GPS navigation message contains",
+        "options": [
+          "weather information",
+          "runway data",
+          "ephemeris, clock corrections and almanac data",
+          "map data"
+        ],
+        "answer": 2
+      },
+      {
+        "n": 26,
+        "q": "The almanac gives",
+        "options": [
+          "approximate orbit data for all satellites",
+          "precise orbit data for one satellite",
+          "a weather forecast",
+          "the aircraft position"
+        ],
+        "answer": 0
+      },
+      {
+        "n": 27,
+        "q": "The ephemeris gives",
+        "options": [
+          "approximate data for all satellites",
+          "the precise orbit of the transmitting satellite",
+          "the satellite health only",
+          "the receiver position"
+        ],
+        "answer": 1
+      },
+      {
+        "n": 28,
+        "q": "The signal travel time from a GPS satellite to the earth is about",
+        "options": [
+          "0.007 seconds",
+          "0.07 seconds",
+          "0.7 seconds",
+          "7 seconds"
+        ],
+        "answer": 1
+      },
+      {
+        "n": 29,
+        "q": "GPS signals are",
+        "options": [
+          "vertically polarised",
+          "right-hand circularly polarised",
+          "horizontally polarised",
+          "linearly polarised"
+        ],
+        "answer": 1
+      },
+      {
+        "n": 30,
+        "q": "SBAS stands for",
+        "options": [
+          "Standard Beam Antenna System",
+          "Satellite-Based Augmentation System",
+          "Satellite Bearing And Speed",
+          "Space Beacon Alert System"
+        ],
+        "answer": 1
+      },
+      {
+        "n": 31,
+        "q": "GAGAN is",
+        "options": [
+          "India's satellite-based augmentation system",
+          "an Indian satellite constellation giving global coverage",
+          "a GLONASS ground station",
+          "a European augmentation system"
+        ],
+        "answer": 0
+      },
+      {
+        "n": 32,
+        "q": "NavIC (IRNSS) is",
+        "options": [
+          "India's regional navigation satellite system",
+          "a global constellation of 24 satellites",
+          "an American augmentation system",
+          "a European constellation"
+        ],
+        "answer": 0
+      },
+      {
+        "n": 33,
+        "q": "GBAS is",
+        "options": [
+          "a global beacon aviation system",
+          "a GPS bearing and speed unit",
+          "a Galileo broadcast service",
+          "a ground-based augmentation system"
+        ],
+        "answer": 3
+      },
+      {
+        "n": 34,
+        "q": "EGNOS is",
+        "options": [
+          "the American SBAS",
+          "the Indian SBAS",
+          "the Russian SBAS",
+          "the European SBAS"
+        ],
+        "answer": 3
+      },
+      {
+        "n": 35,
+        "q": "The nominal GLONASS constellation consists of",
+        "options": [
+          "24 satellites in 6 orbital planes",
+          "12 satellites in 2 orbital planes",
+          "24 satellites in 3 orbital planes",
+          "30 satellites in 3 orbital planes"
+        ],
+        "answer": 2
+      },
+      {
+        "n": 36,
+        "q": "The GLONASS satellites orbit at an altitude of about",
+        "options": [
+          "12,000 km",
+          "19,100 km",
+          "20,200 km",
+          "35,800 km"
+        ],
+        "answer": 1
+      },
+      {
+        "n": 37,
+        "q": "The inclination of GLONASS orbits is about",
+        "options": [
+          "55°",
+          "56°",
+          "64.8°",
+          "90°"
+        ],
+        "answer": 2
+      },
+      {
+        "n": 38,
+        "q": "Traditional GLONASS signals are separated by",
+        "options": [
+          "frequency (each satellite uses its own frequency)",
+          "a unique spread code on a common frequency",
+          "time slots",
+          "polarisation"
+        ],
+        "answer": 0
+      },
+      {
+        "n": 39,
+        "q": "Galileo is",
+        "options": [
+          "the European global navigation satellite system",
+          "the Russian system",
+          "the Chinese system",
+          "the Indian system"
+        ],
+        "answer": 0
+      },
+      {
+        "n": 40,
+        "q": "BeiDou is",
+        "options": [
+          "the European system",
+          "the Russian system",
+          "the Chinese navigation satellite system",
+          "the American system"
+        ],
+        "answer": 2
+      },
+      {
+        "n": 41,
+        "q": "A main advantage of GNSS is",
+        "options": [
+          "immunity to interference",
+          "independence from satellites",
+          "no need for a receiver antenna",
+          "global, all-weather coverage with good accuracy"
+        ],
+        "answer": 3
+      },
+      {
+        "n": 42,
+        "q": "A main disadvantage of GNSS is",
+        "options": [
+          "short range",
+          "night effect",
+          "dependence on ground wave",
+          "susceptibility to interference and jamming"
+        ],
+        "answer": 3
+      },
+      {
+        "n": 43,
+        "q": "The altitude given directly by GPS is referenced to",
+        "options": [
+          "mean sea level exactly",
+          "the WGS-84 ellipsoid",
+          "pressure altitude",
+          "the QNH"
+        ],
+        "answer": 1
+      },
+      {
+        "n": 44,
+        "q": "GPS time",
+        "options": [
+          "is the same as UTC always",
+          "is local time",
+          "is based on solar time",
+          "is not adjusted for leap seconds"
+        ],
+        "answer": 3
+      },
+      {
+        "n": 45,
+        "q": "For IFR use of GPS with older equipment, RAIM availability",
+        "options": [
+          "is not needed",
+          "is checked by the DME",
+          "must be checked or predicted before flight",
+          "is automatic and never needed"
+        ],
+        "answer": 2
+      },
+      {
+        "n": 46,
+        "q": "LPV approaches provide",
+        "options": [
+          "lateral guidance only from an NDB",
+          "vertical guidance from a VOR",
+          "guidance from DME only",
+          "lateral and vertical guidance using SBAS"
+        ],
+        "answer": 3
+      },
+      {
+        "n": 47,
+        "q": "RNP stands for",
+        "options": [
+          "Radio Navigation Procedure",
+          "Range Navigation Point",
+          "Remote Navigation Position",
+          "Required Navigation Performance"
+        ],
+        "answer": 3
+      },
+      {
+        "n": 48,
+        "q": "The time a receiver takes to obtain its first position after switch-on is called",
+        "options": [
+          "almanac delay",
+          "time to first fix",
+          "ephemeris lag",
+          "ionospheric lag"
+        ],
+        "answer": 1
+      },
+      {
+        "n": 49,
+        "q": "HDOP is",
+        "options": [
+          "height data of position",
+          "high Doppler offset",
+          "horizontal distance of position",
+          "horizontal dilution of precision"
+        ],
+        "answer": 3
+      },
+      {
+        "n": 50,
+        "q": "GPS uses ranging based on",
+        "options": [
+          "two-way pulse delay",
+          "Doppler shift",
+          "phase of 30 Hz signals",
+          "one-way timing of signals from satellites"
+        ],
+        "answer": 3
+      },
+      {
+        "n": 51,
+        "q": "The GPS satellites transmit the navigation message at about",
+        "options": [
+          "50 kilobits per second",
+          "5 megabits per second",
+          "500 bits per second",
+          "50 bits per second"
+        ],
+        "answer": 3
+      },
+      {
+        "n": 52,
+        "q": "A GPS receiver clock is normally",
+        "options": [
+          "a quartz clock corrected using satellite signals",
+          "an atomic clock",
+          "a mechanical clock",
+          "not required"
+        ],
+        "answer": 0
+      }
+    ]
+  }
+]
