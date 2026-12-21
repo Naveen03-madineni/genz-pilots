@@ -18,7 +18,7 @@ from exams.question_data import (
     ar_chapter,
 )
 
-BANK_REVISION = "2026-12-21-radio-pdf-bank"
+BANK_REVISION = "2026-12-21-gennav-pdf-bank"
 
 
 def spread_correct_answers(questions):

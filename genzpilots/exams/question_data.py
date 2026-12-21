@@ -98,24 +98,7 @@ RAI_CHAPTERS = [
 ]
 
 # CAR Series B Part VI, 16 June 2011 — Air Navigation syllabus headings.
-NAV_CHAPTERS = [
-    {"id": "basics", "name": "1a · Basics of navigation", "part": "general"},
-    {"id": "compasses", "name": "1b · Magnetism and compasses", "part": "instruments"},
-    {"id": "charts", "name": "1c · Charts", "part": "general"},
-    {"id": "dr", "name": "1d · Dead reckoning", "part": "general"},
-    {"id": "inflight", "name": "1e · In-flight navigation", "part": "general"},
-    {"id": "efis", "name": "1f · EFIS", "part": "instruments"},
-    {"id": "fms", "name": "1g · Flight management system", "part": "instruments"},
-    {"id": "gpws", "name": "1h · GPWS", "part": "instruments"},
-    {"id": "tcas", "name": "1i · TCAS", "part": "instruments"},
-    {"id": "mass-balance", "name": "2 · Mass and balance", "part": "general"},
-    {"id": "takeoff", "name": "3 · Take-off and accelerate-stop", "part": "general"},
-    {"id": "climb-cruise", "name": "3 · Climb and cruise", "part": "general"},
-    {"id": "descent", "name": "3 · Descent and landing", "part": "general"},
-    {"id": "flight-plan", "name": "4 · Flight planning and monitoring", "part": "general"},
-    {"id": "radio-aids", "name": "4 · Radio navigation aids", "part": "radio"},
-    {"id": "jet-plan", "name": "4 · Jet planning, PET, PSR and ETOPS", "part": "general"},
-]
+NAV_CHAPTERS = []
 
 NAV_PARTS = [
     {
@@ -2808,6 +2791,16 @@ from exams.radio_question_data import RADIO_PDF_CHAPTERS, RADIO_PDF_QUESTIONS
 
 RAI_CHAPTERS[1:1] = RADIO_PDF_CHAPTERS
 QUESTIONS["radio-aids"].extend(RADIO_PDF_QUESTIONS)
+
+from exams.gennav_question_data import GENNAV_CHAPTERS, GENNAV_QUESTIONS
+
+NAV_CHAPTERS[:] = GENNAV_CHAPTERS + list(NAV_CHAPTERS)
+QUESTIONS["air-navigation"] = [
+    question
+    for question in QUESTIONS["air-navigation"]
+    if str(question.get("chapter") or "").startswith("inst-")
+]
+QUESTIONS["air-navigation"].extend(GENNAV_QUESTIONS)
 
 from exams.atpl_question_data import ATPL_CHAPTERS, ATPL_QUESTIONS, ATPL_SUBJECTS
 

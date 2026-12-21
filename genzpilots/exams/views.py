@@ -800,7 +800,7 @@ def chapters(request, slug):
         elif slug == "air-navigation":
             hint = (
                 "Air Navigation has three DGCA parts: General Navigation, Aircraft Instruments and Radio Navigation. "
-                "Open Aircraft Instruments for the instrument chapters and the separate Calculations set."
+                "General Navigation uses chapters 1 to 16. Aircraft Instruments includes the separate Calculations set."
             )
         elif slug == "radio-aids":
             hint = (

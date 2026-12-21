@@ -643,9 +643,6 @@ async function openNavPart(partId) {
     radioChapters
       .filter((ch) => String(ch.id).startsWith("radio-pdf-"))
       .forEach((ch) => rows.push(chapterCard("radio-aids", ch)));
-    (data.chapters || [])
-      .filter((ch) => ch.part === "radio")
-      .forEach((ch) => rows.push(chapterCard("air-navigation", ch)));
     radioChapters
       .filter((ch) => !String(ch.id).startsWith("radio-pdf-"))
       .forEach((ch) => rows.push(chapterCard("radio-aids", ch)));
