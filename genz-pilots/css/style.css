@@ -2313,3 +2313,26 @@ body:has(#screen-quiz.active) #quizPrev {
   border: 1px solid #e4ebf3;
   font-family: "Manrope", sans-serif;
 }
+
+#screen-mocks .back-link,
+#screen-mocks .kicker,
+#screen-mocks .hero-title,
+#screen-mocks .hero-sub,
+#screen-mocks .subject,
+#screen-mocks .subject strong,
+#screen-mocks .subject p,
+#screen-mocks .avatar {
+  font-weight: 800;
+}
+
+#screen-mocks .kicker,
+#screen-mocks .hero-title,
+#screen-mocks .hero-sub {
+  color: #ffffff;
+  text-shadow: 0 2px 10px rgba(4, 20, 40, 0.55);
+}
+
+#screen-mocks .hero-sub {
+  font-size: 15px;
+  line-height: 1.5;
+}
