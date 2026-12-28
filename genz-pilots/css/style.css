@@ -2336,3 +2336,13 @@ body:has(#screen-quiz.active) #quizPrev {
   font-size: 15px;
   line-height: 1.5;
 }
+
+#screen-chapters .hero-sub,
+#screen-chapter-sets .hero-sub,
+#screen-brief .hero-sub {
+  color: #ffffff;
+  font-weight: 800;
+  font-size: 15px;
+  line-height: 1.5;
+  text-shadow: 0 2px 10px rgba(4, 20, 40, 0.55);
+}
