@@ -808,7 +808,8 @@ def chapters(request, slug):
             )
         elif slug == "tech-general":
             hint = (
-                "Practice this subject here. Question counts are from the live bank. "
+                "Technical General chapters: aerodynamics, engines, propeller, systems, "
+                "structures, stability and limitations. Counts are from the live bank. "
                 "Verified = audit passed."
             )
         full = exam_meta(slug, total, full=True, subject_duration=subject.duration)

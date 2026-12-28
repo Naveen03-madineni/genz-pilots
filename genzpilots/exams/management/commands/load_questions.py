@@ -15,10 +15,11 @@ from exams.question_data import (
     QUESTIONS,
     RAI_CHAPTERS,
     SUBJECTS,
+    TG_CHAPTERS,
     ar_chapter,
 )
 
-BANK_REVISION = "2026-12-21-radio-pdf-only"
+BANK_REVISION = "2026-12-28-tg-pdf-500"
 
 
 def spread_correct_answers(questions):
@@ -45,7 +46,7 @@ def spread_correct_answers(questions):
 
 CHAPTER_TITLES = {
     c["id"]: c["name"]
-    for c in AR_CHAPTERS + MET_CHAPTERS + NAV_CHAPTERS + RAI_CHAPTERS
+    for c in AR_CHAPTERS + MET_CHAPTERS + NAV_CHAPTERS + RAI_CHAPTERS + TG_CHAPTERS
 }
 for _chapters in ATPL_CHAPTERS.values():
     for _chapter in _chapters:
