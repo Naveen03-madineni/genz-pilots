@@ -2144,8 +2144,7 @@ body:has(#screen-quiz.active) #quizSubject,
 body:has(#screen-quiz.active) .exam-status,
 body:has(#screen-quiz.active) .legend-title,
 body:has(#screen-quiz.active) .exam-note {
-  color: #142033;
-  font-weight: 800;
+  color: #5c6b7a;
 }
 
 .q-card {
@@ -2315,29 +2314,7 @@ body:has(#screen-quiz.active) #quizPrev {
   font-family: "Manrope", sans-serif;
 }
 
-#screen-mocks .back-link,
-#screen-mocks .kicker,
-#screen-mocks .hero-title,
 #screen-mocks .hero-sub,
-#screen-mocks .subject,
-#screen-mocks .subject strong,
-#screen-mocks .subject p,
-#screen-mocks .avatar {
-  font-weight: 800;
-}
-
-#screen-mocks .kicker,
-#screen-mocks .hero-title,
-#screen-mocks .hero-sub {
-  color: #ffffff;
-  text-shadow: 0 2px 10px rgba(4, 20, 40, 0.55);
-}
-
-#screen-mocks .hero-sub {
-  font-size: 15px;
-  line-height: 1.5;
-}
-
 #screen-chapters .hero-sub,
 #screen-chapter-sets .hero-sub,
 #screen-brief .hero-sub {
@@ -2346,42 +2323,4 @@ body:has(#screen-quiz.active) #quizPrev {
   font-size: 15px;
   line-height: 1.5;
   text-shadow: 0 2px 10px rgba(4, 20, 40, 0.55);
-}
-
-.hero-sub,
-.section-note,
-.hello,
-.empty,
-.switch-auth,
-#auditMeta {
-  color: #ffffff;
-  font-weight: 800;
-  text-shadow: 0 2px 10px rgba(4, 20, 40, 0.55);
-}
-
-.hero-sub,
-.section-note {
-  font-size: 15px;
-  line-height: 1.5;
-}
-
-.screen:not(#screen-quiz) .kicker {
-  color: #ffffff;
-  font-weight: 800;
-  text-shadow: 0 2px 10px rgba(4, 20, 40, 0.55);
-}
-
-.subject p,
-.history-item .explain,
-.card .explain,
-.public-block .explain,
-.public-block p,
-.hub-box p,
-.profile-row span,
-.legend-title,
-.exam-status,
-.exam-note,
-#quizSubject {
-  color: #142033;
-  font-weight: 800;
 }
