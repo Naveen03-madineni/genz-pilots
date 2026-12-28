@@ -18,7 +18,7 @@ from django.views.decorators.http import require_GET, require_http_methods, requ
 from exams.lesson import explanation_payload
 from exams.met_question_data import MET_CHAPTERS
 from exams.atpl_question_data import ATPL_CHAPTERS
-from exams.question_data import AR_CHAPTERS, NAV_CHAPTERS, NAV_PARTS, RAI_CHAPTERS, TG_CHAPTERS
+from exams.question_data import AR_CHAPTERS, NAV_CHAPTERS, NAV_PARTS, RAI_CHAPTERS, TG_CHAPTERS, TG_PARTS
 
 CHAPTERS_BY_SUBJECT = {
     "air-regulations": AR_CHAPTERS,
@@ -756,6 +756,13 @@ def chapters(request, slug):
             if item["id"] == "_all":
                 count = total
                 verified = total_verified
+            elif item["id"] == "tg-calculations":
+                count = sum(
+                    n for slug, n in count_map.items() if str(slug).startswith("tg-calc-")
+                )
+                verified = sum(
+                    n for slug, n in verified_map.items() if str(slug).startswith("tg-calc-")
+                )
             else:
                 count = count_map.get(item["id"], 0)
                 verified = verified_map.get(item["id"], 0)
@@ -808,9 +815,8 @@ def chapters(request, slug):
             )
         elif slug == "tech-general":
             hint = (
-                "Technical General chapters: aerodynamics, engines, propeller, systems, "
-                "structures, stability and limitations. Counts are from the live bank. "
-                "Verified = audit passed."
+                "Technical General has two parts: chapter-wise theory, and Calculations. "
+                "Counts are from the live bank. Verified = audit passed."
             )
         full = exam_meta(slug, total, full=True, subject_duration=subject.duration)
         payload = {
@@ -836,6 +842,15 @@ def chapters(request, slug):
                 parts.append({**part, "count": count})
             payload["parts"] = parts
             payload["radioSubjectId"] = "radio-aids"
+        elif slug == "tech-general":
+            calc_count = next(
+                (row["count"] for row in rows if row["id"] == "tg-calculations"),
+                0,
+            )
+            payload["parts"] = [
+                {**TG_PARTS[0], "count": total - calc_count},
+                {**TG_PARTS[1], "count": calc_count},
+            ]
         return JsonResponse(payload)
     total = subject.questions.count()
     total_verified = subject.questions.filter(audit_results__status=AuditResult.STATUS_VERIFIED).distinct().count()
@@ -884,7 +899,12 @@ def paper(request, slug):
     chapter = request.GET.get("chapter") or ""
     questions = subject.questions.all()
     title = subject.name
-    if chapter and chapter != "_all":
+    if chapter == "tg-calculations":
+        questions = questions.filter(chapter_slug__startswith="tg-calc-")
+        title = "Calculations"
+        questions = list(questions.order_by("id"))
+        sitting = exam_meta(slug, len(questions), full=False)
+    elif chapter and chapter != "_all":
         questions = questions.filter(chapter_slug=chapter)
         match = chapter_meta(subject.slug, chapter)
         title = match["name"] if match else chapter

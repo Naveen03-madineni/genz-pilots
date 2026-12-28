@@ -25,7 +25,7 @@ const SUBJECTS = [
     name: "Technical General",
     code: "TG",
     duration: 20,
-    blurb: "Chapter-wise Technical General practice: aerodynamics, engines, systems, stability and limitations.",
+    blurb: "Two parts: chapter-wise Technical General theory, and a separate Calculations set.",
   },
   {
     id: "radio-aids",

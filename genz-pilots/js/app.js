@@ -652,10 +652,76 @@ async function openNavPart(partId) {
   showScreen("chapters");
 }
 
+function renderTgParts(data) {
+  navBrowse = "tg-parts";
+  navCatalog = data;
+  document.getElementById("chaptersBack").textContent = "‹ Home";
+  document.getElementById("chaptersKicker").textContent = data.subject;
+  document.getElementById("chaptersTitle").textContent = "Technical General";
+  document.getElementById("chaptersAvatar").textContent = initials(currentUser.name);
+  document.getElementById("chaptersHint").textContent =
+    "Choose Technical General theory or the Calculations set.";
+  const rows = (data.parts || []).map(
+    (part) => `
+      <button class="subject" data-tg-part="${part.id}" type="button">
+        <span class="badge">${part.count ?? 0}</span>
+        <span>
+          <strong>${escapeHtml(part.name)}</strong>
+          <p>${part.count ?? 0} questions · ${escapeHtml(part.blurb || "")}</p>
+        </span>
+        <span class="chev">›</span>
+      </button>`
+  );
+  rows.push(`
+    <button class="subject featured" data-paper="tech-general" type="button">
+      <span class="badge">${data.paperQuestions ?? data.combinedCount ?? 0}</span>
+      <span>
+        <strong>Full paper</strong>
+        <p>${data.paperQuestions ?? data.combinedCount ?? 0} questions · ${formatMinutes(data.combinedDuration)} · pass ${data.passPercent || 70}% · no negative marking</p>
+      </span>
+      <span class="chev">›</span>
+    </button>`);
+  document.getElementById("chapterList").innerHTML = rows.join("");
+  showScreen("chapters");
+}
+
+async function openTgPart(partId) {
+  const data = navCatalog || (await api("subjects/tech-general/chapters/"));
+  navCatalog = data;
+  navBrowse = `tg-${partId}`;
+  const part = (data.parts || []).find((item) => item.id === partId);
+  document.getElementById("chaptersBack").textContent = "‹ Technical General";
+  document.getElementById("chaptersKicker").textContent = "Technical General";
+  document.getElementById("chaptersTitle").textContent = part ? part.name : "Technical General";
+  document.getElementById("chaptersAvatar").textContent = initials(currentUser.name);
+  const rows = [];
+  if (partId === "calculations") {
+    document.getElementById("chaptersHint").textContent =
+      "Calculations is a separate set of mathematical questions. Chapter calculation sets follow.";
+    const chapters = (data.chapters || []).filter((ch) => ch.part === "calculations");
+    const calculations = chapters.filter((ch) => ch.id === "tg-calculations");
+    const topics = chapters.filter((ch) => ch.id !== "tg-calculations");
+    calculations.forEach((ch) => rows.push(chapterCard("tech-general", { ...ch, featured: true })));
+    topics.forEach((ch) => rows.push(chapterCard("tech-general", ch)));
+  } else {
+    document.getElementById("chaptersHint").textContent =
+      "Technical General theory chapters: aerodynamics, engines, propeller, systems, structures, stability and limitations.";
+    (data.chapters || [])
+      .filter((ch) => ch.part === "theory")
+      .forEach((ch) => rows.push(chapterCard("tech-general", ch)));
+  }
+  document.getElementById("chapterList").innerHTML = rows.join("");
+  showScreen("chapters");
+}
+
 async function openSubject(slug) {
   const data = await api(`subjects/${slug}/chapters/`);
   if (slug === "air-navigation" && data.parts && data.parts.length) {
     renderNavParts(data);
+    return;
+  }
+  if (slug === "tech-general" && data.parts && data.parts.length) {
+    renderTgParts(data);
     return;
   }
   navBrowse = null;
@@ -1159,6 +1225,15 @@ document.getElementById("chapterList").addEventListener("click", async (e) => {
     }
     return;
   }
+  const tgPartBtn = e.target.closest("[data-tg-part]");
+  if (tgPartBtn) {
+    try {
+      await openTgPart(tgPartBtn.dataset.tgPart);
+    } catch (err) {
+      window.alert(err.message);
+    }
+    return;
+  }
   const setsBtn = e.target.closest("[data-open-sets]");
   if (setsBtn) {
     openChapterSets(
@@ -1201,8 +1276,12 @@ document.getElementById("mockList").addEventListener("click", async (e) => {
 });
 
 document.getElementById("chaptersBack").addEventListener("click", async () => {
-  if (navBrowse && navBrowse !== "parts" && navCatalog) {
-    renderNavParts(navCatalog);
+  if (navBrowse && navBrowse !== "parts" && navBrowse !== "tg-parts" && navCatalog) {
+    if (String(navBrowse).startsWith("tg-")) {
+      renderTgParts(navCatalog);
+    } else {
+      renderNavParts(navCatalog);
+    }
     return;
   }
   navBrowse = null;

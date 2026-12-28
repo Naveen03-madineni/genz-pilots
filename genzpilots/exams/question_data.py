@@ -25,7 +25,7 @@ SUBJECTS = [
         "name": "Technical General",
         "code": "TG",
         "duration": 20,
-        "blurb": "Chapter-wise Technical General practice: aerodynamics, engines, systems, stability and limitations.",
+        "blurb": "Two parts: chapter-wise Technical General theory, and a separate Calculations set.",
     },
     {
         "slug": "radio-aids",
@@ -2807,7 +2807,18 @@ from exams.atpl_question_data import ATPL_CHAPTERS, ATPL_QUESTIONS, ATPL_SUBJECT
 SUBJECTS.extend(ATPL_SUBJECTS)
 QUESTIONS.update(ATPL_QUESTIONS)
 
-from exams.tg_question_data import TG_PDF_CHAPTERS, TG_PDF_QUESTIONS
+from exams.tg_question_data import (
+    TG_CALC_CHAPTERS,
+    TG_CALC_QUESTIONS,
+    TG_PARTS,
+    TG_PDF_CHAPTERS,
+    TG_PDF_QUESTIONS,
+)
 
-TG_CHAPTERS[:] = [{"id": "_all", "name": "All Technical General"}] + TG_PDF_CHAPTERS
+TG_CHAPTERS[:] = (
+    [{"id": "_all", "name": "All Technical General"}]
+    + TG_PDF_CHAPTERS
+    + TG_CALC_CHAPTERS
+)
 QUESTIONS["tech-general"].extend(TG_PDF_QUESTIONS)
+QUESTIONS["tech-general"].extend(TG_CALC_QUESTIONS)
