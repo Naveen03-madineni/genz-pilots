@@ -181,6 +181,10 @@ MAILERS = {
     },
 }
 
+DGCA_CHECK_TOKEN = os.environ.get("DGCA_CHECK_TOKEN", "").strip()
+RESEND_API_KEY = os.environ.get("RESEND_API_KEY", "").strip()
+DGCA_EMAIL_FROM = os.environ.get("DGCA_EMAIL_FROM", "").strip()
+
 OPENAI_API_KEY = os.environ.get("OPENAI_API_KEY", "")
 ANTHROPIC_API_KEY = os.environ.get("ANTHROPIC_API_KEY", "")
 AUDIT_PROVIDER = os.environ.get("AUDIT_PROVIDER", "").strip().lower()

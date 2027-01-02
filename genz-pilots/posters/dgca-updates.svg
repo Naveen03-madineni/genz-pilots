@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 420" role="img" aria-label="DGCA updates poster">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b2a55"/>
+      <stop offset="1" stop-color="#1f6fb2"/>
+    </linearGradient>
+    <linearGradient id="paper" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fffdf6"/>
+      <stop offset="1" stop-color="#f3e6c4"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="420" fill="url(#sky)"/>
+  <circle cx="820" cy="78" r="46" fill="#ffd36a" opacity="0.9"/>
+  <path d="M0 300 C180 250 320 340 520 290 C700 248 820 310 960 270 L960 420 L0 420 Z" fill="#0a2244" opacity="0.55"/>
+  <g transform="translate(70 58)">
+    <rect x="18" y="18" width="250" height="300" rx="16" fill="#0a1c36" opacity="0.35"/>
+    <rect width="250" height="300" rx="16" fill="url(#paper)"/>
+    <rect x="22" y="24" width="92" height="14" rx="7" fill="#1d4f91"/>
+    <rect x="22" y="58" width="206" height="10" rx="5" fill="#c9b48a"/>
+    <rect x="22" y="80" width="186" height="10" rx="5" fill="#d7c7a4"/>
+    <rect x="22" y="102" width="198" height="10" rx="5" fill="#d7c7a4"/>
+    <rect x="22" y="136" width="206" height="10" rx="5" fill="#c9b48a"/>
+    <rect x="22" y="158" width="160" height="10" rx="5" fill="#d7c7a4"/>
+    <rect x="22" y="192" width="206" height="10" rx="5" fill="#c9b48a"/>
+    <rect x="22" y="214" width="174" height="10" rx="5" fill="#d7c7a4"/>
+    <circle cx="196" cy="250" r="28" fill="none" stroke="#b42318" stroke-width="5"/>
+    <text x="196" y="256" text-anchor="middle" font-family="Georgia, serif" font-size="13" fill="#b42318">NOTICE</text>
+  </g>
+  <g transform="translate(390 92)" fill="#f7fbff">
+    <path d="M20 78 L210 48 L250 62 L210 78 L250 96 L210 108 Z"/>
+    <path d="M118 70 L150 18 L168 22 L150 74 Z"/>
+    <path d="M118 86 L146 138 L164 132 L150 82 Z"/>
+    <circle cx="232" cy="70" r="7" fill="#ffd36a"/>
+  </g>
+  <text x="390" y="250" font-family="Georgia, serif" font-size="54" font-weight="700" fill="#ffffff">DGCA</text>
+  <text x="390" y="308" font-family="Georgia, serif" font-size="42" font-weight="700" fill="#ffd36a">UPDATES</text>
+  <text x="390" y="348" font-family="Arial, sans-serif" font-size="20" fill="#e7f1ff">Official results, schedules and notices</text>
+</svg>

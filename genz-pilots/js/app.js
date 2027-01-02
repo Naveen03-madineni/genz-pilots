@@ -1,11 +1,16 @@
 const screens = {
   welcome: document.getElementById("screen-welcome"),
+  about: document.getElementById("screen-about"),
+  contact: document.getElementById("screen-contact"),
   auth: document.getElementById("screen-auth"),
   track: document.getElementById("screen-track"),
   home: document.getElementById("screen-home"),
   chapters: document.getElementById("screen-chapters"),
   chapterSets: document.getElementById("screen-chapter-sets"),
   mocks: document.getElementById("screen-mocks"),
+  updates: document.getElementById("screen-updates"),
+  schools: document.getElementById("screen-schools"),
+  pilots: document.getElementById("screen-pilots"),
   brief: document.getElementById("screen-brief"),
   quiz: document.getElementById("screen-quiz"),
   result: document.getElementById("screen-result"),
@@ -106,25 +111,79 @@ async function api(path, options = {}) {
   return data;
 }
 
+function publicRouteFromLocation() {
+  const path = (location.pathname || "/").replace(/\/+$/, "") || "/";
+  const hash = (location.hash || "").replace(/^#/, "");
+  if (hash === "about" || path === "/about") return "about";
+  if (hash === "contact" || path === "/contact") return "contact";
+  if (hash === "login" || path === "/login") return "login";
+  if (hash === "signup" || path === "/signup") return "signup";
+  return "home";
+}
+
+function setPublicUrl(route) {
+  const next = route === "home" ? "/" : "/" + route;
+  if (location.pathname !== next || location.hash) {
+    history.replaceState(null, "", next);
+  }
+}
+
 function showScreen(name) {
   Object.values(screens).forEach((el) => el.classList.remove("active"));
   screens[name].classList.add("active");
-  const inApp = ["home", "chapters", "chapterSets", "mocks", "history", "studio", "profile"].includes(name);
+  const featurePage = ["updates", "schools", "pilots"].includes(name);
+  const inApp = ["home", "chapters", "chapterSets", "mocks", "history", "studio", "profile"].includes(name) || (featurePage && Boolean(currentUser));
+  const publicPage = ["welcome", "about", "contact", "auth"].includes(name) || (featurePage && !currentUser);
   tabbar.classList.toggle("visible", inApp);
+  document.body.classList.toggle("public-site", publicPage);
   document.querySelectorAll(".tab").forEach((t) => {
-    const tabName = ["chapters", "chapterSets", "mocks", "studio"].includes(name) ? "home" : name;
+    const tabName = ["chapters", "chapterSets", "mocks", "updates", "schools", "pilots", "studio"].includes(name) ? "home" : name;
     t.classList.toggle("active", inApp && t.dataset.tab === tabName);
   });
   document.querySelectorAll(".site-link").forEach((t) => {
-    const map = { navHome: "home", navHistory: "history", navProfile: "profile" };
-    t.classList.toggle("active", inApp && map[t.id] === name);
+    const map = {
+      navPublicHome: "welcome",
+      navAbout: "about",
+      navContact: "contact",
+      navHome: "home",
+      navHistory: "history",
+      navProfile: "profile",
+      navLogin: "auth",
+      navSignup: "auth",
+    };
+    let active = map[t.id] === name;
+    if (t.id === "navLogin") active = name === "auth" && authMode === "login";
+    if (t.id === "navSignup") active = name === "auth" && authMode === "signup";
+    if (t.id === "navPublicHome") active = name === "welcome";
+    t.classList.toggle("active", active);
   });
+  if (name === "welcome") setPublicUrl("home");
+  if (name === "about") setPublicUrl("about");
+  if (name === "contact") setPublicUrl("contact");
+  if (name === "auth") setPublicUrl(authMode === "login" ? "login" : authMode === "signup" ? "signup" : "login");
+  if (inApp && location.pathname !== "/") setPublicUrl("home");
 }
 
 function setLoggedInNav(on) {
-  ["navHome", "navHistory", "navProfile"].forEach((id) => {
+  ["navHome", "navHistory", "navNotify", "navProfile"].forEach((id) => {
     document.getElementById(id).classList.toggle("hidden", !on);
   });
+  ["navPublicHome", "navLogin", "navSignup", "aboutSignup", "aboutLogin", "contactSignup", "contactLogin"].forEach((id) => {
+    document.getElementById(id).classList.toggle("hidden", on);
+  });
+}
+
+function openAuth(mode) {
+  setAuthMode(mode);
+  showScreen("auth");
+}
+
+function openPublicHome() {
+  if (currentUser) {
+    enterApp();
+    return;
+  }
+  showScreen("welcome");
 }
 
 function initials(name) {
@@ -198,20 +257,35 @@ async function chooseTrack(track) {
   showScreen("home");
 }
 
+function showPublicRoute() {
+  const route = publicRouteFromLocation();
+  if (route === "about") showScreen("about");
+  else if (route === "contact") showScreen("contact");
+  else if (route === "login") openAuth("login");
+  else if (route === "signup") openAuth("signup");
+  else showScreen("welcome");
+}
+
 async function boot() {
   try {
     currentUser = await api("me/");
+    const route = publicRouteFromLocation();
+    if (route === "about" || route === "contact") {
+      setLoggedInNav(true);
+      showScreen(route);
+      return;
+    }
     await enterApp();
   } catch (err) {
     if (err.code === "offline") {
       setServerOnline(false);
       if (currentUser) return;
-      showScreen("welcome");
+      showPublicRoute();
       return;
     }
     currentUser = null;
     setLoggedInNav(false);
-    showScreen("welcome");
+    showPublicRoute();
   }
 }
 
@@ -237,12 +311,10 @@ async function renderHome() {
   document.getElementById("practiceNote").textContent = atpl
     ? "ATPL chapters use the same computer-exam controls. Pass mark 70%. No negative marking."
     : "Open a subject for the DGCA paper or a chapter. Timer, options and palette follow the computer exam.";
-  document.getElementById("mixedTitle").textContent = atpl
-    ? "ATPL syllabus · 10 sets"
-    : "Full syllabus · 10 sets";
+  document.getElementById("mixedTitle").textContent = atpl ? "All ATPL mock tests" : "All mock tests";
   document.getElementById("mixedBlurb").textContent = atpl
-    ? "50 questions · about 75 min · pass 70% · no negative marking"
-    : "50 questions · about 75 min · practice mix, not one DGCA subject paper";
+    ? "10 ATPL sets · 50 questions · about 75 min · pass 70% · no negative marking"
+    : "10 full-syllabus sets · 50 questions · about 75 min · practice mix, not one DGCA subject paper";
 
   const data = await api("subjects/");
   subjects = data.subjects || [];
@@ -259,6 +331,9 @@ async function renderHome() {
     </button>`
     )
     .join("");
+  if (window.refreshDgcaNotifications) {
+    window.refreshDgcaNotifications().catch(() => {});
+  }
 }
 
 function renderProfile() {
@@ -1100,20 +1175,26 @@ function showAnswers(attempt, back) {
   tabbar.classList.remove("visible");
 }
 
-document.getElementById("goSignup").addEventListener("click", () => {
-  setAuthMode("signup");
-  showScreen("auth");
-});
-document.getElementById("goLogin").addEventListener("click", () => {
-  setAuthMode("login");
-  showScreen("auth");
-});
+document.getElementById("goSignup").addEventListener("click", () => openAuth("signup"));
+document.getElementById("goLogin").addEventListener("click", () => openAuth("login"));
+document.getElementById("aboutSignup").addEventListener("click", () => openAuth("signup"));
+document.getElementById("aboutLogin").addEventListener("click", () => openAuth("login"));
+document.getElementById("contactSignup").addEventListener("click", () => openAuth("signup"));
+document.getElementById("contactLogin").addEventListener("click", () => openAuth("login"));
+document.getElementById("navLogin").addEventListener("click", () => openAuth("login"));
+document.getElementById("navSignup").addEventListener("click", () => openAuth("signup"));
+document.getElementById("navAbout").addEventListener("click", () => showScreen("about"));
+document.getElementById("navContact").addEventListener("click", () => showScreen("contact"));
+document.getElementById("navPublicHome").addEventListener("click", () => openPublicHome());
+document.getElementById("brandHome").addEventListener("click", () => openPublicHome());
 document.getElementById("authBack").addEventListener("click", () => showScreen("welcome"));
 document.getElementById("switchAuth").addEventListener("click", () => {
   setAuthMode(authMode === "login" ? "signup" : "login");
+  showScreen("auth");
 });
 document.getElementById("forgotPassword").addEventListener("click", () => {
   setAuthMode("reset");
+  showScreen("auth");
 });
 
 document.getElementById("passwordView").addEventListener("click", () => {
@@ -1214,6 +1295,31 @@ document.getElementById("subjectList").addEventListener("click", async (e) => {
 document.getElementById("mixedTest").addEventListener("click", () => {
   openMocks();
 });
+document.getElementById("openUpdates").addEventListener("click", () => showScreen("updates"));
+document.getElementById("openSchools").addEventListener("click", () => showScreen("schools"));
+document.getElementById("openPilots").addEventListener("click", () => showScreen("pilots"));
+document.getElementById("publicMixedTest").addEventListener("click", () => {
+  if (currentUser) openMocks();
+  else openAuth("login");
+});
+document.getElementById("publicOpenUpdates").addEventListener("click", () => showScreen("updates"));
+document.getElementById("publicOpenSchools").addEventListener("click", () => showScreen("schools"));
+document.getElementById("publicOpenPilots").addEventListener("click", () => showScreen("pilots"));
+async function backToHome() {
+  if (currentUser) {
+    try {
+      await renderHome();
+    } catch {
+      /* stay on the home screen even if the subject list cannot refresh */
+    }
+    showScreen("home");
+    return;
+  }
+  showScreen("welcome");
+}
+document.getElementById("updatesBack").addEventListener("click", backToHome);
+document.getElementById("schoolsBack").addEventListener("click", backToHome);
+document.getElementById("pilotsBack").addEventListener("click", backToHome);
 
 document.getElementById("chapterList").addEventListener("click", async (e) => {
   const partBtn = e.target.closest("[data-nav-part]");
@@ -1477,6 +1583,7 @@ document.getElementById("logoutBtn").addEventListener("click", async () => {
   setLoggedInNav(false);
   showScreen("welcome");
   tabbar.classList.remove("visible");
+  if (window.refreshDgcaNotifications) window.refreshDgcaNotifications().catch(() => {});
 });
 
 tabbar.addEventListener("click", async (e) => {
@@ -1506,8 +1613,21 @@ async function goTab(name) {
 }
 
 document.getElementById("navHome").addEventListener("click", () => goTab("home"));
+document.getElementById("navNotify").addEventListener("click", () => {
+  showScreen("updates");
+  if (window.loadUpdates) window.loadUpdates().catch((err) => window.alert(err.message));
+});
 document.getElementById("navHistory").addEventListener("click", () => goTab("history"));
 document.getElementById("navProfile").addEventListener("click", () => goTab("profile"));
+
+window.addEventListener("popstate", () => {
+  if (currentUser) {
+    const route = publicRouteFromLocation();
+    if (route === "about" || route === "contact") showScreen(route);
+    return;
+  }
+  showPublicRoute();
+});
 
 let installEvent = null;
 const installHelp = document.getElementById("installHelp");

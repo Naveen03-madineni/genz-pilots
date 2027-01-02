@@ -1,8 +1,26 @@
 from django.urls import path
 
-from . import views
+from . import hub, views
 
 urlpatterns = [
+    path("updates/", hub.updates_list),
+    path("updates/preferences/", hub.update_preferences),
+    path("updates/<int:pk>/seen/", hub.update_seen),
+    path("updates/email/", hub.dgca_email_subscription),
+    path("internal/dgca-check/", hub.dgca_check),
+    path("schools/", hub.schools_list),
+    path("schools/<int:pk>/report/", hub.school_report),
+    path("pilots/", hub.pilots_list),
+    path("pilots/<int:pk>/book/", hub.pilot_book),
+    path("appointments/", hub.my_appointments),
+    path("appointments/<int:pk>/cancel/", hub.appointment_cancel),
+    path("studio/updates/", hub.studio_update_create),
+    path("studio/schools/", hub.studio_school_create),
+    path("studio/pilots/", hub.studio_pilot_create),
+    path("studio/pilots/<int:pk>/verify/", hub.studio_pilot_verify),
+    path("studio/slots/", hub.studio_slot_create),
+    path("studio/appointments/", hub.studio_appointments),
+    path("studio/appointments/<int:pk>/status/", hub.studio_appointment_status),
     path("me/", views.me),
     path("studio/", views.studio),
     path("studio/audit/", views.studio_audit_summary),

@@ -8,25 +8,31 @@
   <meta name="mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-title" content="Genz Pilots" />
   <title>Genz Pilots</title>
-  <link rel="manifest" href="manifest.json" />
-  <link rel="icon" href="icons/icon.svg?v=62" />
-  <link rel="apple-touch-icon" href="icons/icon-192.png?v=62" />
+  <link rel="manifest" href="/manifest.json" />
+  <link rel="icon" href="/icons/icon.svg?v=62" />
+  <link rel="apple-touch-icon" href="/icons/icon-192.png?v=62" />
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,700;9..144,800&family=Manrope:wght@400;600;700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="css/style.css?v=85" />
+  <link rel="stylesheet" href="/css/style.css?v=96" />
 </head>
 <body>
   <header class="site-header" id="siteHeader">
-    <div class="site-brand">
-      <img src="icons/icon.svg?v=62" alt="" width="36" height="36" />
+    <button class="site-brand" id="brandHome" type="button">
+      <img src="/icons/icon.svg?v=62" alt="" width="36" height="36" />
       <div>
         <strong>Genz Pilots</strong>
         <span>Website &amp; mobile app</span>
       </div>
-    </div>
+    </button>
     <nav class="site-nav" aria-label="Site">
-      <button class="site-link hidden" id="navHome" type="button">Home</button>
+      <button class="site-link" id="navPublicHome" type="button">Home</button>
+      <button class="site-link" id="navAbout" type="button">About</button>
+      <button class="site-link" id="navContact" type="button">Contact</button>
+      <button class="site-link hidden" id="navHome" type="button">Practice</button>
       <button class="site-link hidden" id="navHistory" type="button">Answers</button>
+      <button class="site-link hidden" id="navNotify" type="button">Alerts <span class="notify-count hidden" id="navNotifyCount">0</span></button>
       <button class="site-link hidden" id="navProfile" type="button">Profile</button>
+      <button class="site-link" id="navLogin" type="button">Login</button>
+      <button class="btn btn-install" id="navSignup" type="button">Sign up</button>
       <button class="btn btn-install" id="installBtn" type="button">Install app</button>
     </nav>
   </header>
@@ -69,13 +75,13 @@
         <ellipse cx="72" cy="50" rx="36" ry="12"/>
       </svg>
       <span class="contrail"></span>
-      <img class="craft fly1" src="icons/airliner.svg" alt="" title="ATPL" />
-      <img class="craft fly2" src="icons/airliner-far.svg" alt="" title="ATPL" />
-      <img class="craft ga" src="icons/ga-plane.svg" alt="" title="CPL" />
-      <img class="craft heli" src="icons/helicopter.svg" alt="" title="Helicopter" />
-      <img class="craft glider" src="icons/glider.svg" alt="" title="Glider" />
-      <img class="craft balloon" src="icons/balloon.svg" alt="" title="Hot air balloon" />
-      <img class="craft seaplane" src="icons/seaplane.svg" alt="" title="Seaplane" />
+      <img class="craft fly1" src="/icons/airliner.svg" alt="" title="ATPL" />
+      <img class="craft fly2" src="/icons/airliner-far.svg" alt="" title="ATPL" />
+      <img class="craft ga" src="/icons/ga-plane.svg" alt="" title="CPL" />
+      <img class="craft heli" src="/icons/helicopter.svg" alt="" title="Helicopter" />
+      <img class="craft glider" src="/icons/glider.svg" alt="" title="Glider" />
+      <img class="craft balloon" src="/icons/balloon.svg" alt="" title="Hot air balloon" />
+      <img class="craft seaplane" src="/icons/seaplane.svg" alt="" title="Seaplane" />
       <div class="sky-legend">
         <span>ATPL</span>
         <span>CPL</span>
@@ -88,22 +94,143 @@
 
     <section class="screen active" id="screen-welcome">
       <div class="brand-mark" aria-hidden="true">
-        <img src="icons/icon.svg?v=62" alt="" width="92" height="92" />
+        <img src="/icons/icon.svg?v=62" alt="" width="92" height="92" />
       </div>
       <p class="kicker">DGCA exam prep</p>
       <h1 class="hero-title">Genz Pilots</h1>
       <p class="hero-sub">CPL and ATPL practice. Pick a subject, open a chapter, and start.</p>
-      <div class="chips" aria-hidden="true">
-        <span class="chip">Regulations</span>
-        <span class="chip">Chapters 1–26</span>
-        <span class="chip">Air Nav</span>
-        <span class="chip">Met</span>
-        <span class="chip">Tech</span>
+      <div class="public-actions">
+        <button class="btn btn-primary" id="goSignup" type="button">Sign up</button>
+        <button class="btn btn-ghost" id="goLogin" type="button">Login</button>
       </div>
-      <button class="btn btn-primary" id="goSignup" type="button">Create account</button>
-      <button class="btn btn-ghost" id="goLogin" type="button">I already have an account</button>
+      <button class="dgca-notify hidden" id="publicDgcaNotify" type="button">
+        <strong id="publicDgcaNotifyTitle">DGCA updates</strong>
+        <span id="publicDgcaNotifyText">Official exam results, schedules and notices.</span>
+      </button>
+      <div class="hub-grid" id="publicHub">
+        <button class="hub-box hub-mocks" id="publicMixedTest" type="button">
+          <span class="hub-num">10</span>
+          <strong>All mock tests</strong>
+          <p>The 10 full-syllabus sets are inside this one box. Login to start a set.</p>
+        </button>
+        <button class="hub-box hub-updates" id="publicOpenUpdates" type="button">
+          <img class="hub-poster" src="/posters/dgca-updates.svg" alt="DGCA updates poster" />
+          <span class="hub-num">05</span>
+          <strong>DGCA Official Updates and Notifications</strong>
+          <p>Examination schedules, application windows, results and important announcements, from official sources.</p>
+        </button>
+        <button class="hub-box hub-schools" id="publicOpenSchools" type="button">
+          <img class="hub-poster" src="/posters/flying-schools.svg" alt="Flying schools poster" />
+          <span class="hub-num">06</span>
+          <strong>Flying Schools Directory</strong>
+          <p>A searchable directory of flying schools in India, with a path to international listings.</p>
+        </button>
+        <button class="hub-box hub-pilots" id="publicOpenPilots" type="button">
+          <img class="hub-poster" src="/posters/pilot-booking.svg" alt="Pilot booking poster" />
+          <span class="hub-num">07</span>
+          <strong>Direct Pilot Interaction and Appointment Booking</strong>
+          <p>Pilot profiles, mentor discovery, and appointment requests with a clear booking status.</p>
+        </button>
+      </div>
+      <section class="public-block">
+        <h2>What Genz Pilots is</h2>
+        <p>Genz Pilots is a website and mobile app for DGCA exam practice. After you create an account, you choose CPL or ATPL. Then you pick a subject, open a chapter, and start.</p>
+      </section>
+      <section class="public-block">
+        <h2>Subjects available</h2>
+        <h3>CPL</h3>
+        <div class="subject-cards">
+          <article class="public-card">
+            <strong>Air Regulations</strong>
+            <p>Original practice on DGCA Air Regulations syllabus headings. Not copied from R.K. Bali.</p>
+          </article>
+          <article class="public-card">
+            <strong>Air Navigation</strong>
+            <p>General Navigation, Aircraft Instruments and Radio Navigation. Original practice, not official papers.</p>
+          </article>
+          <article class="public-card">
+            <strong>Aviation Meteorology</strong>
+            <p>Original practice on DGCA Met syllabus headings. Not official papers and not copied from I.C. Joshi.</p>
+          </article>
+          <article class="public-card">
+            <strong>Technical General</strong>
+            <p>Two parts: chapter-wise Technical General theory, and a separate Calculations set.</p>
+          </article>
+          <article class="public-card">
+            <strong>Radio Aids &amp; Instruments</strong>
+            <p>Radio Navigation practice: propagation, VDF, ADF, VOR, DME, ILS, radar and GNSS.</p>
+          </article>
+        </div>
+        <h3>ATPL</h3>
+        <div class="subject-cards">
+          <article class="public-card">
+            <strong>ATPL · Flight planning &amp; performance</strong>
+            <p>Fuel, reserves, take-off and landing performance, cruise and mass &amp; balance.</p>
+          </article>
+          <article class="public-card">
+            <strong>ATPL · Advanced navigation</strong>
+            <p>VOR, ILS, DME, RNAV/GNSS, great circle, rhumb line, time, ETP and PNR.</p>
+          </article>
+          <article class="public-card">
+            <strong>ATPL · Advanced meteorology</strong>
+            <p>SIGWX, METAR/TAF, jet streams, fronts, turbulence, icing and thunderstorms.</p>
+          </article>
+          <article class="public-card">
+            <strong>ATPL · Air law</strong>
+            <p>ICAO Annexes, DGCA CARs, airspace, ATC and flight-duty limits.</p>
+          </article>
+          <article class="public-card">
+            <strong>ATPL · Human performance</strong>
+            <p>Sleep and fatigue, hypoxia, hyperventilation, vision, CRM, decisions and the cabin environment.</p>
+          </article>
+          <article class="public-card">
+            <strong>ATPL · Instruments &amp; automation</strong>
+            <p>EFIS, FMS, autopilot, IRS and air-data systems.</p>
+          </article>
+          <article class="public-card">
+            <strong>ATPL · Jet aircraft systems</strong>
+            <p>Hydraulics, electrics, pressurisation, fuel and turbine engines.</p>
+          </article>
+          <article class="public-card">
+            <strong>ATPL · Principles of flight</strong>
+            <p>Mach, swept wings, compressibility, stall and stability.</p>
+          </article>
+          <article class="public-card">
+            <strong>ATPL · Airline operations</strong>
+            <p>ETOPS, RVSM, PBN, low visibility, MEL and TCAS, GPWS and windshear.</p>
+          </article>
+        </div>
+      </section>
       <button class="btn btn-primary btn-install-mobile" id="installBtnMobile" type="button">Install app on this phone</button>
       <p class="device-note">Or Chrome menu (three dots) → Add to Home screen.</p>
+    </section>
+
+    <section class="screen" id="screen-about">
+      <p class="kicker">About</p>
+      <h1 class="hero-title">About Genz Pilots</h1>
+      <div class="public-block">
+        <p>Genz Pilots is DGCA exam practice for student pilots. It is a website and a mobile app. Students practise chapter by chapter, then open full-syllabus sets.</p>
+        <p>The practice questions are original Genz Pilots items. They follow DGCA syllabus headings. They are not official DGCA exam papers. They are not copied from R.K. Bali, I.C. Joshi, or other copyrighted books.</p>
+        <p>After signup, a student chooses CPL or ATPL. That choice sets the question bank. It can be changed later from Profile.</p>
+        <p>A practice paper has a timer. After submit, the student can see the score and review answers. The app also stores past attempts so those answers can be opened again.</p>
+      </div>
+      <div class="public-actions">
+        <button class="btn btn-primary" id="aboutSignup" type="button">Sign up</button>
+        <button class="btn btn-ghost" id="aboutLogin" type="button">Login</button>
+      </div>
+    </section>
+
+    <section class="screen" id="screen-contact">
+      <p class="kicker">Contact</p>
+      <h1 class="hero-title">Contact</h1>
+      <div class="public-block">
+        <p>For Genz Pilots, write to the founder email stored in this project.</p>
+        <p class="contact-email"><a href="mailto:naveen1674064@gmail.com">naveen1674064@gmail.com</a></p>
+      </div>
+      <div class="public-actions">
+        <button class="btn btn-primary" id="contactSignup" type="button">Sign up</button>
+        <button class="btn btn-ghost" id="contactLogin" type="button">Login</button>
+      </div>
     </section>
 
     <section class="screen" id="screen-auth">
@@ -171,6 +298,14 @@
         <div class="stat"><b id="statBest">—</b><span>Best</span></div>
         <div class="stat"><b id="statAvg">—</b><span>Average</span></div>
       </div>
+      <button class="dgca-notify hidden" id="homeDgcaNotify" type="button">
+        <strong id="homeDgcaNotifyTitle">DGCA updates</strong>
+        <span id="homeDgcaNotifyText">Official exam results, schedules and notices.</span>
+      </button>
+      <button class="dgca-alert-ask hidden" id="homeDgcaAlertAsk" type="button">
+        <strong>Turn on DGCA alerts</strong>
+        <span>When DGCA publishes official results, schedules or notices, Genz Pilots will notify you automatically.</span>
+      </button>
       <button class="subject featured hidden" id="studioBtn" type="button">
         <span class="badge">YOU</span>
         <span>
@@ -180,17 +315,38 @@
         <span class="chev">›</span>
       </button>
       <div class="section-title">
+        <h2>On this website</h2>
+        <p class="section-note">Mock tests are in one box. Updates, flying schools and pilot booking are separate.</p>
+      </div>
+      <div class="hub-grid">
+        <button class="hub-box hub-mocks" id="mixedTest" type="button">
+          <span class="hub-num">10</span>
+          <strong id="mixedTitle">All mock tests</strong>
+          <p id="mixedBlurb">The 10 full-syllabus sets are inside this one box.</p>
+        </button>
+        <button class="hub-box hub-updates" id="openUpdates" type="button">
+          <img class="hub-poster" src="/posters/dgca-updates.svg" alt="DGCA updates poster" />
+          <span class="hub-num">05</span>
+          <strong>DGCA Official Updates and Notifications</strong>
+          <p>Examination schedules, application windows, results and important announcements, from official sources.</p>
+        </button>
+        <button class="hub-box hub-schools" id="openSchools" type="button">
+          <img class="hub-poster" src="/posters/flying-schools.svg" alt="Flying schools poster" />
+          <span class="hub-num">06</span>
+          <strong>Flying Schools Directory</strong>
+          <p>A searchable directory of flying schools in India, with a path to international listings.</p>
+        </button>
+        <button class="hub-box hub-pilots" id="openPilots" type="button">
+          <img class="hub-poster" src="/posters/pilot-booking.svg" alt="Pilot booking poster" />
+          <span class="hub-num">07</span>
+          <strong>Direct Pilot Interaction and Appointment Booking</strong>
+          <p>Pilot profiles, mentor discovery, and appointment requests with a clear booking status.</p>
+        </button>
+      </div>
+      <div class="section-title">
         <h2 id="practiceTitle">Practice tests</h2>
         <p class="section-note" id="practiceNote">Chapter counts and verified Q&amp;A — tap a subject to practise</p>
       </div>
-      <button class="subject featured" id="mixedTest" type="button">
-        <span class="badge">10</span>
-        <span>
-          <strong id="mixedTitle">Full syllabus · 10 sets</strong>
-          <p id="mixedBlurb">50 questions from the whole syllabus · 50 min</p>
-        </span>
-        <span class="chev">›</span>
-      </button>
       <div id="subjectList"></div>
     </section>
 
@@ -222,9 +378,172 @@
         <button class="avatar" id="mocksAvatar" type="button" aria-label="Open profile">GP</button>
       </div>
       <p class="kicker">Full syllabus</p>
-      <h2 class="hero-title" style="font-size:28px">10 practice sets</h2>
+      <h2 class="hero-title" style="font-size:28px">All mock tests</h2>
       <p class="hero-sub">Each set is 50 questions from the overall syllabus. Same questions stay in that set so you can retake it.</p>
-      <div id="mockList"></div>
+      <div class="mock-box">
+        <p class="mock-box-label">All 10 mock tests</p>
+        <div id="mockList"></div>
+      </div>
+    </section>
+
+    <section class="screen" id="screen-updates">
+      <div class="topbar">
+        <button class="btn btn-ghost back-link" id="updatesBack" type="button">‹ Home</button>
+      </div>
+      <img class="page-poster" src="/posters/dgca-updates.svg" alt="DGCA updates poster" />
+      <p class="kicker">05</p>
+      <h2 class="hero-title" style="font-size:28px">DGCA Official Updates and Notifications</h2>
+      <div class="public-block">
+        <p>Genz Pilots checks the official DGCA Pariksha portal automatically. When a new official result, schedule or notice appears, every student gets a notification. An item is labelled official only when the source link is on dgca.gov.in or pariksha.dgca.gov.in.</p>
+        <p>Official exam portal: <a href="https://pariksha.dgca.gov.in/home" target="_blank" rel="noopener noreferrer">pariksha.dgca.gov.in</a></p>
+        <p>Official DGCA website: <a href="https://www.dgca.gov.in" target="_blank" rel="noopener noreferrer">dgca.gov.in</a></p>
+      </div>
+      <div class="public-block hidden" id="updatePrefBox">
+        <h3>Notification preferences</h3>
+        <p class="explain">Official DGCA notices always reach every student. These choices apply to any extra non-official posts.</p>
+        <label class="check-row"><input type="checkbox" id="prefExam" /> Examination schedules</label>
+        <label class="check-row"><input type="checkbox" id="prefApplication" /> Application windows</label>
+        <label class="check-row"><input type="checkbox" id="prefResult" /> Examination results</label>
+        <label class="check-row"><input type="checkbox" id="prefAnnouncement" /> Important announcements</label>
+        <label class="check-row"><input type="checkbox" id="prefTraining" /> Pilot-training updates</label>
+        <button class="btn btn-primary" id="saveUpdatePrefs" type="button">Save preferences</button>
+        <button class="btn btn-ghost" id="enableDgcaAlerts" type="button">Allow phone alerts for new DGCA notices</button>
+        <p class="explain" id="dgcaEmailStatus">DGCA email notices can be turned off here. Email sending stays off until a Resend API key is configured.</p>
+        <button class="btn btn-ghost" id="toggleDgcaEmail" type="button">Unsubscribe from DGCA emails</button>
+        <p class="explain" id="updateUnread"></p>
+      </div>
+      <form class="card founder-form hidden" id="updateForm">
+        <h3>Add an update</h3>
+        <label for="updateTitle">Title</label>
+        <input id="updateTitle" required />
+        <label for="updateCategory">Category</label>
+        <select id="updateCategory">
+          <option value="exam_schedule">Examination schedule</option>
+          <option value="application">Application window</option>
+          <option value="result">Examination result</option>
+          <option value="announcement">Important announcement</option>
+          <option value="training">Pilot training update</option>
+        </select>
+        <label for="updateBody">Update text</label>
+        <textarea id="updateBody" rows="4" required></textarea>
+        <label for="updateSourceName">Source name</label>
+        <input id="updateSourceName" placeholder="DGCA" />
+        <label for="updateSourceUrl">Source link</label>
+        <input id="updateSourceUrl" placeholder="https://www.dgca.gov.in/..." />
+        <label for="updatePublished">Publication date</label>
+        <input id="updatePublished" type="date" />
+        <label class="check-row"><input type="checkbox" id="updateOfficial" /> Mark official only if checked on dgca.gov.in or pariksha.dgca.gov.in</label>
+        <p class="form-error" id="updateFormError"></p>
+        <button class="btn btn-primary" type="submit">Save update</button>
+      </form>
+      <div id="updateList"></div>
+    </section>
+
+    <section class="screen" id="screen-schools">
+      <div class="topbar">
+        <button class="btn btn-ghost back-link" id="schoolsBack" type="button">‹ Home</button>
+      </div>
+      <img class="page-poster" src="/posters/flying-schools.svg" alt="Flying schools poster" />
+      <p class="kicker">06</p>
+      <h2 class="hero-title" style="font-size:28px">Flying Schools Directory</h2>
+      <div class="public-block">
+        <p>Search by school, city, state or training. Fees, facilities and fleet appear only when those details were entered. This directory does not rank schools.</p>
+      </div>
+      <div class="filter-row">
+        <input id="schoolQuery" placeholder="Search school, city or training" />
+        <select id="schoolCountry">
+          <option value="India">India</option>
+          <option value="">All countries</option>
+        </select>
+        <button class="btn btn-primary" id="schoolSearchBtn" type="button">Search</button>
+      </div>
+      <form class="card founder-form hidden" id="schoolForm">
+        <h3>Add a flying school</h3>
+        <label for="schoolName">School name</label>
+        <input id="schoolName" required />
+        <label for="schoolCity">City</label>
+        <input id="schoolCity" required />
+        <label for="schoolState">State</label>
+        <input id="schoolState" />
+        <label for="schoolCountryInput">Country</label>
+        <input id="schoolCountryInput" value="India" />
+        <label for="schoolWebsite">Official website</label>
+        <input id="schoolWebsite" />
+        <label for="schoolPhone">Contact phone</label>
+        <input id="schoolPhone" />
+        <label for="schoolEmail">Contact email</label>
+        <input id="schoolEmail" type="email" />
+        <label for="schoolTraining">Training details</label>
+        <textarea id="schoolTraining" rows="3"></textarea>
+        <label for="schoolFees">Published fees, only if reliable</label>
+        <input id="schoolFees" />
+        <label for="schoolFacilities">Facilities, only if reliable</label>
+        <input id="schoolFacilities" />
+        <label for="schoolFleet">Fleet, only if reliable</label>
+        <input id="schoolFleet" />
+        <label for="schoolChecked">Last checked</label>
+        <input id="schoolChecked" type="date" />
+        <p class="form-error" id="schoolFormError"></p>
+        <button class="btn btn-primary" type="submit">Save school</button>
+      </form>
+      <div id="schoolList"></div>
+      <div class="public-block">
+        <h3>Compare selected schools</h3>
+        <p class="explain">Select two or three schools. Comparison uses only the details stored for each listing.</p>
+        <button class="btn btn-ghost" id="compareSchoolsBtn" type="button">Compare selected</button>
+        <div id="schoolCompare"></div>
+      </div>
+    </section>
+
+    <section class="screen" id="screen-pilots">
+      <div class="topbar">
+        <button class="btn btn-ghost back-link" id="pilotsBack" type="button">‹ Home</button>
+      </div>
+      <img class="page-poster" src="/posters/pilot-booking.svg" alt="Pilot booking poster" />
+      <p class="kicker">07</p>
+      <h2 class="hero-title" style="font-size:28px">Direct Pilot Interaction and Appointment Booking</h2>
+      <div class="public-block">
+        <p>Pilot profiles show experience, qualifications and expertise. A pilot is marked verified only after verification. Phone numbers and student contact details are not shown on this page.</p>
+        <p>Booking rules: a request stays Requested until it is confirmed. You can cancel a requested or confirmed booking. After cancel, that slot opens again. Communication stays inside this booking status. This page does not publish personal phone numbers.</p>
+      </div>
+      <div class="filter-row">
+        <input id="pilotQuery" placeholder="Search pilot or expertise" />
+        <button class="btn btn-primary" id="pilotSearchBtn" type="button">Search</button>
+      </div>
+      <form class="card founder-form hidden" id="pilotForm">
+        <h3>Add a pilot profile</h3>
+        <label for="pilotName">Display name</label>
+        <input id="pilotName" required />
+        <label for="pilotExperience">Experience</label>
+        <textarea id="pilotExperience" rows="2"></textarea>
+        <label for="pilotQualifications">Qualifications</label>
+        <textarea id="pilotQualifications" rows="2"></textarea>
+        <label for="pilotExpertise">Areas of expertise</label>
+        <input id="pilotExpertise" />
+        <p class="explain">New profiles start as not verified.</p>
+        <p class="form-error" id="pilotFormError"></p>
+        <button class="btn btn-primary" type="submit">Save pilot</button>
+      </form>
+      <form class="card founder-form hidden" id="slotForm">
+        <h3>Add a booking slot</h3>
+        <label for="slotPilotId">Pilot ID</label>
+        <input id="slotPilotId" inputmode="numeric" required />
+        <label for="slotStart">Start</label>
+        <input id="slotStart" type="datetime-local" required />
+        <label for="slotEnd">End</label>
+        <input id="slotEnd" type="datetime-local" required />
+        <p class="form-error" id="slotFormError"></p>
+        <button class="btn btn-primary" type="submit">Save slot</button>
+      </form>
+      <div id="pilotList"></div>
+      <div class="public-block" id="myBookingsBox">
+        <h3>My bookings</h3>
+        <div id="myBookings"></div>
+      </div>
+      <div class="public-block hidden" id="studioBookingsBox">
+        <h3>Founder booking status</h3>
+        <div id="studioBookings"></div>
+      </div>
     </section>
 
     <section class="screen" id="screen-brief">
@@ -391,8 +710,9 @@
     </button>
   </nav>
 
-  <script src="js/questions.js?v=53"></script>
-  <script src="js/concept-videos.js?v=49"></script>
-  <script src="js/app.js?v=81"></script>
+  <script src="/js/questions.js?v=54"></script>
+  <script src="/js/concept-videos.js?v=49"></script>
+  <script src="/js/app.js?v=91"></script>
+  <script src="/js/hub.js?v=91"></script>
 </body>
 </html>

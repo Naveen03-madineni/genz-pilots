@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 420" role="img" aria-label="Pilot booking poster">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#6a3410"/>
+      <stop offset="1" stop-color="#d0892b"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="420" fill="url(#sky)"/>
+  <circle cx="820" cy="80" r="42" fill="#ffe7b0"/>
+  <path d="M0 290 C200 240 360 330 560 280 C740 236 850 300 960 260 L960 420 L0 420 Z" fill="#4a240c" opacity="0.45"/>
+  <g transform="translate(78 78)">
+    <circle cx="70" cy="58" r="34" fill="#f3d2b0"/>
+    <path d="M28 150 C28 104 112 104 112 150 L112 210 L28 210 Z" fill="#1d2a44"/>
+    <rect x="40" y="28" width="60" height="16" rx="8" fill="#1d2a44"/>
+    <circle cx="210" cy="58" r="34" fill="#e7c09a"/>
+    <path d="M168 150 C168 104 252 104 252 150 L252 210 L168 210 Z" fill="#243656"/>
+    <rect x="180" y="28" width="60" height="16" rx="8" fill="#243656"/>
+    <rect x="86" y="168" width="110" height="70" rx="8" fill="#fff8ea"/>
+    <path d="M104 190 H178 M104 208 H160" stroke="#8a4b12" stroke-width="6" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(620 118)">
+    <rect width="230" height="190" rx="16" fill="#fff8ea"/>
+    <rect width="230" height="42" rx="16" fill="#8a4b12"/>
+    <rect y="26" width="230" height="16" fill="#8a4b12"/>
+    <g fill="#d7c2a0">
+      <rect x="22" y="62" width="36" height="28" rx="4"/>
+      <rect x="70" y="62" width="36" height="28" rx="4"/>
+      <rect x="118" y="62" width="36" height="28" rx="4"/>
+      <rect x="166" y="62" width="36" height="28" rx="4"/>
+      <rect x="22" y="104" width="36" height="28" rx="4"/>
+      <rect x="70" y="104" width="36" height="28" rx="4"/>
+      <rect x="118" y="104" width="36" height="28" rx="4"/>
+      <rect x="166" y="104" width="36" height="28" rx="4"/>
+      <rect x="22" y="146" width="36" height="28" rx="4"/>
+      <rect x="70" y="146" width="36" height="28" rx="4"/>
+    </g>
+    <rect x="118" y="104" width="36" height="28" rx="4" fill="#d0892b"/>
+  </g>
+  <text x="78" y="360" font-family="Georgia, serif" font-size="48" font-weight="700" fill="#ffffff">PILOT BOOKING</text>
+</svg>

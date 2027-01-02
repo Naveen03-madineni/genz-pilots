@@ -1098,7 +1098,10 @@ def frontend(request, path=""):
     if root not in full.parents and full != root:
         raise Http404()
     if not full.is_file():
-        raise Http404()
+        if relative in {"about", "contact", "login", "signup"}:
+            full = root / "index.html"
+        else:
+            raise Http404()
     content_type = None
     if full.suffix == ".js":
         content_type = "application/javascript"
