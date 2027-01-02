@@ -19,7 +19,7 @@ from exams.question_data import (
     ar_chapter,
 )
 
-BANK_REVISION = "2026-12-28-tg-calc-300"
+BANK_REVISION = "2027-01-02-rules-air-118"
 
 
 def spread_correct_answers(questions):

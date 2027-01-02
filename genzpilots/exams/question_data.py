@@ -2822,3 +2822,7 @@ TG_CHAPTERS[:] = (
 )
 QUESTIONS["tech-general"].extend(TG_PDF_QUESTIONS)
 QUESTIONS["tech-general"].extend(TG_CALC_QUESTIONS)
+
+from exams.rules_air_more_questions import RULES_AIR_MORE_QUESTIONS
+
+QUESTIONS["air-regulations"].extend(RULES_AIR_MORE_QUESTIONS)
